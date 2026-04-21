@@ -1,0 +1,33 @@
+# Service Desk Application Requirements
+
+# Web Framework
+streamlit>=1.56.0
+protobuf>=5.28.0,<7
+
+# Database
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+python-dotenv>=1.0.0
+
+# Authentication
+bcrypt>=4.1.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Email
+python-dateutil>=2.8.0
+
+# HTTP
+requests>=2.31.0
+
+# AI Integration
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.1.0
+langchain-google-genai>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Browser Automation
+playwright>=1.40.0

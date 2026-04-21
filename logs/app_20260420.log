@@ -1,0 +1,9 @@
+[2026-04-20 09:20:57] [INFO] [agents.data_agent] DataAgent: Loaded 250 records from C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-20 09:20:57] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 250 assets
+[2026-04-20 09:21:03] [INFO] [ml.predict] Models loaded from disk.
+[2026-04-20 09:21:03] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-20 09:21:03] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-20 09:21:03] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-20 09:21:03] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-20 09:21:03] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-20 09:21:03] [INFO] [ml.predict] Predictions complete for 250 assets.

@@ -1,0 +1,4 @@
+asset_id,asset_name,brand,model,category,purchase_date,last_service_date,purchase_price,current_value,location,status,assigned_to,warranty_expiry,cost,failure_count
+A001,Laptop Dell,Dell,Latitude 5420,Laptop,2023-01-15,2024-01-15,1200,800,Office A,Active,Unassigned,,0.0,0
+A002,Server HP,HP,ProLiant DL380,Server,2022-06-20,2023-06-20,5000,3000,Server Room,Active,Unassigned,,0.0,0
+A003,Printer Canon,Canon,imageRUNNER 2525,Printer,2024-03-10,2024-03-10,800,600,Print Room,Active,Unassigned,,0.0,0

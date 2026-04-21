@@ -1,0 +1,2 @@
+-- Smart Service Desk database bootstrap
+-- Prefer `python setup_db.py` so SQLAlchemy creates the full schema.

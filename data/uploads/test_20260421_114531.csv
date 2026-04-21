@@ -1,0 +1,3 @@
+asset_id,asset_name,brand,model,category,purchase_date,last_service_date,location,assigned_to,warranty_expiry,cost,failure_count,status
+A001,Laptop Dell,Dell,Latitude 5420,Laptop,2023-01-15,2024-01-15,Unknown,Unassigned,,0.0,0,Active
+A002,Server HP,HP,ProLiant DL380,Server,2022-06-20,2023-06-20,Unknown,Unassigned,,0.0,0,Active

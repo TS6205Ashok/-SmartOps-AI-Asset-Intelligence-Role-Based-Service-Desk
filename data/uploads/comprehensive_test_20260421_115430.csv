@@ -1,0 +1,6 @@
+asset_id,asset_name,brand,model,category,purchase_date,last_service_date,cost,failure_count,location,assigned_to,warranty_expiry,status
+A001,Dell Laptop,Dell,Latitude 5420,Laptop,2023-01-15,2024-01-15,1200,0,Unknown,Unassigned,,Active
+A002,HP Server,HP,ProLiant DL380,Server,2022-06-20,2023-06-20,5000,1,Unknown,Unassigned,,Active
+A003,Lenovo Desktop,Lenovo,ThinkPad X1,Laptop,2023-03-10,2024-02-10,1500,0,Unknown,Unassigned,,Active
+A004,Apple MacBook,Apple,MacBook Pro,Laptop,2022-11-05,2023-11-05,2500,2,Unknown,Unassigned,,Active
+A005,Cisco Router,Cisco,ISR 4451,Network,2021-08-15,2023-08-15,3000,0,Unknown,Unassigned,,Active

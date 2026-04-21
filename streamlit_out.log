@@ -1,0 +1,218 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8502
+  Network URL: http://172.16.17.55:8502
+  External URL: http://183.82.122.184:8502
+
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Email send failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-36140fc5d94sm15884201a91.2 - gsmtp')
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Email send failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b5fab28e35sm120672295ad.64 - gsmtp')
+Database tables created successfully!
+Database tables created successfully!
+Email send failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-361410cc196sm12634252a91.17 - gsmtp')
+Database tables created successfully!
+Database tables created successfully!
+Email send failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82f8ec05391sm12983985b3a.56 - gsmtp')
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+2026-04-21 11:12:12 | INFO     | graph.workflow            | Starting pipeline for 'company_assets_single _1.xlsx' (research=True)
+2026-04-21 11:12:12 | INFO     | graph.workflow            | LangGraph pipeline compiled successfully
+2026-04-21 11:12:12 | INFO     | agents.upload_agent       | UploadAgent: processing 'company_assets_single _1.xlsx'
+2026-04-21 11:12:12 | ERROR    | agents.upload_agent       | Failed to read file: Unsupported file_input type: <class 'pandas.DataFrame'>
+2026-04-21 11:12:12 | ERROR    | agents.cleaning_agent     | CleaningAgent received empty/None DataFrame
+2026-04-21 11:12:12 | ERROR    | graph.workflow            | Pipeline failed: 'Settings' object has no attribute 'RESEARCH_CACHE'
+Traceback (most recent call last):
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\graph\workflow.py", line 197, in run_pipeline
+    final_state = graph.invoke(initial_state)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3309, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2736, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\agents\research_agent.py", line 235, in research_node
+    agent = WebResearchAgent()
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\agents\research_agent.py", line 49, in __init__
+    self.cache_path = settings.RESEARCH_CACHE
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Settings' object has no attribute 'RESEARCH_CACHE'
+During task with name 'research' and id 'b1c9e8c0-b64e-472a-9817-ce20a1e4e593'
+Database tables created successfully!
+Database tables created successfully!
+2026-04-21 11:12:39 | INFO     | agents.chatbot_agent      | ChatbotAgent: loaded context with 0 assets
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+Database tables created successfully!
+2026-04-21 11:13:53 | INFO     | graph.workflow            | Starting pipeline for 'company_assets_single _1.xlsx' (research=True)
+2026-04-21 11:13:53 | INFO     | graph.workflow            | LangGraph pipeline compiled successfully
+2026-04-21 11:13:53 | INFO     | agents.upload_agent       | UploadAgent: processing 'company_assets_single _1.xlsx'
+2026-04-21 11:13:53 | ERROR    | agents.upload_agent       | Failed to read file: Unsupported file_input type: <class 'pandas.DataFrame'>
+2026-04-21 11:13:53 | ERROR    | agents.cleaning_agent     | CleaningAgent received empty/None DataFrame
+2026-04-21 11:13:53 | ERROR    | graph.workflow            | Pipeline failed: 'Settings' object has no attribute 'RESEARCH_CACHE'
+Traceback (most recent call last):
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\graph\workflow.py", line 197, in run_pipeline
+    final_state = graph.invoke(initial_state)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3309, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2736, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\agents\research_agent.py", line 235, in research_node
+    agent = WebResearchAgent()
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\agents\research_agent.py", line 49, in __init__
+    self.cache_path = settings.RESEARCH_CACHE
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Settings' object has no attribute 'RESEARCH_CACHE'
+During task with name 'research' and id 'd6e4af43-019a-517d-964a-d56e2adfa18c'
+Database tables created successfully!
+2026-04-21 11:38:16 | INFO     | graph.workflow            | Starting pipeline for 'company_assets_single _1.xlsx' (research=True)
+2026-04-21 11:38:16 | INFO     | graph.workflow            | LangGraph pipeline compiled successfully
+2026-04-21 11:38:16 | INFO     | agents.upload_agent       | UploadAgent: processing 'company_assets_single _1.xlsx'
+2026-04-21 11:38:16 | ERROR    | agents.upload_agent       | Failed to read file: Unsupported file_input type: <class 'pandas.DataFrame'>
+2026-04-21 11:38:16 | ERROR    | agents.cleaning_agent     | CleaningAgent received empty/None DataFrame
+2026-04-21 11:38:16 | ERROR    | graph.workflow            | Pipeline failed: 'Settings' object has no attribute 'RESEARCH_CACHE'
+Traceback (most recent call last):
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\graph\workflow.py", line 197, in run_pipeline
+    final_state = graph.invoke(initial_state)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3309, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2736, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\agents\research_agent.py", line 798, in research_node
+    agent = WebResearchAgent()
+  File "C:\Users\TS6205_ASHOK\Projects\predection_model\agents\research_agent.py", line 60, in __init__
+    self.cache_path = settings.RESEARCH_CACHE
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Settings' object has no attribute 'RESEARCH_CACHE'
+During task with name 'research' and id '6f38635e-c3dd-4aa3-0b2d-d61761da9381'

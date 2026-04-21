@@ -1,0 +1,168 @@
+[2026-04-17 16:00:32] [INFO] [__main__] Loading data from: C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:00:32] [INFO] [__main__] Loaded 250 records
+[2026-04-17 16:00:32] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:00:32] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:00:32] [WARNING] [ml.preprocessing] Date parsing issue in column 'purchase_date': to_datetime() got an unexpected keyword argument 'infer_datetime_format'
+[2026-04-17 16:00:32] [WARNING] [ml.preprocessing] Date parsing issue in column 'last_service_date': to_datetime() got an unexpected keyword argument 'infer_datetime_format'
+[2026-04-17 16:00:32] [WARNING] [ml.preprocessing] Date parsing issue in column 'next_service_due': to_datetime() got an unexpected keyword argument 'infer_datetime_format'
+[2026-04-17 16:00:32] [WARNING] [ml.preprocessing] Date parsing issue in column 'warranty_expiry': to_datetime() got an unexpected keyword argument 'infer_datetime_format'
+[2026-04-17 16:00:32] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:00:32] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:00:32] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:00:32] [INFO] [__main__] Health score range: 18.2 – 100.0
+[2026-04-17 16:00:32] [INFO] [__main__] Failure label distribution:
+failure_label
+0    231
+1     19
+[2026-04-17 16:00:32] [INFO] [__main__] Training XGBoost Health Score Regressor...
+[2026-04-17 16:00:32] [INFO] [__main__]   Health Score — MAE: 2.09, R²: 0.9663
+[2026-04-17 16:00:32] [INFO] [__main__] Training XGBoost Failure Risk Classifier...
+[2026-04-17 16:00:32] [INFO] [__main__]   Failure Risk — AUC: 0.9796
+[2026-04-17 16:00:32] [INFO] [__main__]   Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99        49
+           1       0.50      1.00      0.67         1
+
+    accuracy                           0.98        50
+   macro avg       0.75      0.99      0.83        50
+weighted avg       0.99      0.98      0.98        50
+
+[2026-04-17 16:00:32] [INFO] [__main__] Top features:
+failures           0.381705
+asset_age_years    0.214350
+asset_age_days     0.136907
+failure_rate       0.088299
+warranty_active    0.055119
+[2026-04-17 16:00:32] [INFO] [__main__] ✅ Models saved to C:\Users\TS6205_ASHOK\Projects\predection_model\ml\saved_models
+[2026-04-17 16:01:21] [INFO] [__main__] Loading data from: C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:01:21] [INFO] [__main__] Loaded 250 records
+[2026-04-17 16:01:21] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:01:21] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:01:21] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:01:21] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:01:21] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:01:21] [INFO] [__main__] Health score range: 18.2 – 100.0
+[2026-04-17 16:01:21] [INFO] [__main__] Failure label distribution:
+failure_label
+0    231
+1     19
+[2026-04-17 16:01:21] [INFO] [__main__] Training XGBoost Health Score Regressor...
+[2026-04-17 16:01:21] [INFO] [__main__]   Health Score — MAE: 2.09, R²: 0.9663
+[2026-04-17 16:01:21] [INFO] [__main__] Training XGBoost Failure Risk Classifier...
+[2026-04-17 16:01:21] [INFO] [__main__]   Failure Risk — AUC: 0.9796
+[2026-04-17 16:01:21] [INFO] [__main__]   Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99        49
+           1       0.50      1.00      0.67         1
+
+    accuracy                           0.98        50
+   macro avg       0.75      0.99      0.83        50
+weighted avg       0.99      0.98      0.98        50
+
+[2026-04-17 16:01:21] [INFO] [__main__] Top features:
+failures           0.381705
+asset_age_years    0.214350
+asset_age_days     0.136907
+failure_rate       0.088299
+warranty_active    0.055119
+[2026-04-17 16:01:21] [INFO] [__main__] [OK] Models saved to C:\Users\TS6205_ASHOK\Projects\predection_model\ml\saved_models
+[2026-04-17 16:13:04] [INFO] [agents.data_agent] DataAgent: Loaded 250 records from C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:13:04] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 250 assets
+[2026-04-17 16:13:09] [INFO] [ml.predict] Models loaded from disk.
+[2026-04-17 16:13:09] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:13:09] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:13:09] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:13:09] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:13:09] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:13:09] [INFO] [ml.predict] Predictions complete for 250 assets.
+[2026-04-17 16:14:10] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:14:26] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:14:26] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 1000 assets
+[2026-04-17 16:14:26] [INFO] [ml.preprocessing] Starting cleaning: 1000 rows, 28 columns
+[2026-04-17 16:14:26] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:14:26] [INFO] [ml.preprocessing] Cleaning complete: 1000 rows remaining
+[2026-04-17 16:14:26] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:14:31] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:14:31] [INFO] [agents.data_agent] DataAgent: Loaded 250 records from C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:14:31] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 250 assets
+[2026-04-17 16:14:31] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:14:31] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:14:31] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:14:31] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:14:31] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:14:31] [INFO] [ml.predict] Predictions complete for 250 assets.
+[2026-04-17 16:14:33] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:14:43] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:14:43] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 1000 assets
+[2026-04-17 16:14:43] [INFO] [ml.preprocessing] Starting cleaning: 1000 rows, 28 columns
+[2026-04-17 16:14:43] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:14:43] [INFO] [ml.preprocessing] Cleaning complete: 1000 rows remaining
+[2026-04-17 16:14:43] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:14:47] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:14:47] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 1000 assets
+[2026-04-17 16:14:47] [INFO] [ml.preprocessing] Starting cleaning: 1000 rows, 28 columns
+[2026-04-17 16:14:47] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:14:47] [INFO] [ml.preprocessing] Cleaning complete: 1000 rows remaining
+[2026-04-17 16:14:47] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:14:50] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:14:50] [INFO] [agents.data_agent] DataAgent: Loaded 250 records from C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:14:50] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 250 assets
+[2026-04-17 16:14:50] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:14:50] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:14:50] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:14:50] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:14:51] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:14:51] [INFO] [ml.predict] Predictions complete for 250 assets.
+[2026-04-17 16:14:52] [INFO] [agents.data_agent] DataAgent: Loaded 1000 records from upload: company_assets_single _1.xlsx
+[2026-04-17 16:25:43] [INFO] [__main__] Loading data from: C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:25:43] [INFO] [__main__] Loaded 250 records
+[2026-04-17 16:25:43] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:25:43] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:25:43] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:25:43] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:25:43] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:25:43] [INFO] [__main__] Health score range: 18.2 – 100.0
+[2026-04-17 16:25:43] [INFO] [__main__] Failure label distribution:
+failure_label
+0    231
+1     19
+[2026-04-17 16:25:43] [INFO] [__main__] Training XGBoost Health Score Regressor...
+[2026-04-17 16:25:43] [INFO] [__main__]   Health Score — MAE: 2.09, R²: 0.9663
+[2026-04-17 16:25:43] [INFO] [__main__] Training XGBoost Failure Risk Classifier...
+[2026-04-17 16:25:44] [INFO] [__main__]   Failure Risk — AUC: 0.9796
+[2026-04-17 16:25:44] [INFO] [__main__]   Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99        49
+           1       0.50      1.00      0.67         1
+
+    accuracy                           0.98        50
+   macro avg       0.75      0.99      0.83        50
+weighted avg       0.99      0.98      0.98        50
+
+[2026-04-17 16:25:44] [INFO] [__main__] Top features:
+failures           0.381705
+asset_age_years    0.214350
+asset_age_days     0.136907
+failure_rate       0.088299
+warranty_active    0.055119
+[2026-04-17 16:25:44] [INFO] [__main__] [OK] Models saved to C:\Users\TS6205_ASHOK\Projects\predection_model\ml\saved_models
+[2026-04-17 16:26:38] [INFO] [agents.data_agent] DataAgent: Loaded 250 records from C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:26:38] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 250 assets
+[2026-04-17 16:26:39] [INFO] [ml.predict] Models loaded from disk.
+[2026-04-17 16:26:39] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:26:39] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:26:39] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:26:39] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:26:39] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:26:39] [INFO] [ml.predict] Predictions complete for 250 assets.
+[2026-04-17 16:27:09] [INFO] [agents.data_agent] DataAgent: Loaded 250 records from C:\Users\TS6205_ASHOK\Projects\predection_model\data\raw\sample_assets.csv
+[2026-04-17 16:27:09] [INFO] [agents.prediction_agent] PredictionAgent: Running predictions on 250 assets
+[2026-04-17 16:27:09] [INFO] [ml.preprocessing] Starting cleaning: 250 rows, 17 columns
+[2026-04-17 16:27:09] [INFO] [ml.preprocessing]   Removed 0 duplicate rows
+[2026-04-17 16:27:09] [INFO] [ml.preprocessing] Cleaning complete: 250 rows remaining
+[2026-04-17 16:27:09] [INFO] [ml.feature_engineering] Starting feature engineering...
+[2026-04-17 16:27:09] [INFO] [ml.feature_engineering] Feature engineering complete. Columns: ['asset_id', 'asset_type', 'brand', 'model', 'serial_number', 'location', 'department', 'purchase_date', 'purchase_cost', 'warranty_expiry', 'asset_age_days', 'services_done', 'failures', 'days_since_last_service', 'last_service_date', 'next_service_due', 'status', 'asset_age_years', 'failure_rate', 'service_frequency', 'brand_score', 'expected_service_interval', 'overdue_service', 'overdue_ratio', 'warranty_active', 'cost_tier', 'asset_type_code']
+[2026-04-17 16:27:09] [INFO] [ml.predict] Predictions complete for 250 assets.

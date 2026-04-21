@@ -1,0 +1,1001 @@
+asset_id,category,brand,model,purchase_date,purchase_price,warranty_years,department,assigned_to,location,usage_hours_per_day,quality_rating,last_service_date,total_services_done,total_repairs_done,failure_count,recent_issue,issue_severity,downtime_hours,temperature_exposure,dust_exposure,warranty_status,next_service_due,days_since_last_service,asset_age_years,health_score,predicted_failure_risk,replacement_recommended,warranty_expiry,cost,status
+LAP0001,Laptop,Dell,Laptop Model 18,2022-05-22,13337,3,Sales,Ashok,Pune,4,4,2026-03-28,1,1,3,No Display,,41,Low,Low,Active,2026-09-06,218,3.9,47,High,No,,0.0,Active
+LAP0002,Laptop,Asus,Laptop Model 2,2025-05-10,76642,5,Admin,Ashok,Bengaluru,1,5,2025-07-05,2,6,4,Paper Jam,,7,Low,High,Active,2026-09-11,158,0.9,41,High,Yes,,0.0,Active
+LAP0003,Laptop,HP,Laptop Model 12,2023-12-29,13770,5,HR,Kiran,Hyderabad,10,9,2026-01-01,7,0,4,,,36,Medium,Medium,Expired,2026-07-19,154,2.3,65,Medium,No,,0.0,Active
+LAP0004,Laptop,HP,Laptop Model 3,2023-03-27,76290,3,Sales,Sneha,Chennai,12,10,2025-08-30,4,6,1,USB Fault,Low,44,Low,High,Expired,2026-05-30,176,3.1,55,Medium,No,,0.0,Active
+LAP0005,Laptop,Dell,Laptop Model 18,2024-04-25,76107,3,Finance,,Chennai,10,9,2025-08-05,7,3,3,Battery Weak,Low,2,Medium,Medium,Active,2026-05-03,159,2.0,67,Medium,No,,0.0,Active
+LAP0006,Laptop,Lenovo,Laptop Model 1,2021-01-08,61515,3,IT,Kiran,Hyderabad,8,9,2026-03-17,3,2,3,Paper Jam,Medium,56,High,Low,Expired,2026-07-27,255,5.3,41,High,Yes,,0.0,Active
+LAP0007,Laptop,Lenovo,Laptop Model 5,2025-02-11,108384,4,Sales,Priya,Mumbai,6,8,2025-10-04,3,1,3,Heating,Low,25,Low,Low,Active,2026-10-03,120,1.2,75,Medium,No,,0.0,Active
+LAP0008,Laptop,Lenovo,Laptop Model 1,2025-11-19,20094,4,Sales,Priya,Pune,10,6,2025-11-04,2,3,4,,Low,11,Medium,High,Expired,2026-07-28,205,0.4,60,Medium,No,,0.0,Active
+LAP0009,Laptop,Dell,Laptop Model 7,2021-08-07,9827,2,Admin,Rahul,Hyderabad,6,7,2026-03-21,1,0,3,Battery Weak,Medium,40,High,Low,Expired,2026-09-22,14,4.7,54,High,No,,0.0,Active
+LAP0010,Laptop,HP,Laptop Model 9,2025-03-25,46533,5,Finance,Sneha,Hyderabad,2,7,2025-08-10,7,6,1,No Display,,39,Medium,Low,Active,2026-05-14,176,1.1,62,Medium,No,,0.0,Active
+LAP0011,Laptop,HP,Laptop Model 17,2023-01-19,48415,2,Sales,Ashok,Pune,5,4,2026-03-01,4,3,1,USB Fault,High,33,Low,Medium,Active,2026-09-01,278,3.2,59,Medium,No,,0.0,Active
+LAP0012,Laptop,HP,Laptop Model 8,2020-05-19,108260,4,IT,Rahul,Pune,8,10,2025-10-16,0,2,1,Battery Weak,High,39,Medium,Medium,Active,2026-10-12,177,5.9,59,Medium,No,,0.0,Active
+LAP0013,Laptop,HP,Laptop Model 4,2021-01-02,30733,4,IT,Priya,Bengaluru,8,4,2026-04-16,7,6,2,,High,23,High,Low,Active,2026-07-26,103,5.3,26,High,Yes,,0.0,Active
+LAP0014,Laptop,Lenovo,Laptop Model 3,2020-08-28,105965,4,Admin,Sneha,Hyderabad,12,9,2026-01-25,2,1,3,Heating,Low,50,Low,High,Expired,2026-10-02,75,5.6,45,High,No,,0.0,Active
+LAP0015,Laptop,Asus,Laptop Model 5,2020-09-13,3804,1,HR,Kiran,Bengaluru,7,8,2026-01-07,3,5,2,Battery Weak,High,9,Low,Medium,Active,2026-09-15,167,5.6,40,High,Yes,,0.0,Active
+LAP0016,Laptop,Dell,Laptop Model 12,2023-02-10,118663,4,Sales,Kiran,Mumbai,14,5,2025-08-03,2,4,3,USB Fault,Medium,53,High,High,Active,2026-08-08,94,3.2,36,High,Yes,,0.0,Active
+LAP0017,Laptop,Apple,Laptop Model 20,2025-12-22,96052,1,Sales,Ashok,Chennai,11,5,2025-07-25,8,6,1,USB Fault,,11,Low,High,Active,2026-06-20,98,0.3,68,Medium,No,,0.0,Active
+LAP0018,Laptop,Asus,Laptop Model 1,2022-11-30,100613,1,Admin,Priya,Pune,9,7,2025-07-28,3,0,0,,High,32,Medium,High,Expired,2026-08-25,127,3.4,87,Low,No,,0.0,Active
+LAP0019,Laptop,HP,Laptop Model 14,2023-02-09,16941,4,Admin,Priya,Hyderabad,11,7,2025-12-14,6,4,1,Battery Weak,Medium,53,High,Medium,Active,2026-05-27,188,3.2,56,Medium,No,,0.0,Active
+LAP0020,Laptop,Dell,Laptop Model 13,2024-06-01,116989,4,IT,,Bengaluru,3,5,2025-09-08,8,2,1,No Display,High,29,Medium,Low,Expired,2026-07-08,48,1.9,75,Medium,No,,0.0,Active
+LAP0021,Laptop,Apple,Laptop Model 1,2021-12-01,51376,3,Sales,Kiran,Chennai,9,7,2026-03-15,1,0,2,Heating,Low,35,Low,Medium,Expired,2026-04-28,93,4.4,65,Medium,No,,0.0,Active
+LAP0022,Laptop,Lenovo,Laptop Model 13,2022-12-27,20577,5,Sales,Kiran,Mumbai,12,7,2025-10-31,1,6,1,Paper Jam,Low,52,High,Low,Expired,2026-05-06,138,3.3,46,High,No,,0.0,Active
+LAP0023,Laptop,Dell,Laptop Model 20,2025-10-31,113227,2,HR,Priya,Hyderabad,8,6,2026-04-11,5,5,0,USB Fault,,51,Medium,High,Active,2026-04-29,270,0.5,74,Medium,No,,0.0,Active
+LAP0024,Laptop,HP,Laptop Model 7,2023-05-07,41893,3,Sales,Rahul,Chennai,8,4,2025-08-03,2,0,1,Paper Jam,High,16,Low,Medium,Active,2026-04-21,10,2.9,79,Medium,No,,0.0,Active
+LAP0025,Laptop,HP,Laptop Model 15,2020-05-07,14930,4,Admin,Kiran,Mumbai,9,7,2025-11-10,3,4,1,Heating,High,32,Low,High,Active,2026-07-30,178,5.9,44,High,Yes,,0.0,Active
+LAP0026,Laptop,Lenovo,Laptop Model 14,2025-05-30,22397,1,HR,,Mumbai,14,4,2025-07-31,4,6,1,USB Fault,Medium,0,High,Medium,Active,2026-08-13,95,0.9,65,Medium,No,,0.0,Active
+LAP0027,Laptop,Lenovo,Laptop Model 11,2024-04-02,72706,3,IT,Ashok,Chennai,4,6,2025-10-16,2,2,3,Battery Weak,High,0,Medium,Low,Expired,2026-06-28,258,2.0,66,Medium,No,,0.0,Active
+LAP0028,Laptop,Dell,Laptop Model 9,2023-10-07,108091,1,IT,Sneha,Pune,1,4,2025-09-27,0,1,4,Paper Jam,High,49,High,Low,Active,2026-09-14,271,2.5,46,High,No,,0.0,Active
+LAP0029,Laptop,Lenovo,Laptop Model 16,2024-04-12,20590,3,Sales,,Bengaluru,1,10,2025-07-28,6,5,4,,Medium,24,High,High,Active,2026-10-10,300,2.0,46,High,No,,0.0,Active
+LAP0030,Laptop,Lenovo,Laptop Model 4,2023-06-11,50364,4,Sales,Ashok,Hyderabad,11,5,2025-07-18,3,0,0,No Display,High,2,Low,Medium,Active,2026-08-24,275,2.9,92,Low,No,,0.0,Active
+LAP0031,Laptop,Apple,Laptop Model 9,2024-12-27,107065,1,Finance,Rahul,Bengaluru,4,9,2025-08-24,7,5,4,No Display,Low,4,Medium,High,Expired,2026-04-29,102,1.3,52,High,No,,0.0,Active
+LAP0032,Laptop,Lenovo,Laptop Model 20,2025-02-24,75417,2,HR,Sneha,Hyderabad,8,6,2025-11-30,1,4,1,,Medium,21,High,Medium,Expired,2026-08-28,147,1.1,73,Medium,No,,0.0,Active
+LAP0033,Laptop,Asus,Laptop Model 7,2020-10-22,41851,1,Admin,Ashok,Chennai,8,4,2026-03-08,8,3,3,No Display,High,49,Medium,Low,Active,2026-05-07,298,5.5,26,High,Yes,,0.0,Active
+LAP0034,Laptop,HP,Laptop Model 20,2025-01-03,108507,5,Finance,Ashok,Chennai,4,6,2025-08-05,7,1,4,No Display,Low,16,Low,Low,Expired,2026-10-09,231,1.3,64,Medium,No,,0.0,Active
+LAP0035,Laptop,Apple,Laptop Model 11,2021-06-22,16847,3,HR,Priya,Chennai,14,6,2025-09-25,1,2,1,Heating,Low,26,High,Medium,Expired,2026-07-22,34,4.8,60,Medium,No,,0.0,Active
+LAP0036,Laptop,Apple,Laptop Model 9,2021-08-12,112968,1,Finance,Ashok,Hyderabad,14,6,2025-11-21,2,3,4,Heating,High,4,Medium,High,Expired,2026-06-05,192,4.7,36,High,Yes,,0.0,Active
+LAP0037,Laptop,Asus,Laptop Model 7,2021-03-22,95315,1,HR,,Mumbai,8,8,2026-02-05,4,0,3,No Display,Low,58,High,Low,Active,2026-08-16,213,5.1,50,High,No,,0.0,Active
+LAP0038,Laptop,Lenovo,Laptop Model 13,2022-03-02,86982,2,Finance,Sneha,Pune,11,9,2025-09-27,1,2,2,Heating,Medium,16,Low,Low,Expired,2026-09-05,113,4.1,64,Medium,No,,0.0,Active
+LAP0039,Laptop,Asus,Laptop Model 7,2020-12-09,32992,1,IT,Priya,Pune,2,5,2025-11-04,3,2,3,Paper Jam,High,27,High,Low,Active,2026-08-01,197,5.4,38,High,Yes,,0.0,Active
+LAP0040,Laptop,Lenovo,Laptop Model 11,2021-05-18,99580,1,Admin,Priya,Pune,6,7,2026-02-11,8,5,4,USB Fault,Medium,13,Low,Medium,Active,2026-07-25,205,4.9,25,High,Yes,,0.0,Active
+LAP0041,Laptop,Dell,Laptop Model 5,2021-01-07,5226,4,Admin,Kiran,Mumbai,1,10,2026-03-10,6,3,2,USB Fault,,54,Medium,Low,Active,2026-06-14,80,5.3,46,High,No,,0.0,Active
+LAP0042,Laptop,Apple,Laptop Model 3,2024-04-25,73286,1,HR,Rahul,Bengaluru,10,10,2026-03-28,4,4,0,Heating,High,60,High,High,Expired,2026-10-13,58,2.0,76,Medium,No,,0.0,Active
+LAP0043,Laptop,HP,Laptop Model 13,2024-11-26,35194,2,Sales,Ashok,Hyderabad,9,8,2025-11-13,7,0,2,Paper Jam,High,33,High,Low,Expired,2026-08-30,121,1.4,85,Low,No,,0.0,Active
+LAP0044,Laptop,Lenovo,Laptop Model 2,2023-04-02,3855,2,Admin,,Mumbai,2,9,2025-12-06,3,0,3,,,45,Medium,Low,Expired,2026-04-26,174,3.0,67,Medium,No,,0.0,Active
+LAP0045,Laptop,Lenovo,Laptop Model 17,2021-04-21,9838,2,Admin,Rahul,Chennai,13,4,2026-01-07,3,2,3,No Display,Medium,12,Medium,Medium,Active,2026-09-24,254,5.0,42,High,Yes,,0.0,Active
+LAP0046,Laptop,Dell,Laptop Model 20,2023-12-02,20186,4,HR,Rahul,Hyderabad,10,9,2026-02-03,6,1,3,Battery Weak,Low,26,Low,Medium,Expired,2026-07-07,58,2.4,69,Medium,No,,0.0,Active
+LAP0047,Laptop,Asus,Laptop Model 15,2025-02-16,5180,3,Admin,Priya,Chennai,8,5,2026-01-20,1,1,2,Battery Weak,Low,12,Medium,Low,Expired,2026-08-03,64,1.2,79,Medium,No,,0.0,Active
+LAP0048,Laptop,Lenovo,Laptop Model 14,2023-09-11,12502,1,Admin,Rahul,Chennai,9,10,2025-08-31,3,3,2,Paper Jam,High,49,High,Medium,Active,2026-09-26,211,2.6,64,Medium,No,,0.0,Active
+LAP0049,Laptop,Dell,Laptop Model 15,2023-03-29,9202,1,Finance,Rahul,Hyderabad,10,7,2025-10-25,5,6,3,Paper Jam,High,2,High,Low,Expired,2026-10-11,163,3.1,41,High,Yes,,0.0,Active
+LAP0050,Laptop,Asus,Laptop Model 3,2022-12-06,4179,2,HR,Sneha,Mumbai,13,10,2025-10-01,4,2,0,No Display,,46,Low,Medium,Active,2026-04-20,156,3.4,80,Low,No,,0.0,Active
+LAP0051,Laptop,Lenovo,Laptop Model 15,2024-04-28,48429,5,HR,Kiran,Bengaluru,7,10,2026-01-25,3,4,1,No Display,Low,20,High,Low,Expired,2026-09-06,279,2.0,76,Medium,No,,0.0,Active
+LAP0052,Laptop,Dell,Laptop Model 9,2022-05-14,82867,1,IT,Ashok,Mumbai,8,4,2025-08-31,2,1,3,Heating,Medium,56,Medium,Medium,Active,2026-09-02,63,3.9,44,High,Yes,,0.0,Active
+LAP0053,Laptop,Lenovo,Laptop Model 9,2022-09-22,97739,3,IT,Sneha,Bengaluru,3,6,2025-12-12,3,2,2,Heating,High,36,High,Low,Expired,2026-05-04,203,3.6,57,Medium,No,,0.0,Active
+LAP0054,Laptop,Dell,Laptop Model 15,2023-03-14,5852,1,HR,Sneha,Bengaluru,14,5,2025-08-30,5,1,4,Battery Weak,High,33,Low,Low,Active,2026-06-05,299,3.1,48,High,No,,0.0,Active
+LAP0055,Laptop,HP,Laptop Model 15,2023-11-04,80041,3,HR,Ashok,Pune,12,10,2025-10-19,3,0,2,Battery Weak,High,32,Medium,Low,Active,2026-06-09,131,2.5,83,Low,No,,0.0,Active
+LAP0056,Laptop,Lenovo,Laptop Model 14,2025-08-04,89908,3,IT,Kiran,Chennai,2,4,2026-01-02,0,4,1,No Display,,52,Low,Medium,Active,2026-07-28,282,0.7,65,Medium,No,,0.0,Active
+LAP0057,Laptop,HP,Laptop Model 13,2024-04-14,92148,3,Admin,Priya,Chennai,7,9,2026-03-21,4,5,4,,High,5,Medium,Medium,Active,2026-07-20,101,2.0,48,High,No,,0.0,Active
+LAP0058,Laptop,Apple,Laptop Model 6,2021-08-21,56542,1,HR,Sneha,Pune,6,4,2025-08-24,2,5,3,Heating,Low,13,Low,High,Active,2026-09-29,204,4.7,28,High,Yes,,0.0,Active
+LAP0059,Laptop,Asus,Laptop Model 6,2025-01-08,20121,3,Finance,Rahul,Pune,3,6,2026-03-13,1,4,4,No Display,,59,Low,Medium,Active,2026-04-29,248,1.3,40,High,Yes,,0.0,Active
+LAP0060,Laptop,Apple,Laptop Model 3,2022-06-29,119518,5,IT,,Bengaluru,10,9,2025-09-21,3,0,4,No Display,Medium,59,High,Low,Active,2026-07-29,266,3.8,51,High,No,,0.0,Active
+LAP0061,Laptop,HP,Laptop Model 7,2024-04-07,6386,5,HR,,Chennai,2,5,2025-09-29,7,3,2,USB Fault,High,7,High,Medium,Expired,2026-09-14,128,2.0,66,Medium,No,,0.0,Active
+LAP0062,Laptop,Apple,Laptop Model 6,2021-03-31,4063,1,Sales,Sneha,Mumbai,4,8,2025-08-31,7,3,2,Heating,,28,Medium,Low,Active,2026-05-20,184,5.0,49,High,No,,0.0,Active
+LAP0063,Laptop,Asus,Laptop Model 17,2021-03-11,87126,1,HR,,Bengaluru,2,7,2025-11-07,8,2,0,Battery Weak,Low,51,High,Medium,Active,2026-04-24,34,5.1,63,Medium,No,,0.0,Active
+LAP0064,Laptop,Lenovo,Laptop Model 6,2024-10-16,90932,2,HR,Priya,Pune,13,7,2025-12-08,2,1,1,Paper Jam,High,56,Medium,Low,Expired,2026-08-24,246,1.5,81,Low,No,,0.0,Active
+LAP0065,Laptop,HP,Laptop Model 11,2023-09-07,49793,1,IT,Rahul,Mumbai,3,8,2025-11-25,5,4,2,No Display,Medium,39,Medium,Low,Active,2026-09-27,185,2.6,57,Medium,No,,0.0,Active
+LAP0066,Laptop,Dell,Laptop Model 9,2020-12-09,71215,4,Finance,Priya,Mumbai,6,9,2025-06-25,2,4,4,Paper Jam,High,37,Low,Medium,Active,2026-06-02,25,5.4,26,High,Yes,,0.0,Active
+LAP0067,Laptop,Asus,Laptop Model 11,2022-09-12,97080,1,HR,Rahul,Bengaluru,5,6,2025-09-07,6,6,4,USB Fault,High,16,Low,Low,Expired,2026-06-15,24,3.6,25,High,Yes,,0.0,Active
+LAP0068,Laptop,Lenovo,Laptop Model 4,2025-10-08,69562,3,Sales,Rahul,Mumbai,10,6,2025-11-13,2,0,0,Heating,High,36,High,Medium,Active,2026-05-22,8,0.5,98,Low,No,,0.0,Active
+LAP0069,Laptop,Dell,Laptop Model 5,2023-04-16,115201,3,Admin,Priya,Hyderabad,1,4,2025-07-03,5,5,1,USB Fault,,28,High,High,Expired,2026-06-20,85,3.0,51,High,No,,0.0,Active
+LAP0070,Laptop,Apple,Laptop Model 6,2026-01-06,32151,2,HR,Ashok,Hyderabad,10,4,2025-07-08,3,0,0,Heating,,34,Low,High,Expired,2026-09-21,90,0.3,98,Low,No,,0.0,Active
+LAP0071,Laptop,Dell,Laptop Model 16,2020-04-25,94768,5,HR,Sneha,Mumbai,12,9,2025-08-21,1,2,0,,,19,Low,Low,Active,2026-06-23,119,6.0,68,Medium,No,,0.0,Active
+LAP0072,Laptop,Lenovo,Laptop Model 2,2025-08-02,35863,5,Admin,,Pune,5,9,2025-11-16,3,0,2,Battery Weak,Low,57,Low,Medium,Active,2026-06-08,82,0.7,86,Low,No,,0.0,Active
+LAP0073,Laptop,HP,Laptop Model 13,2022-05-10,119956,5,Admin,Sneha,Pune,12,8,2026-04-13,0,1,3,No Display,Medium,21,High,Medium,Active,2026-07-27,300,3.9,59,Medium,No,,0.0,Active
+LAP0074,Laptop,Dell,Laptop Model 4,2025-02-23,14982,5,IT,Priya,Bengaluru,12,4,2026-04-02,0,4,1,Battery Weak,Medium,9,High,High,Active,2026-10-13,35,1.1,72,Medium,No,,0.0,Active
+LAP0075,Laptop,HP,Laptop Model 18,2025-06-30,117821,1,Admin,Ashok,Bengaluru,4,6,2026-01-02,1,0,4,Battery Weak,Low,48,High,Low,Expired,2026-08-18,52,0.8,66,Medium,No,,0.0,Active
+LAP0076,Laptop,Lenovo,Laptop Model 14,2024-07-13,35230,1,Finance,Priya,Chennai,1,6,2025-10-10,5,0,1,USB Fault,,18,Medium,High,Active,2026-08-01,16,1.8,90,Low,No,,0.0,Active
+LAP0077,Laptop,Dell,Laptop Model 18,2021-02-15,75199,2,HR,Kiran,Chennai,3,7,2025-09-05,0,4,0,USB Fault,Medium,22,Medium,Low,Active,2026-07-16,252,5.2,58,Medium,No,,0.0,Active
+LAP0078,Laptop,Lenovo,Laptop Model 17,2024-12-12,35154,5,IT,Priya,Bengaluru,12,8,2025-12-19,7,3,1,Heating,Low,31,High,Low,Expired,2026-10-13,288,1.3,79,Medium,No,,0.0,Active
+LAP0079,Laptop,Apple,Laptop Model 13,2024-11-05,117895,1,Admin,,Hyderabad,6,4,2026-01-01,4,5,2,Paper Jam,,22,High,High,Active,2026-07-24,120,1.4,54,High,No,,0.0,Active
+LAP0080,Laptop,Asus,Laptop Model 2,2020-11-07,46676,5,Finance,Kiran,Bengaluru,14,10,2025-08-29,8,1,4,,High,38,Low,Medium,Expired,2026-10-11,132,5.4,43,High,Yes,,0.0,Active
+LAP0081,Laptop,HP,Laptop Model 17,2023-06-06,26109,3,Finance,,Pune,3,9,2026-01-27,3,1,2,,High,29,High,High,Expired,2026-05-29,121,2.9,74,Medium,No,,0.0,Active
+LAP0082,Laptop,HP,Laptop Model 4,2022-05-05,26615,4,IT,Rahul,Chennai,12,4,2025-11-15,6,1,2,Paper Jam,Medium,46,Low,High,Active,2026-06-28,106,4.0,54,High,No,,0.0,Active
+LAP0083,Laptop,Apple,Laptop Model 8,2021-08-31,66599,3,Admin,Ashok,Bengaluru,5,7,2025-09-21,0,3,0,,Medium,0,Medium,High,Expired,2026-06-15,299,4.6,71,Medium,No,,0.0,Active
+LAP0084,Laptop,Apple,Laptop Model 14,2023-06-16,42027,3,HR,Sneha,Bengaluru,13,4,2025-09-24,2,5,1,Paper Jam,,41,Medium,Medium,Active,2026-09-24,210,2.8,50,High,No,,0.0,Active
+LAP0085,Laptop,Apple,Laptop Model 16,2023-12-20,14943,1,Finance,Kiran,Bengaluru,3,4,2026-01-04,8,5,2,Paper Jam,Low,49,High,Medium,Active,2026-08-17,263,2.3,43,High,Yes,,0.0,Active
+LAP0086,Laptop,Apple,Laptop Model 15,2025-11-03,28536,2,Admin,Kiran,Hyderabad,12,6,2025-10-16,0,5,2,Paper Jam,High,33,Medium,Medium,Active,2026-04-21,39,0.5,61,Medium,No,,0.0,Active
+LAP0087,Laptop,Dell,Laptop Model 8,2021-04-29,40779,4,Sales,Rahul,Mumbai,8,6,2025-12-29,2,3,2,Heating,Low,37,High,Low,Expired,2026-09-29,288,5.0,44,High,Yes,,0.0,Active
+LAP0088,Laptop,Apple,Laptop Model 15,2023-06-27,39580,5,IT,Sneha,Chennai,13,9,2025-12-20,4,6,1,,,22,High,Medium,Expired,2026-10-08,96,2.8,59,Medium,No,,0.0,Active
+LAP0089,Laptop,Lenovo,Laptop Model 11,2020-08-14,63855,4,Admin,Kiran,Hyderabad,11,5,2025-10-13,2,0,2,Paper Jam,,22,Low,Low,Expired,2026-05-23,272,5.7,55,Medium,No,,0.0,Active
+LAP0090,Laptop,Dell,Laptop Model 7,2022-02-24,10437,3,Finance,Kiran,Hyderabad,10,9,2026-02-02,3,5,4,Heating,,0,Medium,Low,Active,2026-07-30,274,4.1,36,High,Yes,,0.0,Active
+LAP0091,Laptop,Asus,Laptop Model 10,2024-02-20,26869,4,IT,Kiran,Hyderabad,12,4,2025-09-04,1,4,4,USB Fault,Low,50,Medium,Medium,Active,2026-05-23,243,2.2,33,High,Yes,,0.0,Active
+LAP0092,Laptop,HP,Laptop Model 16,2020-06-28,33317,4,IT,Kiran,Pune,14,7,2026-04-13,2,4,0,Paper Jam,,30,High,High,Expired,2026-10-05,152,5.8,53,High,No,,0.0,Active
+LAP0093,Laptop,Dell,Laptop Model 6,2020-10-18,84498,3,HR,Ashok,Pune,1,9,2025-10-29,1,2,3,USB Fault,,26,Medium,Low,Active,2026-06-11,213,5.5,46,High,No,,0.0,Active
+LAP0094,Laptop,Lenovo,Laptop Model 11,2024-08-06,63198,5,Sales,Rahul,Chennai,7,9,2025-10-23,6,2,0,Paper Jam,Low,55,Medium,Medium,Expired,2026-08-22,207,1.7,87,Low,No,,0.0,Active
+LAP0095,Laptop,Lenovo,Laptop Model 7,2022-04-12,86794,4,HR,Priya,Bengaluru,6,8,2025-11-14,2,4,2,USB Fault,Low,55,Low,Medium,Expired,2026-09-04,294,4.0,45,High,No,,0.0,Active
+LAP0096,Laptop,Dell,Laptop Model 7,2025-06-18,108736,4,Sales,,Hyderabad,13,4,2025-08-03,8,3,2,USB Fault,,6,High,Low,Active,2026-06-11,21,0.8,71,Medium,No,,0.0,Active
+LAP0097,Laptop,HP,Laptop Model 2,2020-11-19,56256,1,HR,Priya,Bengaluru,13,9,2025-11-09,8,5,1,,High,6,Medium,Low,Expired,2026-04-26,164,5.4,51,High,No,,0.0,Active
+LAP0098,Laptop,Dell,Laptop Model 16,2025-10-16,75384,5,HR,Ashok,Mumbai,10,8,2025-09-21,7,3,4,Battery Weak,Low,41,High,Medium,Active,2026-08-17,212,0.5,58,Medium,No,,0.0,Active
+LAP0099,Laptop,Dell,Laptop Model 14,2024-11-16,1626,1,HR,Ashok,Bengaluru,14,5,2026-02-13,2,0,3,No Display,Low,13,Medium,High,Active,2026-08-11,96,1.4,75,Medium,No,,0.0,Active
+LAP0100,Laptop,Dell,Laptop Model 10,2025-06-16,83394,5,Admin,Sneha,Chennai,1,10,2026-03-31,0,2,1,Battery Weak,Low,46,High,High,Active,2026-07-26,160,0.8,88,Low,No,,0.0,Active
+DES0001,Desktop,Acer,Desktop Model 20,2022-07-08,8835,3,Finance,Kiran,Mumbai,8,10,2026-01-21,2,5,4,Battery Weak,High,10,High,Low,Expired,2026-08-18,198,3.8,38,High,Yes,,0.0,Active
+DES0002,Desktop,Lenovo,Desktop Model 2,2020-12-10,82506,5,Finance,Kiran,Hyderabad,14,6,2026-01-29,4,2,4,USB Fault,,21,Low,Medium,Expired,2026-10-10,193,5.3,34,High,Yes,,0.0,Active
+DES0003,Desktop,Dell,Desktop Model 11,2023-05-24,35477,3,Admin,Rahul,Pune,14,9,2026-03-26,4,6,3,Heating,Medium,18,Medium,High,Expired,2026-07-15,274,2.9,43,High,Yes,,0.0,Active
+DES0004,Desktop,Acer,Desktop Model 7,2025-01-24,104244,2,Finance,Kiran,Hyderabad,11,10,2025-09-26,7,4,4,,Medium,31,Medium,High,Active,2026-07-25,236,1.2,55,Medium,No,,0.0,Active
+DES0005,Desktop,HP,Desktop Model 13,2025-01-13,76968,5,Finance,Kiran,Chennai,8,4,2025-07-31,3,4,2,Heating,Medium,49,Low,Low,Active,2026-10-14,149,1.3,54,High,No,,0.0,Active
+DES0006,Desktop,HP,Desktop Model 8,2021-12-13,6845,4,Finance,Ashok,Chennai,11,7,2025-08-22,1,4,4,Heating,High,22,High,Low,Expired,2026-06-28,266,4.3,32,High,Yes,,0.0,Active
+DES0007,Desktop,Acer,Desktop Model 19,2025-10-15,75341,2,Finance,Priya,Mumbai,2,10,2025-08-31,2,0,0,Paper Jam,Low,13,Medium,Low,Active,2026-07-23,43,0.5,98,Low,No,,0.0,Active
+DES0008,Desktop,Acer,Desktop Model 16,2025-09-17,111835,1,Sales,,Mumbai,2,6,2026-03-01,4,0,0,Paper Jam,Medium,35,High,Low,Expired,2026-06-03,230,0.6,98,Low,No,,0.0,Active
+DES0009,Desktop,HP,Desktop Model 2,2024-03-24,34536,3,HR,Kiran,Hyderabad,14,5,2026-03-23,4,2,1,USB Fault,,46,Low,Low,Active,2026-07-08,3,2.1,70,Medium,No,,0.0,Active
+DES0010,Desktop,Acer,Desktop Model 4,2023-10-16,62698,3,Finance,Priya,Mumbai,2,8,2025-10-07,7,5,2,No Display,Medium,37,Medium,Low,Active,2026-10-08,7,2.5,53,High,No,,0.0,Active
+DES0011,Desktop,HP,Desktop Model 8,2020-10-09,11195,5,Finance,,Bengaluru,13,4,2025-08-31,1,5,1,No Display,Low,51,High,Low,Expired,2026-07-13,166,5.5,32,High,Yes,,0.0,Active
+DES0012,Desktop,HP,Desktop Model 11,2023-05-26,30052,1,IT,,Mumbai,9,6,2026-02-01,7,3,0,Heating,High,40,Medium,Medium,Active,2026-05-27,14,2.9,72,Medium,No,,0.0,Active
+DES0013,Desktop,HP,Desktop Model 9,2022-12-24,65357,1,Finance,Sneha,Mumbai,2,10,2026-01-28,8,4,2,Battery Weak,Medium,21,High,Medium,Expired,2026-05-18,132,3.3,60,Medium,No,,0.0,Active
+DES0014,Desktop,HP,Desktop Model 4,2023-10-05,52137,3,Admin,Rahul,Hyderabad,14,5,2025-11-17,2,2,3,,Low,16,Medium,High,Expired,2026-08-26,72,2.5,58,Medium,No,,0.0,Active
+DES0015,Desktop,Lenovo,Desktop Model 14,2021-01-19,6314,4,IT,Priya,Pune,3,5,2026-02-05,2,0,4,USB Fault,Medium,18,High,Low,Active,2026-09-18,41,5.2,43,High,Yes,,0.0,Active
+DES0016,Desktop,HP,Desktop Model 7,2025-01-14,18962,5,IT,Kiran,Chennai,4,6,2026-04-11,1,4,3,,,48,High,Low,Expired,2026-07-12,145,1.3,51,High,No,,0.0,Active
+DES0017,Desktop,Acer,Desktop Model 5,2020-06-28,115296,3,IT,Rahul,Pune,14,10,2025-10-11,0,0,0,Heating,High,26,High,High,Active,2026-07-18,267,5.8,80,Low,No,,0.0,Active
+DES0018,Desktop,HP,Desktop Model 11,2021-01-08,103121,4,Sales,Ashok,Chennai,14,6,2026-02-20,7,4,0,No Display,Low,7,High,High,Active,2026-04-23,125,5.3,59,Medium,No,,0.0,Active
+DES0019,Desktop,Dell,Desktop Model 10,2025-01-10,33828,5,HR,Ashok,Hyderabad,12,5,2026-01-07,4,1,4,Battery Weak,,11,High,Low,Expired,2026-05-14,180,1.3,63,Medium,No,,0.0,Active
+DES0020,Desktop,Dell,Desktop Model 15,2024-12-19,65696,5,Sales,Priya,Hyderabad,2,6,2026-02-13,6,5,1,Heating,Medium,2,Low,Low,Expired,2026-07-28,85,1.3,71,Medium,No,,0.0,Active
+DES0021,Desktop,Dell,Desktop Model 13,2025-10-24,7811,3,Finance,Sneha,Bengaluru,14,7,2025-10-27,6,5,3,USB Fault,High,44,Medium,High,Active,2026-07-10,265,0.5,53,High,No,,0.0,Active
+DES0022,Desktop,Acer,Desktop Model 1,2024-05-17,48766,1,Sales,Rahul,Hyderabad,6,10,2025-09-07,3,5,2,USB Fault,Low,15,Low,Low,Expired,2026-07-28,233,1.9,65,Medium,No,,0.0,Active
+DES0023,Desktop,Lenovo,Desktop Model 20,2025-06-30,36839,5,HR,Kiran,Hyderabad,5,10,2026-02-13,8,6,0,Battery Weak,,2,Low,Low,Expired,2026-05-16,157,0.8,85,Low,No,,0.0,Active
+DES0024,Desktop,Lenovo,Desktop Model 3,2022-02-14,62134,5,Sales,Rahul,Mumbai,2,4,2025-07-29,2,5,1,Paper Jam,,7,High,Medium,Expired,2026-06-19,45,4.2,48,High,No,,0.0,Active
+DES0025,Desktop,HP,Desktop Model 13,2022-10-19,27370,5,Finance,Sneha,Pune,5,9,2025-08-15,7,6,3,Paper Jam,Low,39,Low,Medium,Active,2026-06-05,263,3.5,35,High,Yes,,0.0,Active
+DES0026,Desktop,HP,Desktop Model 8,2021-09-21,43461,5,Finance,Sneha,Chennai,5,6,2025-12-27,4,4,3,Battery Weak,Low,0,Low,High,Active,2026-09-20,179,4.6,40,High,Yes,,0.0,Active
+DES0027,Desktop,Acer,Desktop Model 12,2021-01-31,97392,1,Sales,Rahul,Bengaluru,7,7,2025-10-26,5,5,0,Heating,Medium,33,High,High,Expired,2026-08-28,49,5.2,51,High,No,,0.0,Active
+DES0028,Desktop,Dell,Desktop Model 1,2020-09-09,54794,5,Sales,Ashok,Mumbai,7,10,2025-06-28,2,2,1,No Display,High,26,High,High,Active,2026-07-24,232,5.6,63,Medium,No,,0.0,Active
+DES0029,Desktop,Acer,Desktop Model 17,2020-11-19,73791,5,Admin,,Chennai,1,6,2025-08-04,6,2,2,No Display,High,18,Low,High,Expired,2026-05-25,224,5.4,50,High,No,,0.0,Active
+DES0030,Desktop,Lenovo,Desktop Model 11,2021-10-16,111544,5,IT,Priya,Bengaluru,7,10,2026-04-11,0,4,1,Battery Weak,High,5,High,Medium,Expired,2026-09-02,160,4.5,64,Medium,No,,0.0,Active
+DES0031,Desktop,Acer,Desktop Model 13,2021-02-12,61849,3,HR,Kiran,Chennai,8,9,2026-04-11,1,4,4,USB Fault,Medium,46,Low,Medium,Expired,2026-08-24,206,5.2,26,High,Yes,,0.0,Active
+DES0032,Desktop,Acer,Desktop Model 20,2024-04-16,118853,5,Finance,,Pune,12,7,2026-02-28,2,1,3,Paper Jam,High,31,Medium,Low,Expired,2026-08-27,90,2.0,67,Medium,No,,0.0,Active
+DES0033,Desktop,Acer,Desktop Model 6,2024-10-12,69689,3,Sales,Rahul,Pune,4,6,2025-09-17,2,5,2,Battery Weak,Low,44,Medium,High,Active,2026-10-12,211,1.5,53,High,No,,0.0,Active
+DES0034,Desktop,Dell,Desktop Model 10,2025-11-25,53109,1,Sales,Ashok,Hyderabad,4,9,2026-01-17,7,6,0,USB Fault,High,19,High,High,Active,2026-09-12,102,0.4,82,Low,No,,0.0,Active
+DES0035,Desktop,Dell,Desktop Model 1,2021-05-30,14120,1,IT,Kiran,Mumbai,14,5,2025-08-20,6,4,0,Battery Weak,Low,9,High,High,Expired,2026-05-24,122,4.9,59,Medium,No,,0.0,Active
+DES0036,Desktop,Dell,Desktop Model 19,2022-01-19,9260,3,IT,Sneha,Pune,7,6,2026-04-06,0,2,1,Heating,,2,High,Low,Expired,2026-05-01,123,4.2,68,Medium,No,,0.0,Active
+DES0037,Desktop,HP,Desktop Model 11,2023-03-23,1807,4,Finance,Sneha,Pune,5,8,2025-08-06,1,1,0,Heating,,10,High,High,Active,2026-08-01,159,3.1,90,Low,No,,0.0,Active
+DES0038,Desktop,HP,Desktop Model 3,2021-07-20,23736,2,Finance,Sneha,Bengaluru,1,10,2025-11-19,6,5,3,USB Fault,High,1,Low,Medium,Expired,2026-07-12,207,4.7,43,High,Yes,,0.0,Active
+DES0039,Desktop,HP,Desktop Model 13,2025-04-14,26060,4,Finance,Priya,Bengaluru,7,6,2026-03-30,4,0,3,,Low,52,Medium,Low,Active,2026-05-21,48,1.0,72,Medium,No,,0.0,Active
+DES0040,Desktop,HP,Desktop Model 18,2023-10-26,59105,4,IT,Rahul,Chennai,6,10,2025-12-27,6,2,4,No Display,Medium,53,Medium,Medium,Active,2026-06-15,232,2.5,52,High,No,,0.0,Active
+DES0041,Desktop,Lenovo,Desktop Model 18,2024-07-20,33276,4,Sales,Kiran,Bengaluru,3,7,2026-02-13,8,5,2,Battery Weak,High,38,High,Medium,Active,2026-10-03,291,1.7,55,Medium,No,,0.0,Active
+DES0042,Desktop,Dell,Desktop Model 6,2024-05-23,102729,2,Finance,Rahul,Hyderabad,2,9,2025-07-03,5,2,0,USB Fault,High,24,Low,Low,Expired,2026-05-10,116,1.9,92,Low,No,,0.0,Active
+DES0043,Desktop,Acer,Desktop Model 15,2022-10-14,102580,2,Finance,Rahul,Hyderabad,6,6,2025-10-19,6,1,3,Battery Weak,,18,Low,Medium,Expired,2026-09-25,51,3.5,58,Medium,No,,0.0,Active
+DES0044,Desktop,HP,Desktop Model 2,2023-12-25,54039,1,Sales,Rahul,Mumbai,4,8,2025-11-12,2,2,0,No Display,Low,17,High,Medium,Active,2026-09-09,117,2.3,89,Low,No,,0.0,Active
+DES0045,Desktop,Lenovo,Desktop Model 1,2020-06-08,15663,3,HR,Kiran,Pune,12,7,2026-03-23,3,5,4,,Low,16,Low,Medium,Active,2026-07-15,45,5.9,18,High,Yes,,0.0,Active
+DES0046,Desktop,HP,Desktop Model 9,2021-05-05,70117,1,Finance,Sneha,Mumbai,6,8,2025-08-02,7,5,3,USB Fault,Low,47,High,High,Active,2026-08-05,263,5.0,28,High,Yes,,0.0,Active
+DES0047,Desktop,Lenovo,Desktop Model 6,2024-08-03,72618,2,IT,Kiran,Chennai,4,9,2026-03-17,2,3,1,Paper Jam,High,2,Medium,Low,Active,2026-09-27,160,1.7,84,Low,No,,0.0,Active
+DES0048,Desktop,HP,Desktop Model 8,2024-06-25,1770,5,Admin,Rahul,Chennai,12,7,2025-11-14,2,1,3,,Medium,42,High,High,Active,2026-07-12,61,1.8,66,Medium,No,,0.0,Active
+DES0049,Desktop,HP,Desktop Model 20,2021-04-04,61447,4,IT,Ashok,Chennai,1,9,2025-10-14,7,6,1,Heating,Low,43,Low,Medium,Expired,2026-06-07,57,5.0,41,High,Yes,,0.0,Active
+DES0050,Desktop,Acer,Desktop Model 15,2022-07-22,75604,3,Finance,Rahul,Pune,2,6,2026-03-24,0,3,0,No Display,,10,Low,High,Expired,2026-09-09,136,3.7,73,Medium,No,,0.0,Active
+DES0051,Desktop,HP,Desktop Model 18,2024-10-19,43180,1,Finance,Ashok,Chennai,11,7,2025-12-09,3,5,3,Battery Weak,Medium,27,High,Low,Active,2026-07-28,75,1.5,51,High,No,,0.0,Active
+DES0052,Desktop,HP,Desktop Model 4,2022-09-12,103841,3,Sales,Priya,Mumbai,3,8,2025-10-16,5,2,1,Heating,High,40,Low,High,Expired,2026-06-21,123,3.6,68,Medium,No,,0.0,Active
+DES0053,Desktop,Acer,Desktop Model 2,2025-05-16,29369,4,Admin,Sneha,Bengaluru,5,10,2025-06-23,1,0,0,Heating,Medium,36,Low,Low,Expired,2026-09-28,206,0.9,98,Low,No,,0.0,Active
+DES0054,Desktop,HP,Desktop Model 12,2025-01-05,1367,1,Sales,Kiran,Mumbai,3,5,2025-11-22,1,0,3,,Low,30,High,High,Expired,2026-07-13,33,1.3,72,Medium,No,,0.0,Active
+DES0055,Desktop,HP,Desktop Model 13,2021-02-06,39763,1,Admin,Kiran,Chennai,10,9,2026-01-06,7,0,1,Battery Weak,High,57,High,Medium,Expired,2026-09-01,80,5.2,67,Medium,No,,0.0,Active
+DES0056,Desktop,Dell,Desktop Model 11,2021-07-09,80842,3,Sales,Kiran,Mumbai,6,10,2025-08-13,2,4,4,Paper Jam,High,5,High,High,Active,2026-06-05,114,4.8,38,High,Yes,,0.0,Active
+DES0057,Desktop,Lenovo,Desktop Model 18,2021-01-01,77122,4,Finance,Kiran,Bengaluru,10,9,2025-09-03,6,5,0,Paper Jam,Low,9,Low,Low,Active,2026-09-05,58,5.3,59,Medium,No,,0.0,Active
+DES0058,Desktop,HP,Desktop Model 17,2023-07-16,88849,3,Admin,Rahul,Pune,8,4,2025-12-22,8,6,2,USB Fault,Low,41,High,High,Active,2026-07-31,38,2.8,37,High,Yes,,0.0,Active
+DES0059,Desktop,Dell,Desktop Model 17,2021-02-02,14381,4,Admin,Kiran,Bengaluru,4,8,2025-07-02,7,1,4,Battery Weak,Medium,35,Medium,High,Active,2026-07-30,122,5.2,41,High,Yes,,0.0,Active
+DES0060,Desktop,HP,Desktop Model 15,2025-06-28,40312,1,IT,Sneha,Hyderabad,10,9,2026-01-03,1,2,0,,High,0,Low,Medium,Expired,2026-10-09,6,0.8,98,Low,No,,0.0,Active
+DES0061,Desktop,Lenovo,Desktop Model 16,2023-02-25,6702,5,Finance,Ashok,Chennai,9,8,2025-10-31,1,0,1,Battery Weak,Medium,23,Medium,Medium,Active,2026-10-12,229,3.1,85,Low,No,,0.0,Active
+DES0062,Desktop,Dell,Desktop Model 16,2025-10-12,15472,1,Finance,Rahul,Bengaluru,9,4,2025-11-19,6,6,4,Heating,High,28,High,High,Expired,2026-08-09,8,0.5,37,High,Yes,,0.0,Active
+DES0063,Desktop,Acer,Desktop Model 2,2025-09-28,105917,1,HR,Rahul,Pune,14,8,2025-09-28,7,2,1,Heating,,31,Medium,Low,Active,2026-07-19,169,0.6,88,Low,No,,0.0,Active
+DES0064,Desktop,Dell,Desktop Model 7,2023-08-05,23246,3,Admin,Priya,Pune,8,8,2025-09-30,5,2,1,Paper Jam,Low,37,Medium,High,Expired,2026-07-12,117,2.7,74,Medium,No,,0.0,Active
+DES0065,Desktop,Dell,Desktop Model 5,2025-10-15,96284,2,Finance,Sneha,Chennai,2,8,2025-08-03,4,1,3,Paper Jam,Medium,56,High,Low,Active,2026-06-08,219,0.5,73,Medium,No,,0.0,Active
+DES0066,Desktop,HP,Desktop Model 5,2024-11-28,90303,1,Finance,Priya,Chennai,9,10,2025-12-12,5,2,2,USB Fault,,50,Medium,Low,Expired,2026-10-06,166,1.4,76,Medium,No,,0.0,Active
+DES0067,Desktop,HP,Desktop Model 12,2020-08-14,20766,2,IT,Ashok,Mumbai,7,5,2025-08-31,6,4,2,USB Fault,High,57,Low,High,Active,2026-05-24,155,5.7,28,High,Yes,,0.0,Active
+DES0068,Desktop,Lenovo,Desktop Model 3,2022-07-24,25934,5,HR,Kiran,Bengaluru,5,9,2025-06-23,5,2,4,No Display,High,35,High,Medium,Active,2026-08-20,164,3.7,47,High,No,,0.0,Active
+DES0069,Desktop,HP,Desktop Model 9,2024-01-21,32051,1,IT,Ashok,Mumbai,8,4,2026-01-04,4,2,2,USB Fault,Low,34,Low,Low,Active,2026-05-21,25,2.2,62,Medium,No,,0.0,Active
+DES0070,Desktop,HP,Desktop Model 1,2025-02-17,25664,3,Sales,,Hyderabad,11,9,2025-11-02,0,0,4,Heating,High,21,Medium,High,Active,2026-10-01,249,1.2,75,Medium,No,,0.0,Active
+DES0071,Desktop,Acer,Desktop Model 2,2021-06-22,12429,5,Finance,Sneha,Pune,7,4,2025-12-06,7,4,2,Battery Weak,Low,11,Medium,High,Expired,2026-05-02,213,4.8,41,High,Yes,,0.0,Active
+DES0072,Desktop,HP,Desktop Model 5,2022-04-30,70400,1,Finance,Priya,Mumbai,6,5,2025-07-15,8,1,0,Heating,High,1,Low,High,Expired,2026-08-18,17,4.0,81,Low,No,,0.0,Active
+DES0073,Desktop,Lenovo,Desktop Model 12,2022-07-21,69592,5,Finance,Rahul,Chennai,1,7,2025-07-05,7,5,4,Battery Weak,High,45,Low,High,Active,2026-07-29,47,3.7,26,High,Yes,,0.0,Active
+DES0074,Desktop,HP,Desktop Model 18,2025-09-15,102891,2,Finance,Kiran,Chennai,12,4,2026-01-30,2,4,1,,Medium,7,High,Low,Expired,2026-06-19,227,0.6,75,Medium,No,,0.0,Active
+DES0075,Desktop,Acer,Desktop Model 15,2020-06-04,28799,3,HR,Ashok,Hyderabad,2,10,2025-09-23,5,1,2,Battery Weak,Medium,57,High,Medium,Expired,2026-07-23,115,5.9,52,High,No,,0.0,Active
+DES0076,Desktop,Acer,Desktop Model 8,2025-09-04,31327,3,IT,Priya,Mumbai,11,9,2025-11-25,4,2,0,No Display,Medium,16,High,Low,Expired,2026-06-25,70,0.6,98,Low,No,,0.0,Active
+DES0077,Desktop,Acer,Desktop Model 8,2022-08-27,22180,3,Sales,Kiran,Mumbai,4,4,2025-06-24,0,2,0,Heating,High,21,Low,Medium,Active,2026-08-07,72,3.6,72,Medium,No,,0.0,Active
+DES0078,Desktop,HP,Desktop Model 1,2022-09-07,18482,3,IT,Kiran,Chennai,2,4,2026-01-20,7,5,0,,,51,Low,Medium,Expired,2026-09-29,204,3.6,51,High,No,,0.0,Active
+DES0079,Desktop,Dell,Desktop Model 2,2022-04-04,18672,5,Sales,Rahul,Pune,7,5,2026-02-22,0,0,4,Battery Weak,High,15,Low,Low,Active,2026-08-20,70,4.0,51,High,No,,0.0,Active
+DES0080,Desktop,HP,Desktop Model 18,2021-03-19,66631,1,Sales,Priya,Mumbai,2,9,2025-10-20,3,0,1,Heating,Low,14,Medium,High,Active,2026-04-21,136,5.1,77,Medium,No,,0.0,Active
+DES0081,Desktop,Dell,Desktop Model 14,2023-01-02,104483,5,Finance,Priya,Hyderabad,6,8,2026-03-26,7,0,0,USB Fault,High,12,High,Medium,Expired,2026-06-25,205,3.3,94,Low,No,,0.0,Active
+DES0082,Desktop,HP,Desktop Model 13,2021-04-15,100740,4,Admin,Rahul,Hyderabad,4,7,2025-08-03,4,2,4,,,26,Low,Low,Active,2026-05-10,18,5.0,37,High,Yes,,0.0,Active
+DES0083,Desktop,Acer,Desktop Model 18,2025-06-19,88557,3,Admin,Kiran,Hyderabad,8,9,2025-08-19,8,3,4,Paper Jam,,20,Low,High,Expired,2026-07-17,33,0.8,62,Medium,No,,0.0,Active
+DES0084,Desktop,Lenovo,Desktop Model 3,2021-08-10,83431,5,IT,Kiran,Chennai,5,9,2025-08-17,5,4,2,USB Fault,,39,High,Low,Active,2026-05-04,271,4.7,46,High,No,,0.0,Active
+DES0085,Desktop,Lenovo,Desktop Model 8,2021-12-08,89300,2,IT,,Mumbai,3,5,2026-03-25,5,4,1,No Display,High,33,Medium,Low,Expired,2026-05-27,129,4.4,49,High,No,,0.0,Active
+DES0086,Desktop,Lenovo,Desktop Model 15,2021-10-24,87800,1,Finance,Sneha,Chennai,8,9,2026-02-18,7,0,2,,,22,High,Low,Active,2026-04-19,67,4.5,71,Medium,No,,0.0,Active
+DES0087,Desktop,Lenovo,Desktop Model 17,2021-11-27,45576,4,Finance,Ashok,Pune,4,5,2026-04-16,4,3,4,Battery Weak,Medium,42,Medium,High,Expired,2026-07-09,131,4.4,28,High,Yes,,0.0,Active
+DES0088,Desktop,Acer,Desktop Model 3,2023-04-23,27434,2,Admin,Priya,Pune,13,8,2025-10-08,0,2,3,,,5,Medium,Medium,Active,2026-07-02,209,3.0,63,Medium,No,,0.0,Active
+DES0089,Desktop,Lenovo,Desktop Model 8,2021-03-09,51509,5,IT,Kiran,Bengaluru,14,6,2025-06-23,5,5,4,Battery Weak,Medium,51,Medium,Low,Active,2026-08-10,195,5.1,14,High,Yes,,0.0,Active
+DES0090,Desktop,Dell,Desktop Model 4,2021-08-11,78696,5,Admin,Sneha,Mumbai,7,9,2025-08-17,2,4,3,Battery Weak,,31,Medium,Medium,Active,2026-08-27,5,4.7,40,High,Yes,,0.0,Active
+DES0091,Desktop,Dell,Desktop Model 10,2023-06-01,73594,3,Admin,Sneha,Hyderabad,2,8,2025-12-24,1,5,1,USB Fault,Low,25,Low,Medium,Active,2026-06-12,289,2.9,61,Medium,No,,0.0,Active
+DES0092,Desktop,Acer,Desktop Model 2,2020-12-04,73139,4,Sales,Rahul,Mumbai,14,6,2026-03-22,2,0,1,Paper Jam,High,45,Low,High,Active,2026-06-04,276,5.4,63,Medium,No,,0.0,Active
+DES0093,Desktop,Acer,Desktop Model 9,2022-12-09,88025,3,Sales,Sneha,Pune,7,6,2026-03-21,4,4,2,Paper Jam,Medium,5,Medium,Medium,Expired,2026-07-05,104,3.4,55,Medium,No,,0.0,Active
+DES0094,Desktop,Lenovo,Desktop Model 15,2024-07-17,87025,4,Sales,Rahul,Chennai,13,9,2025-10-24,3,0,1,No Display,Low,34,High,Medium,Active,2026-09-01,35,1.7,93,Low,No,,0.0,Active
+DES0095,Desktop,HP,Desktop Model 15,2021-06-08,39211,2,IT,Kiran,Pune,8,6,2025-09-21,7,4,2,Heating,Medium,2,Low,Low,Expired,2026-09-28,64,4.9,46,High,No,,0.0,Active
+DES0096,Desktop,Acer,Desktop Model 6,2025-06-21,2860,5,IT,Sneha,Bengaluru,11,8,2025-11-17,3,1,0,USB Fault,Medium,52,Low,High,Active,2026-08-28,52,0.8,96,Low,No,,0.0,Active
+DES0097,Desktop,Dell,Desktop Model 14,2020-10-18,30329,3,Admin,,Mumbai,3,4,2026-03-18,2,0,1,Battery Weak,Medium,50,Medium,Medium,Active,2026-09-14,164,5.5,57,Medium,No,,0.0,Active
+DES0098,Desktop,HP,Desktop Model 5,2024-04-17,105775,2,Admin,Ashok,Chennai,7,8,2026-01-27,4,2,2,Heating,Low,20,Low,Medium,Active,2026-06-04,221,2.0,74,Medium,No,,0.0,Active
+DES0099,Desktop,Lenovo,Desktop Model 4,2022-04-14,87179,2,Sales,Kiran,Hyderabad,5,4,2025-08-09,5,5,3,Battery Weak,,7,Low,Low,Expired,2026-06-28,156,4.0,34,High,Yes,,0.0,Active
+DES0100,Desktop,HP,Desktop Model 19,2025-01-10,40303,1,Sales,Kiran,Hyderabad,1,6,2025-10-22,3,1,1,Heating,High,30,Low,Low,Expired,2026-07-16,231,1.3,85,Low,No,,0.0,Active
+AC0001,AC,Daikin,AC Model 4,2020-08-16,104248,3,HR,,Pune,8,6,2026-02-27,8,1,2,Battery Weak,Medium,47,High,Medium,Expired,2026-04-27,18,5.7,47,High,No,,0.0,Active
+AC0002,AC,Daikin,AC Model 14,2025-07-29,76758,3,HR,Priya,Bengaluru,6,7,2026-01-20,1,4,4,Paper Jam,Low,6,High,Medium,Expired,2026-05-26,134,0.7,57,Medium,No,,0.0,Active
+AC0003,AC,Samsung,AC Model 9,2024-12-18,71252,5,HR,Priya,Mumbai,4,5,2026-01-23,8,0,1,Battery Weak,High,7,Medium,Low,Expired,2026-07-30,285,1.3,93,Low,No,,0.0,Active
+AC0004,AC,Daikin,AC Model 4,2023-09-27,2980,1,HR,Sneha,Pune,4,10,2025-12-20,1,1,1,Heating,Medium,46,Medium,Low,Expired,2026-07-27,266,2.6,82,Low,No,,0.0,Active
+AC0005,AC,LG,AC Model 19,2024-10-16,29524,2,IT,Kiran,Pune,12,4,2026-03-16,3,2,4,Battery Weak,High,56,Low,Low,Active,2026-09-23,90,1.5,46,High,No,,0.0,Active
+AC0006,AC,Samsung,AC Model 19,2022-08-13,24960,1,Finance,Sneha,Mumbai,1,10,2026-03-02,3,2,0,Heating,Medium,51,Low,Medium,Active,2026-06-09,102,3.7,78,Medium,No,,0.0,Active
+AC0007,AC,LG,AC Model 16,2023-07-23,5945,4,Sales,Priya,Hyderabad,13,4,2026-03-15,3,5,2,,Low,45,Medium,Medium,Active,2026-10-01,179,2.7,42,High,Yes,,0.0,Active
+AC0008,AC,Samsung,AC Model 5,2024-03-14,34987,3,HR,,Mumbai,14,10,2026-01-22,6,6,3,No Display,High,43,High,High,Active,2026-05-05,130,2.1,45,High,No,,0.0,Active
+AC0009,AC,Daikin,AC Model 16,2023-06-02,76366,1,Admin,,Mumbai,13,7,2025-10-23,6,1,1,No Display,Low,37,Low,High,Expired,2026-10-04,219,2.9,76,Medium,No,,0.0,Active
+AC0010,AC,LG,AC Model 4,2022-08-08,116107,4,Admin,Sneha,Pune,5,8,2025-08-25,2,0,2,Paper Jam,Medium,31,Low,Medium,Expired,2026-08-15,17,3.7,72,Medium,No,,0.0,Active
+AC0011,AC,Samsung,AC Model 14,2022-09-29,87638,5,IT,Ashok,Bengaluru,11,5,2026-03-26,6,2,0,Heating,,17,Medium,Medium,Active,2026-07-19,86,3.5,76,Medium,No,,0.0,Active
+AC0012,AC,Voltas,AC Model 16,2023-07-04,42745,5,Sales,Rahul,Bengaluru,7,7,2025-07-21,0,2,4,Battery Weak,Medium,56,Low,Low,Expired,2026-09-09,129,2.8,44,High,Yes,,0.0,Active
+AC0013,AC,Samsung,AC Model 5,2022-01-25,99740,3,Admin,Ashok,Pune,10,9,2025-10-29,7,5,0,Paper Jam,High,35,Medium,Medium,Expired,2026-08-29,31,4.2,61,Medium,No,,0.0,Active
+AC0014,AC,LG,AC Model 4,2020-06-07,74061,4,Admin,Priya,Pune,3,4,2025-08-25,0,3,2,Paper Jam,,44,Low,Low,Expired,2026-05-24,97,5.9,33,High,Yes,,0.0,Active
+AC0015,AC,Voltas,AC Model 8,2020-04-28,39164,5,HR,Sneha,Pune,7,9,2026-03-04,6,0,3,No Display,High,11,High,Medium,Expired,2026-05-29,295,6.0,56,Medium,No,,0.0,Active
+AC0016,AC,Voltas,AC Model 5,2020-06-17,27317,5,HR,Rahul,Chennai,12,8,2025-07-24,2,6,0,,High,50,Low,High,Expired,2026-07-25,185,5.8,41,High,Yes,,0.0,Active
+AC0017,AC,Daikin,AC Model 20,2023-12-03,43060,4,Admin,Ashok,Chennai,6,7,2025-09-27,5,2,2,No Display,,57,Medium,Low,Active,2026-09-24,231,2.4,62,Medium,No,,0.0,Active
+AC0018,AC,Voltas,AC Model 2,2020-05-25,20932,3,Sales,Sneha,Pune,14,5,2025-09-18,1,6,3,Paper Jam,,40,Medium,High,Expired,2026-08-31,148,5.9,13,High,Yes,,0.0,Active
+AC0019,AC,LG,AC Model 18,2024-08-29,109350,5,Finance,Priya,Pune,6,4,2025-12-02,3,2,3,Battery Weak,Low,49,High,High,Expired,2026-05-16,158,1.6,55,Medium,No,,0.0,Active
+AC0020,AC,LG,AC Model 13,2024-02-28,52707,3,Admin,Sneha,Mumbai,13,9,2025-10-26,5,5,1,Heating,Medium,46,High,High,Expired,2026-10-06,148,2.1,63,Medium,No,,0.0,Active
+AC0021,AC,Samsung,AC Model 3,2024-07-09,66815,1,Sales,,Bengaluru,10,4,2025-09-07,6,1,2,Heating,High,43,High,Low,Active,2026-06-13,123,1.8,68,Medium,No,,0.0,Active
+AC0022,AC,Samsung,AC Model 10,2020-05-28,18206,4,Sales,Priya,Hyderabad,13,4,2025-07-30,4,0,2,USB Fault,Medium,57,Low,Medium,Active,2026-07-19,292,5.9,45,High,No,,0.0,Active
+AC0023,AC,LG,AC Model 4,2025-02-19,110916,3,IT,Ashok,Mumbai,11,8,2026-02-04,7,2,0,Paper Jam,Low,44,Medium,High,Active,2026-04-28,276,1.2,90,Low,No,,0.0,Active
+AC0024,AC,Voltas,AC Model 11,2020-10-10,70558,5,IT,Rahul,Pune,13,6,2025-12-31,4,0,3,USB Fault,Low,14,Low,Low,Active,2026-08-25,138,5.5,52,High,No,,0.0,Active
+AC0025,AC,LG,AC Model 19,2021-04-07,15729,4,Admin,Kiran,Pune,7,6,2025-12-22,0,2,0,Paper Jam,High,40,High,Medium,Active,2026-09-29,245,5.0,64,Medium,No,,0.0,Active
+AC0026,AC,Samsung,AC Model 7,2024-07-09,45784,5,IT,Ashok,Mumbai,3,9,2025-11-23,3,3,3,Battery Weak,Low,43,Medium,Low,Active,2026-06-24,104,1.8,60,Medium,No,,0.0,Active
+AC0027,AC,LG,AC Model 3,2022-09-12,47387,2,Admin,Ashok,Pune,5,9,2025-07-05,5,5,0,,Medium,58,High,High,Expired,2026-07-17,157,3.6,60,Medium,No,,0.0,Active
+AC0028,AC,Samsung,AC Model 1,2024-11-02,106445,4,HR,Priya,Hyderabad,14,6,2026-01-28,5,0,1,No Display,,44,Low,Medium,Expired,2026-08-17,66,1.5,86,Low,No,,0.0,Active
+AC0029,AC,Samsung,AC Model 7,2024-10-19,47375,3,HR,Rahul,Chennai,14,8,2025-07-25,6,4,4,,,16,Low,Medium,Active,2026-05-23,7,1.5,52,High,No,,0.0,Active
+AC0030,AC,LG,AC Model 1,2024-10-09,107588,1,Admin,Ashok,Bengaluru,10,7,2025-07-17,1,1,4,Paper Jam,High,34,High,High,Expired,2026-08-20,106,1.5,61,Medium,No,,0.0,Active
+AC0031,AC,Samsung,AC Model 4,2025-12-08,13852,5,IT,Rahul,Mumbai,8,6,2025-06-28,7,1,1,Battery Weak,Low,57,Medium,Low,Expired,2026-10-01,123,0.4,85,Low,No,,0.0,Active
+AC0032,AC,LG,AC Model 16,2020-10-02,79521,4,HR,,Bengaluru,13,5,2025-12-20,0,5,3,No Display,Medium,38,High,High,Active,2026-06-19,49,5.5,20,High,Yes,,0.0,Active
+AC0033,AC,LG,AC Model 13,2023-10-11,32516,2,HR,Kiran,Pune,7,7,2025-12-03,0,6,0,Heating,,2,Low,Medium,Active,2026-05-12,96,2.5,69,Medium,No,,0.0,Active
+AC0034,AC,Voltas,AC Model 4,2024-05-31,67821,4,HR,Ashok,Hyderabad,9,8,2026-03-04,8,6,4,USB Fault,Low,10,High,Low,Expired,2026-08-13,204,1.9,41,High,Yes,,0.0,Active
+AC0035,AC,Samsung,AC Model 7,2025-12-07,17010,2,Admin,Ashok,Pune,2,5,2025-07-11,8,4,1,Paper Jam,Low,1,Low,High,Active,2026-05-13,46,0.4,79,Medium,No,,0.0,Active
+AC0036,AC,Voltas,AC Model 5,2021-11-24,65767,5,Sales,Priya,Bengaluru,1,10,2026-03-07,1,2,2,Battery Weak,Low,19,High,High,Active,2026-08-29,198,4.4,64,Medium,No,,0.0,Active
+AC0037,AC,Daikin,AC Model 3,2020-11-28,3826,1,HR,,Bengaluru,14,9,2025-09-08,0,3,4,Heating,High,36,Medium,Medium,Active,2026-06-21,154,5.4,31,High,Yes,,0.0,Active
+AC0038,AC,Daikin,AC Model 15,2022-02-10,22356,4,Sales,Priya,Chennai,13,4,2025-12-10,0,0,2,No Display,Low,24,Medium,Low,Expired,2026-07-11,1,4.2,62,Medium,No,,0.0,Active
+AC0039,AC,LG,AC Model 2,2023-05-05,109192,3,Admin,,Chennai,6,5,2026-03-15,8,2,0,Battery Weak,,34,Low,Low,Active,2026-10-01,276,3.0,75,Medium,No,,0.0,Active
+AC0040,AC,LG,AC Model 7,2023-04-10,29581,3,HR,,Chennai,7,10,2026-02-15,2,3,4,USB Fault,,44,High,High,Active,2026-10-11,146,3.0,46,High,No,,0.0,Active
+AC0041,AC,LG,AC Model 7,2021-08-20,85035,3,Sales,,Pune,3,4,2026-03-12,1,1,2,,,16,Medium,Low,Active,2026-05-05,275,4.7,56,Medium,No,,0.0,Active
+AC0042,AC,LG,AC Model 16,2025-11-09,85987,5,Finance,Sneha,Bengaluru,2,5,2025-12-07,4,0,2,No Display,,4,High,High,Active,2026-08-09,49,0.4,91,Low,No,,0.0,Active
+AC0043,AC,LG,AC Model 13,2020-11-08,109627,2,HR,Rahul,Chennai,11,5,2025-10-27,4,2,2,USB Fault,Low,53,Low,Low,Active,2026-05-28,160,5.4,41,High,Yes,,0.0,Active
+AC0044,AC,LG,AC Model 2,2023-01-26,51202,3,HR,Kiran,Pune,4,7,2026-03-16,1,1,0,Paper Jam,Low,9,Medium,Low,Expired,2026-07-20,278,3.2,88,Low,No,,0.0,Active
+AC0045,AC,Voltas,AC Model 12,2024-01-16,49002,2,Sales,,Hyderabad,14,9,2025-12-10,2,1,2,Paper Jam,,50,Low,Low,Active,2026-06-13,197,2.3,73,Medium,No,,0.0,Active
+AC0046,AC,LG,AC Model 2,2021-12-03,14055,4,Finance,Rahul,Chennai,1,10,2025-08-18,7,1,3,No Display,Low,16,Low,Medium,Expired,2026-05-11,208,4.4,61,Medium,No,,0.0,Active
+AC0047,AC,Daikin,AC Model 14,2024-09-12,58706,1,HR,Rahul,Hyderabad,5,5,2025-10-14,7,3,3,No Display,Medium,59,Medium,High,Active,2026-05-06,261,1.6,50,High,No,,0.0,Active
+AC0048,AC,Samsung,AC Model 4,2023-07-12,8851,4,Sales,Ashok,Bengaluru,9,8,2026-01-19,8,3,1,Paper Jam,Medium,36,Low,Low,Expired,2026-06-24,240,2.8,69,Medium,No,,0.0,Active
+AC0049,AC,Samsung,AC Model 11,2020-11-07,13836,2,Finance,,Chennai,2,10,2026-02-14,7,6,1,No Display,High,4,Low,High,Active,2026-09-25,264,5.4,49,High,No,,0.0,Active
+AC0050,AC,LG,AC Model 18,2025-09-29,85990,2,Admin,,Pune,3,9,2025-10-12,2,5,3,No Display,High,43,High,Low,Expired,2026-10-03,94,0.5,57,Medium,No,,0.0,Active
+AC0051,AC,LG,AC Model 15,2023-06-23,29438,1,Finance,Sneha,Bengaluru,14,9,2026-01-08,4,0,4,,High,29,High,Low,Active,2026-07-29,13,2.8,63,Medium,No,,0.0,Active
+AC0052,AC,Daikin,AC Model 3,2024-03-02,63528,3,Sales,,Mumbai,11,7,2025-12-29,3,0,2,Heating,,60,Low,Medium,Expired,2026-06-26,116,2.1,73,Medium,No,,0.0,Active
+AC0053,AC,Samsung,AC Model 1,2022-05-30,75525,3,IT,Rahul,Hyderabad,3,6,2025-12-05,7,0,3,No Display,,11,Low,Medium,Active,2026-09-08,62,3.9,62,Medium,No,,0.0,Active
+AC0054,AC,Daikin,AC Model 19,2022-12-13,43102,1,IT,Rahul,Mumbai,3,5,2026-03-06,7,3,1,No Display,High,58,High,High,Active,2026-05-26,138,3.3,56,Medium,No,,0.0,Active
+AC0055,AC,LG,AC Model 1,2021-06-12,119484,3,HR,Priya,Bengaluru,14,10,2026-02-05,6,0,0,Battery Weak,,27,Medium,High,Active,2026-08-10,125,4.8,86,Low,No,,0.0,Active
+AC0056,AC,Voltas,AC Model 17,2020-06-01,74178,2,Admin,Ashok,Pune,5,9,2025-06-28,6,5,4,Heating,High,37,High,Low,Expired,2026-07-20,269,5.9,18,High,Yes,,0.0,Active
+AC0057,AC,LG,AC Model 20,2023-02-18,90441,4,IT,,Chennai,13,9,2026-04-12,7,5,0,No Display,High,44,High,High,Active,2026-08-15,167,3.2,65,Medium,No,,0.0,Active
+AC0058,AC,Samsung,AC Model 13,2023-05-30,18554,2,Finance,,Chennai,7,8,2025-08-06,5,3,0,Heating,Medium,13,High,Low,Expired,2026-05-16,19,2.9,81,Low,No,,0.0,Active
+AC0059,AC,LG,AC Model 16,2020-04-20,77330,4,Finance,Kiran,Pune,6,7,2025-10-22,6,1,3,Paper Jam,Medium,39,Medium,High,Active,2026-10-08,83,6.0,41,High,Yes,,0.0,Active
+AC0060,AC,Voltas,AC Model 18,2021-08-08,85159,2,IT,,Pune,13,10,2026-01-06,5,2,0,Paper Jam,High,40,Low,Low,Expired,2026-10-05,24,4.7,74,Medium,No,,0.0,Active
+AC0061,AC,Voltas,AC Model 1,2023-10-18,10181,1,IT,Ashok,Bengaluru,1,7,2026-01-18,3,0,4,Heating,High,34,High,Low,Active,2026-04-24,59,2.5,60,Medium,No,,0.0,Active
+AC0062,AC,Voltas,AC Model 3,2025-02-04,69462,3,Finance,Priya,Mumbai,12,7,2025-08-14,4,0,1,Paper Jam,Low,9,Low,Medium,Active,2026-06-24,47,1.2,97,Low,No,,0.0,Active
+AC0063,AC,Daikin,AC Model 11,2025-04-23,45787,5,Admin,Rahul,Bengaluru,10,6,2025-07-04,0,4,0,Heating,,44,Medium,Medium,Active,2026-06-15,160,1.0,77,Medium,No,,0.0,Active
+AC0064,AC,Daikin,AC Model 7,2025-03-18,105058,4,Admin,Rahul,Pune,2,4,2025-08-18,6,6,3,Heating,Low,6,Low,High,Active,2026-05-15,235,1.1,46,High,No,,0.0,Active
+AC0065,AC,Voltas,AC Model 2,2023-04-27,5050,2,HR,Rahul,Pune,5,7,2025-12-29,7,6,2,USB Fault,Medium,32,Low,Low,Expired,2026-10-04,134,3.0,44,High,Yes,,0.0,Active
+AC0066,AC,Voltas,AC Model 10,2024-07-19,52972,3,Sales,,Chennai,1,7,2025-11-06,1,1,0,Paper Jam,Low,14,Medium,High,Active,2026-05-26,90,1.7,96,Low,No,,0.0,Active
+AC0067,AC,LG,AC Model 17,2023-04-09,95157,5,Finance,,Mumbai,9,6,2025-11-08,1,3,0,Battery Weak,Low,12,High,Medium,Expired,2026-08-19,35,3.0,77,Medium,No,,0.0,Active
+AC0068,AC,Voltas,AC Model 16,2023-03-10,94367,4,Finance,Kiran,Mumbai,13,7,2025-11-06,0,6,4,Battery Weak,,14,Low,High,Expired,2026-05-22,20,3.1,31,High,Yes,,0.0,Active
+AC0069,AC,LG,AC Model 10,2024-07-28,87196,1,Finance,Sneha,Pune,2,8,2026-02-01,6,0,3,,Low,43,High,High,Active,2026-04-26,148,1.7,73,Medium,No,,0.0,Active
+AC0070,AC,Voltas,AC Model 6,2024-07-03,108286,5,Sales,Sneha,Bengaluru,4,4,2026-01-18,6,4,0,No Display,High,44,Medium,Low,Active,2026-08-13,283,1.8,68,Medium,No,,0.0,Active
+AC0071,AC,Samsung,AC Model 16,2024-09-15,30684,2,Sales,Priya,Mumbai,7,9,2026-01-03,2,0,2,,Medium,60,Medium,Low,Expired,2026-06-20,15,1.6,80,Low,No,,0.0,Active
+AC0072,AC,Daikin,AC Model 20,2023-02-27,43105,3,IT,,Chennai,11,9,2026-01-10,6,4,3,Battery Weak,Low,52,Low,High,Expired,2026-04-20,131,3.1,45,High,No,,0.0,Active
+AC0073,AC,Voltas,AC Model 9,2025-07-30,48951,3,Finance,Kiran,Chennai,7,10,2025-10-05,4,0,2,Battery Weak,Medium,14,Low,High,Expired,2026-09-27,291,0.7,97,Low,No,,0.0,Active
+AC0074,AC,Daikin,AC Model 5,2023-04-13,107563,3,Finance,Kiran,Chennai,7,9,2025-09-05,4,6,0,Heating,Medium,56,High,High,Expired,2026-10-06,29,3.0,59,Medium,No,,0.0,Active
+AC0075,AC,Daikin,AC Model 18,2022-02-23,86518,1,Sales,Sneha,Chennai,8,6,2025-08-23,3,6,1,,High,54,Medium,Low,Active,2026-05-13,61,4.1,39,High,Yes,,0.0,Active
+AC0076,AC,LG,AC Model 20,2022-05-09,9868,4,HR,Rahul,Mumbai,11,6,2025-09-23,4,0,0,No Display,,14,Medium,High,Expired,2026-07-08,177,3.9,86,Low,No,,0.0,Active
+AC0077,AC,LG,AC Model 16,2022-07-11,59475,4,HR,,Bengaluru,4,4,2025-12-31,5,5,2,USB Fault,High,36,High,High,Active,2026-10-02,292,3.8,37,High,Yes,,0.0,Active
+AC0078,AC,LG,AC Model 5,2025-08-18,57271,1,IT,Kiran,Chennai,14,7,2025-07-27,5,3,4,Battery Weak,Medium,36,High,High,Active,2026-06-13,188,0.7,56,Medium,No,,0.0,Active
+AC0079,AC,LG,AC Model 14,2021-02-27,27440,3,Finance,Priya,Pune,12,9,2026-01-11,7,1,3,USB Fault,Low,40,High,Low,Expired,2026-09-08,85,5.1,50,High,No,,0.0,Active
+AC0080,AC,LG,AC Model 19,2023-12-19,48410,1,HR,Rahul,Pune,1,10,2025-08-02,3,0,4,USB Fault,,56,Low,High,Active,2026-05-24,79,2.3,63,Medium,No,,0.0,Active
+AC0081,AC,Voltas,AC Model 20,2021-02-07,37177,2,Admin,Rahul,Pune,11,5,2025-08-20,0,6,0,Battery Weak,Low,27,Medium,High,Active,2026-06-17,276,5.2,43,High,Yes,,0.0,Active
+AC0082,AC,Daikin,AC Model 20,2023-02-25,23922,2,Sales,,Hyderabad,12,5,2025-08-23,3,1,4,Paper Jam,,52,High,Low,Expired,2026-04-18,227,3.1,44,High,Yes,,0.0,Active
+AC0083,AC,Samsung,AC Model 5,2025-01-19,42934,4,IT,,Bengaluru,9,10,2025-10-26,6,6,0,,Medium,57,Low,Low,Active,2026-07-31,183,1.2,71,Medium,No,,0.0,Active
+AC0084,AC,Daikin,AC Model 15,2021-02-17,12139,2,IT,Kiran,Chennai,2,9,2025-08-01,4,2,2,Heating,,10,Medium,Medium,Expired,2026-08-17,142,5.2,59,Medium,No,,0.0,Active
+AC0085,AC,Daikin,AC Model 17,2020-09-25,23176,2,HR,Priya,Mumbai,2,8,2025-09-22,1,4,1,Paper Jam,,30,Medium,Medium,Expired,2026-09-30,78,5.6,48,High,No,,0.0,Active
+AC0086,AC,LG,AC Model 16,2020-10-20,47461,5,Admin,Sneha,Pune,5,4,2026-01-26,8,6,4,,Low,35,High,Low,Expired,2026-10-08,205,5.5,10,High,Yes,,0.0,Active
+AC0087,AC,Voltas,AC Model 6,2022-05-11,73009,5,Admin,,Bengaluru,5,5,2026-02-16,2,4,4,Battery Weak,High,43,Medium,Medium,Expired,2026-06-27,187,3.9,26,High,Yes,,0.0,Active
+AC0088,AC,Voltas,AC Model 16,2025-10-18,16237,3,Finance,Sneha,Pune,10,10,2025-07-01,4,2,4,Battery Weak,High,34,Medium,Low,Expired,2026-09-25,276,0.5,68,Medium,No,,0.0,Active
+AC0089,AC,Samsung,AC Model 6,2025-11-19,91434,4,HR,Ashok,Bengaluru,4,10,2026-03-17,2,2,2,Heating,High,18,Low,Low,Active,2026-08-07,136,0.4,88,Low,No,,0.0,Active
+AC0090,AC,LG,AC Model 5,2024-08-26,57889,2,HR,,Mumbai,14,5,2025-10-01,6,5,0,Battery Weak,Medium,60,High,Low,Expired,2026-04-27,44,1.6,63,Medium,No,,0.0,Active
+AC0091,AC,Voltas,AC Model 6,2025-05-23,15724,4,IT,Ashok,Bengaluru,4,4,2025-10-15,3,1,0,Paper Jam,Low,2,Medium,Medium,Expired,2026-07-31,130,0.9,97,Low,No,,0.0,Active
+AC0092,AC,Daikin,AC Model 6,2021-01-06,24579,2,Finance,,Hyderabad,8,9,2025-07-19,0,1,3,No Display,Low,1,Medium,Medium,Active,2026-09-18,173,5.3,57,Medium,No,,0.0,Active
+AC0093,AC,Daikin,AC Model 16,2021-07-31,23943,4,IT,,Hyderabad,9,4,2025-07-27,0,4,1,Paper Jam,,55,High,High,Active,2026-09-10,195,4.7,41,High,Yes,,0.0,Active
+AC0094,AC,Daikin,AC Model 11,2021-06-08,118314,4,IT,Priya,Bengaluru,13,8,2026-04-14,5,2,3,Paper Jam,High,37,High,Medium,Active,2026-09-11,280,4.9,45,High,No,,0.0,Active
+AC0095,AC,LG,AC Model 5,2020-07-16,57110,1,Sales,Sneha,Chennai,10,10,2025-07-31,6,2,0,,Low,31,Low,High,Active,2026-05-14,193,5.8,69,Medium,No,,0.0,Active
+AC0096,AC,Samsung,AC Model 9,2022-12-01,11663,4,Finance,Ashok,Hyderabad,8,7,2025-11-14,3,0,4,Battery Weak,High,55,Medium,Medium,Active,2026-08-26,257,3.4,51,High,No,,0.0,Active
+AC0097,AC,Voltas,AC Model 15,2021-03-27,85288,3,Admin,,Mumbai,2,10,2026-03-24,2,6,4,,High,44,Low,High,Active,2026-07-17,193,5.1,19,High,Yes,,0.0,Active
+AC0098,AC,Samsung,AC Model 1,2023-03-24,12388,1,HR,Rahul,Mumbai,10,7,2025-08-19,1,2,4,,High,2,Medium,High,Active,2026-05-22,62,3.1,53,High,No,,0.0,Active
+AC0099,AC,Daikin,AC Model 6,2023-12-08,119803,2,Admin,Rahul,Chennai,5,6,2026-03-16,3,6,4,Heating,High,16,Low,High,Expired,2026-09-01,228,2.4,32,High,Yes,,0.0,Active
+AC0100,AC,Voltas,AC Model 2,2023-08-22,98612,4,IT,,Mumbai,8,7,2025-07-19,3,0,3,Paper Jam,Medium,58,High,High,Active,2026-09-06,163,2.7,62,Medium,No,,0.0,Active
+KEY0001,Keyboard,Zebronics,Keyboard Model 16,2021-06-23,36107,5,Finance,Ashok,Pune,8,7,2025-10-30,2,1,1,Paper Jam,Low,57,Medium,Medium,Active,2026-05-23,256,4.8,61,Medium,No,,0.0,Active
+KEY0002,Keyboard,Dell,Keyboard Model 11,2022-11-07,101984,1,Finance,Rahul,Mumbai,2,8,2025-11-22,7,2,3,,High,36,High,High,Expired,2026-08-19,102,3.4,54,High,No,,0.0,Active
+KEY0003,Keyboard,HP,Keyboard Model 10,2024-01-22,94029,2,Sales,Ashok,Mumbai,1,5,2025-12-30,8,2,1,Battery Weak,Medium,38,High,High,Active,2026-06-17,57,2.2,71,Medium,No,,0.0,Active
+KEY0004,Keyboard,Logitech,Keyboard Model 9,2022-10-21,7454,4,HR,Priya,Chennai,10,8,2026-04-12,8,0,1,No Display,High,43,High,High,Active,2026-04-21,294,3.5,78,Medium,No,,0.0,Active
+KEY0005,Keyboard,Logitech,Keyboard Model 9,2023-09-30,77739,5,Finance,,Mumbai,7,5,2026-04-03,1,1,1,USB Fault,,6,Low,High,Expired,2026-08-27,76,2.5,81,Low,No,,0.0,Active
+KEY0006,Keyboard,Zebronics,Keyboard Model 20,2021-03-22,70644,4,IT,Priya,Chennai,9,4,2026-02-07,5,2,0,Paper Jam,High,1,High,Low,Active,2026-05-28,78,5.1,67,Medium,No,,0.0,Active
+KEY0007,Keyboard,Logitech,Keyboard Model 6,2024-05-06,41538,5,Sales,Kiran,Hyderabad,9,10,2025-08-05,6,0,4,No Display,Low,50,High,Low,Active,2026-08-04,72,1.9,67,Medium,No,,0.0,Active
+KEY0008,Keyboard,HP,Keyboard Model 8,2023-05-14,102397,1,Admin,Kiran,Mumbai,7,10,2025-10-27,7,6,0,Battery Weak,Medium,15,High,Low,Expired,2026-08-24,123,2.9,70,Medium,No,,0.0,Active
+KEY0009,Keyboard,HP,Keyboard Model 3,2025-08-06,102447,3,HR,Priya,Hyderabad,7,4,2025-11-10,1,4,1,USB Fault,,12,Low,High,Active,2026-06-01,157,0.7,73,Medium,No,,0.0,Active
+KEY0010,Keyboard,Zebronics,Keyboard Model 6,2021-03-05,77946,1,Admin,Ashok,Bengaluru,14,8,2026-03-18,4,2,0,USB Fault,Low,45,Medium,Low,Active,2026-08-29,98,5.1,66,Medium,No,,0.0,Active
+KEY0011,Keyboard,Dell,Keyboard Model 14,2020-04-17,34942,4,HR,Rahul,Mumbai,1,9,2025-12-23,6,3,1,Battery Weak,Medium,14,Medium,Low,Expired,2026-07-20,172,6.0,56,Medium,No,,0.0,Active
+KEY0012,Keyboard,Zebronics,Keyboard Model 14,2023-03-28,91233,4,HR,Rahul,Hyderabad,2,4,2026-03-18,8,2,2,Heating,High,14,High,Low,Expired,2026-08-24,251,3.1,61,Medium,No,,0.0,Active
+KEY0013,Keyboard,Zebronics,Keyboard Model 10,2023-03-08,9318,5,Admin,Rahul,Bengaluru,2,7,2025-08-12,6,1,0,Heating,Low,42,High,Low,Active,2026-05-07,58,3.1,82,Low,No,,0.0,Active
+KEY0014,Keyboard,HP,Keyboard Model 12,2022-05-29,23353,3,Admin,,Chennai,3,8,2025-09-04,7,1,0,Heating,Low,14,Low,Low,Expired,2026-06-17,80,3.9,85,Low,No,,0.0,Active
+KEY0015,Keyboard,Zebronics,Keyboard Model 3,2023-02-05,89014,2,HR,Rahul,Hyderabad,14,10,2025-10-17,1,5,0,Paper Jam,High,7,High,High,Expired,2026-09-29,290,3.2,74,Medium,No,,0.0,Active
+KEY0016,Keyboard,HP,Keyboard Model 5,2023-10-25,49981,3,Sales,Kiran,Pune,4,7,2025-11-25,8,2,4,Heating,Low,13,Medium,Medium,Active,2026-04-29,273,2.5,54,High,No,,0.0,Active
+KEY0017,Keyboard,Zebronics,Keyboard Model 12,2022-09-25,68815,4,IT,,Pune,9,9,2025-10-06,8,2,0,Paper Jam,High,49,Medium,High,Active,2026-06-22,248,3.6,77,Medium,No,,0.0,Active
+KEY0018,Keyboard,HP,Keyboard Model 10,2022-06-04,60639,3,HR,Priya,Bengaluru,14,7,2025-12-18,6,5,1,,High,46,High,Medium,Active,2026-06-26,281,3.9,48,High,No,,0.0,Active
+KEY0019,Keyboard,Zebronics,Keyboard Model 20,2025-05-03,69783,3,IT,Priya,Chennai,8,4,2026-02-20,2,2,2,No Display,Low,26,Medium,Low,Expired,2026-08-20,23,1.0,71,Medium,No,,0.0,Active
+KEY0020,Keyboard,HP,Keyboard Model 14,2024-07-19,21366,3,IT,,Bengaluru,12,7,2026-01-26,5,2,3,Paper Jam,Low,55,High,Low,Expired,2026-04-27,89,1.7,59,Medium,No,,0.0,Active
+KEY0021,Keyboard,HP,Keyboard Model 17,2025-06-01,16641,1,Finance,Sneha,Pune,7,5,2025-12-07,0,3,3,No Display,,12,Low,Medium,Active,2026-07-22,59,0.9,63,Medium,No,,0.0,Active
+KEY0022,Keyboard,Dell,Keyboard Model 7,2022-06-02,3671,5,Sales,Kiran,Bengaluru,5,4,2026-02-25,3,2,1,,Medium,43,Low,Medium,Expired,2026-05-19,19,3.9,58,Medium,No,,0.0,Active
+KEY0023,Keyboard,Zebronics,Keyboard Model 4,2022-05-16,32112,2,Admin,Priya,Mumbai,6,8,2026-04-09,3,4,4,Battery Weak,High,5,Medium,Low,Expired,2026-06-19,171,3.9,40,High,Yes,,0.0,Active
+KEY0024,Keyboard,HP,Keyboard Model 9,2023-04-28,62523,4,Admin,Ashok,Hyderabad,11,10,2025-10-04,7,3,0,Heating,Medium,33,High,Medium,Expired,2026-05-28,54,3.0,80,Low,No,,0.0,Active
+KEY0025,Keyboard,HP,Keyboard Model 15,2023-02-08,115187,2,HR,Ashok,Hyderabad,2,4,2026-01-12,5,6,3,Battery Weak,,60,Medium,High,Expired,2026-07-01,179,3.2,23,High,Yes,,0.0,Active
+KEY0026,Keyboard,Zebronics,Keyboard Model 4,2021-11-20,49734,3,Sales,Rahul,Bengaluru,7,8,2025-10-15,5,5,1,USB Fault,High,6,Medium,Low,Expired,2026-05-17,188,4.4,55,Medium,No,,0.0,Active
+KEY0027,Keyboard,Logitech,Keyboard Model 11,2022-05-07,22154,4,HR,Priya,Bengaluru,7,10,2026-04-15,2,1,2,,Medium,43,High,High,Expired,2026-07-19,208,3.9,67,Medium,No,,0.0,Active
+KEY0028,Keyboard,Zebronics,Keyboard Model 6,2023-02-14,110040,3,HR,Ashok,Mumbai,4,9,2025-11-03,6,1,1,,Low,50,Medium,High,Expired,2026-06-07,278,3.2,76,Medium,No,,0.0,Active
+KEY0029,Keyboard,HP,Keyboard Model 17,2024-01-30,18846,5,IT,,Pune,14,5,2025-11-07,4,0,1,USB Fault,Medium,44,High,Medium,Active,2026-05-22,141,2.2,80,Low,No,,0.0,Active
+KEY0030,Keyboard,Dell,Keyboard Model 15,2022-07-23,98384,3,Sales,Rahul,Chennai,8,8,2025-08-30,8,2,1,Heating,Low,34,High,Low,Active,2026-09-21,17,3.7,69,Medium,No,,0.0,Active
+KEY0031,Keyboard,Logitech,Keyboard Model 6,2020-04-11,119713,5,HR,Ashok,Pune,4,10,2025-09-03,1,5,1,,,17,High,Low,Active,2026-06-08,161,6.0,48,High,No,,0.0,Active
+KEY0032,Keyboard,HP,Keyboard Model 3,2022-03-22,10456,1,Sales,,Hyderabad,1,6,2026-01-25,4,4,0,,High,8,Medium,High,Active,2026-06-09,226,4.1,66,Medium,No,,0.0,Active
+KEY0033,Keyboard,HP,Keyboard Model 8,2022-11-14,41356,1,Sales,Sneha,Pune,10,4,2026-02-02,6,4,0,,,51,Medium,Medium,Active,2026-06-13,144,3.4,57,Medium,No,,0.0,Active
+KEY0034,Keyboard,HP,Keyboard Model 13,2022-12-26,6977,2,HR,Rahul,Mumbai,13,5,2025-10-10,7,5,4,USB Fault,High,15,High,Medium,Active,2026-09-24,183,3.3,30,High,Yes,,0.0,Active
+KEY0035,Keyboard,Zebronics,Keyboard Model 6,2021-07-09,69766,2,Admin,Rahul,Mumbai,9,7,2025-12-30,3,1,1,,Medium,22,Medium,High,Active,2026-06-24,142,4.8,68,Medium,No,,0.0,Active
+KEY0036,Keyboard,Zebronics,Keyboard Model 19,2022-02-10,76844,2,Finance,Sneha,Hyderabad,14,6,2025-11-13,4,5,0,Heating,Medium,30,High,Low,Expired,2026-10-07,49,4.2,56,Medium,No,,0.0,Active
+KEY0037,Keyboard,Zebronics,Keyboard Model 7,2021-02-19,112113,1,IT,Sneha,Bengaluru,9,10,2026-01-30,5,6,3,Heating,,27,Medium,Medium,Active,2026-05-13,94,5.2,29,High,Yes,,0.0,Active
+KEY0038,Keyboard,Dell,Keyboard Model 15,2023-11-21,85645,5,Admin,Ashok,Hyderabad,14,8,2026-01-04,7,1,3,Battery Weak,Low,37,High,Medium,Active,2026-07-05,117,2.4,65,Medium,No,,0.0,Active
+KEY0039,Keyboard,Zebronics,Keyboard Model 3,2024-02-03,85324,2,Finance,Rahul,Chennai,9,4,2026-02-24,0,5,2,USB Fault,Low,23,Low,Low,Active,2026-05-09,131,2.2,49,High,No,,0.0,Active
+KEY0040,Keyboard,Dell,Keyboard Model 9,2023-03-10,1023,3,Admin,Rahul,Chennai,4,7,2025-09-17,1,6,0,Heating,Low,16,Low,Medium,Active,2026-08-11,252,3.1,62,Medium,No,,0.0,Active
+KEY0041,Keyboard,HP,Keyboard Model 13,2025-10-05,54968,5,Admin,Rahul,Chennai,7,4,2026-03-10,8,1,1,,,22,High,Medium,Expired,2026-06-27,92,0.5,88,Low,No,,0.0,Active
+KEY0042,Keyboard,Logitech,Keyboard Model 18,2021-06-18,29273,4,Sales,Rahul,Pune,9,9,2026-02-15,1,6,3,,High,13,Medium,Low,Active,2026-06-23,250,4.8,33,High,Yes,,0.0,Active
+KEY0043,Keyboard,Dell,Keyboard Model 10,2024-04-01,57889,2,IT,,Mumbai,11,10,2026-04-15,4,6,1,Battery Weak,,30,Medium,High,Expired,2026-08-29,119,2.0,64,Medium,No,,0.0,Active
+KEY0044,Keyboard,Logitech,Keyboard Model 10,2022-03-30,6643,3,Finance,Kiran,Bengaluru,2,9,2026-03-01,1,0,1,Paper Jam,Low,3,High,Medium,Active,2026-09-22,203,4.0,85,Low,No,,0.0,Active
+KEY0045,Keyboard,Logitech,Keyboard Model 17,2020-05-25,61814,3,Admin,Sneha,Mumbai,2,4,2025-09-06,3,5,3,No Display,Medium,57,Medium,Medium,Expired,2026-07-27,266,5.9,12,High,Yes,,0.0,Active
+KEY0046,Keyboard,Zebronics,Keyboard Model 9,2022-11-23,115548,2,IT,Sneha,Mumbai,13,4,2025-11-26,5,6,0,Heating,Medium,37,Medium,Low,Expired,2026-06-17,63,3.4,50,High,No,,0.0,Active
+KEY0047,Keyboard,Zebronics,Keyboard Model 10,2025-10-31,77824,4,HR,Ashok,Hyderabad,7,8,2025-11-13,8,3,0,,Low,2,Medium,Medium,Active,2026-08-17,46,0.5,98,Low,No,,0.0,Active
+KEY0048,Keyboard,Logitech,Keyboard Model 3,2025-11-04,73451,2,Sales,Kiran,Hyderabad,3,5,2025-11-19,6,0,1,No Display,High,32,High,Low,Expired,2026-04-30,289,0.4,93,Low,No,,0.0,Active
+KEY0049,Keyboard,Logitech,Keyboard Model 4,2024-12-04,14164,4,HR,Kiran,Bengaluru,10,8,2025-11-25,7,4,3,Paper Jam,Medium,19,High,Medium,Active,2026-06-29,234,1.4,60,Medium,No,,0.0,Active
+KEY0050,Keyboard,Logitech,Keyboard Model 4,2022-05-16,106012,5,Admin,Priya,Bengaluru,6,9,2026-02-17,5,2,4,USB Fault,High,17,High,Medium,Expired,2026-06-20,212,3.9,49,High,No,,0.0,Active
+KEY0051,Keyboard,Zebronics,Keyboard Model 15,2022-12-13,34709,5,IT,Rahul,Pune,11,5,2026-02-10,8,4,4,Battery Weak,Low,57,Medium,High,Active,2026-07-19,133,3.3,27,High,Yes,,0.0,Active
+KEY0052,Keyboard,Logitech,Keyboard Model 10,2023-11-05,87594,1,IT,Sneha,Pune,11,9,2025-09-14,0,3,3,Heating,,11,Medium,High,Expired,2026-06-07,192,2.4,62,Medium,No,,0.0,Active
+KEY0053,Keyboard,Zebronics,Keyboard Model 7,2022-10-25,52186,2,Sales,Priya,Pune,8,8,2026-03-29,1,3,4,Heating,Low,25,High,High,Active,2026-07-19,138,3.5,43,High,Yes,,0.0,Active
+KEY0054,Keyboard,HP,Keyboard Model 6,2020-11-14,111709,5,IT,Rahul,Hyderabad,3,8,2025-06-30,8,3,2,Heating,,19,Medium,Low,Active,2026-05-24,283,5.4,49,High,No,,0.0,Active
+KEY0055,Keyboard,HP,Keyboard Model 3,2023-07-06,36061,2,Admin,Ashok,Mumbai,4,6,2025-10-04,7,6,2,Battery Weak,,54,High,Medium,Active,2026-05-12,117,2.8,38,High,Yes,,0.0,Active
+KEY0056,Keyboard,Logitech,Keyboard Model 15,2021-07-01,94031,4,Sales,,Pune,2,8,2025-12-11,7,2,1,Paper Jam,Medium,1,Low,Medium,Active,2026-05-19,11,4.8,69,Medium,No,,0.0,Active
+KEY0057,Keyboard,Dell,Keyboard Model 18,2020-07-30,61665,3,Finance,Sneha,Bengaluru,4,7,2026-03-01,5,4,1,USB Fault,,52,Low,Medium,Expired,2026-04-30,257,5.7,41,High,Yes,,0.0,Active
+KEY0058,Keyboard,HP,Keyboard Model 9,2021-11-09,87836,3,Admin,Kiran,Mumbai,8,6,2025-08-23,7,4,0,USB Fault,High,2,Low,High,Active,2026-05-17,128,4.4,65,Medium,No,,0.0,Active
+KEY0059,Keyboard,HP,Keyboard Model 7,2024-08-03,44687,4,Admin,Ashok,Bengaluru,14,7,2026-03-18,2,1,1,No Display,Low,13,Low,Medium,Active,2026-04-22,247,1.7,88,Low,No,,0.0,Active
+KEY0060,Keyboard,Dell,Keyboard Model 2,2021-05-26,77845,4,IT,Priya,Chennai,11,5,2025-08-08,6,4,0,No Display,Low,26,High,High,Active,2026-07-09,20,4.9,55,Medium,No,,0.0,Active
+KEY0061,Keyboard,Logitech,Keyboard Model 4,2021-03-08,111399,1,Admin,Sneha,Mumbai,6,4,2026-02-25,6,1,1,USB Fault,High,21,Low,Medium,Expired,2026-07-31,34,5.1,60,Medium,No,,0.0,Active
+KEY0062,Keyboard,Zebronics,Keyboard Model 4,2020-06-01,54004,1,Admin,,Mumbai,13,4,2025-08-01,0,4,4,Battery Weak,,24,Medium,Low,Expired,2026-10-05,142,5.9,16,High,Yes,,0.0,Active
+KEY0063,Keyboard,HP,Keyboard Model 19,2025-12-27,62411,4,HR,Priya,Pune,10,5,2026-03-21,5,6,3,Paper Jam,Medium,57,High,Medium,Active,2026-08-06,236,0.3,43,High,Yes,,0.0,Active
+KEY0064,Keyboard,Logitech,Keyboard Model 10,2024-05-18,88325,1,IT,Priya,Hyderabad,13,9,2025-12-12,0,4,3,,Medium,19,Medium,Low,Expired,2026-06-14,271,1.9,59,Medium,No,,0.0,Active
+KEY0065,Keyboard,Logitech,Keyboard Model 8,2022-05-15,58585,5,Admin,Priya,Bengaluru,13,10,2025-08-30,2,4,4,USB Fault,High,9,Medium,Low,Expired,2026-08-22,27,3.9,43,High,Yes,,0.0,Active
+KEY0066,Keyboard,Logitech,Keyboard Model 11,2024-08-25,44189,1,IT,Sneha,Bengaluru,5,10,2025-07-13,0,1,0,USB Fault,Low,25,Medium,High,Active,2026-08-20,62,1.6,98,Low,No,,0.0,Active
+KEY0067,Keyboard,Logitech,Keyboard Model 9,2023-08-04,13791,2,Admin,,Pune,14,4,2025-10-31,2,1,2,Heating,High,14,High,High,Expired,2026-10-10,75,2.7,68,Medium,No,,0.0,Active
+KEY0068,Keyboard,Dell,Keyboard Model 5,2020-12-29,81563,3,IT,Rahul,Hyderabad,11,8,2026-02-13,3,2,2,Paper Jam,Low,38,Medium,Medium,Active,2026-06-29,239,5.3,51,High,No,,0.0,Active
+KEY0069,Keyboard,Zebronics,Keyboard Model 6,2024-03-25,22215,2,HR,Ashok,Hyderabad,11,6,2025-09-23,1,3,0,Heating,Medium,5,Medium,High,Active,2026-07-31,231,2.1,83,Low,No,,0.0,Active
+KEY0070,Keyboard,Dell,Keyboard Model 19,2024-09-16,104374,4,Finance,Sneha,Pune,6,5,2026-02-10,6,0,3,Battery Weak,High,21,Medium,Medium,Expired,2026-05-18,110,1.6,72,Medium,No,,0.0,Active
+KEY0071,Keyboard,Zebronics,Keyboard Model 10,2021-02-14,50787,5,HR,Ashok,Mumbai,2,5,2025-06-30,7,2,3,No Display,High,18,Medium,Medium,Expired,2026-05-14,119,5.2,41,High,Yes,,0.0,Active
+KEY0072,Keyboard,Dell,Keyboard Model 1,2020-05-22,64070,4,Finance,Sneha,Hyderabad,9,7,2026-03-04,6,5,1,,Medium,32,Medium,Medium,Active,2026-06-30,167,5.9,39,High,Yes,,0.0,Active
+KEY0073,Keyboard,Zebronics,Keyboard Model 20,2021-01-07,82423,2,IT,Priya,Pune,14,10,2026-04-08,6,6,3,,Low,18,Medium,High,Expired,2026-07-22,110,5.3,31,High,Yes,,0.0,Active
+KEY0074,Keyboard,Dell,Keyboard Model 3,2021-03-25,12665,2,Finance,Sneha,Bengaluru,7,7,2025-10-08,7,6,0,,,29,Medium,Medium,Active,2026-06-14,36,5.1,48,High,No,,0.0,Active
+KEY0075,Keyboard,Zebronics,Keyboard Model 14,2022-07-24,87659,3,Sales,Sneha,Bengaluru,4,9,2025-07-31,8,4,0,No Display,High,37,Medium,Medium,Expired,2026-08-22,229,3.7,68,Medium,No,,0.0,Active
+KEY0076,Keyboard,Logitech,Keyboard Model 6,2025-08-08,8380,3,Finance,Ashok,Bengaluru,4,5,2025-08-04,4,3,4,No Display,,32,High,Low,Active,2026-05-04,89,0.7,52,High,No,,0.0,Active
+KEY0077,Keyboard,HP,Keyboard Model 12,2023-09-12,9773,2,Sales,Priya,Mumbai,4,5,2026-02-12,0,5,0,Battery Weak,,24,Medium,Low,Expired,2026-09-25,143,2.6,65,Medium,No,,0.0,Active
+KEY0078,Keyboard,Zebronics,Keyboard Model 6,2021-11-08,21882,4,Finance,Rahul,Pune,12,5,2025-09-27,8,3,1,Battery Weak,Medium,17,Medium,Medium,Expired,2026-09-01,121,4.4,57,Medium,No,,0.0,Active
+KEY0079,Keyboard,HP,Keyboard Model 1,2024-11-23,2246,4,Admin,,Chennai,5,5,2025-08-04,3,4,2,USB Fault,Medium,24,Medium,Low,Expired,2026-09-08,245,1.4,61,Medium,No,,0.0,Active
+KEY0080,Keyboard,Logitech,Keyboard Model 19,2022-01-10,115988,1,Sales,Kiran,Mumbai,11,10,2025-11-06,7,6,3,Heating,,5,High,High,Active,2026-08-21,19,4.3,39,High,Yes,,0.0,Active
+KEY0081,Keyboard,Logitech,Keyboard Model 9,2020-10-02,39289,2,Admin,,Pune,11,7,2026-01-01,4,6,1,USB Fault,,20,High,Low,Active,2026-07-06,204,5.5,39,High,Yes,,0.0,Active
+KEY0082,Keyboard,Dell,Keyboard Model 19,2022-03-05,20235,2,Admin,,Chennai,2,6,2025-10-07,2,0,0,Battery Weak,High,18,Medium,High,Expired,2026-06-26,233,4.1,84,Low,No,,0.0,Active
+KEY0083,Keyboard,Logitech,Keyboard Model 8,2022-11-04,44267,2,Finance,Rahul,Mumbai,5,6,2025-10-23,0,6,4,,High,21,Medium,Low,Expired,2026-05-23,109,3.4,25,High,Yes,,0.0,Active
+KEY0084,Keyboard,Dell,Keyboard Model 14,2021-12-03,33778,1,Sales,Sneha,Mumbai,5,4,2025-10-11,8,0,2,USB Fault,Low,21,Medium,Medium,Expired,2026-09-08,93,4.4,61,Medium,No,,0.0,Active
+KEY0085,Keyboard,Dell,Keyboard Model 9,2020-09-08,80735,1,IT,Rahul,Bengaluru,1,5,2026-01-06,8,3,2,Heating,Medium,58,High,High,Expired,2026-07-16,256,5.6,34,High,Yes,,0.0,Active
+KEY0086,Keyboard,Dell,Keyboard Model 14,2021-10-31,68855,4,IT,Ashok,Chennai,1,9,2026-03-04,4,5,0,Paper Jam,Low,12,Medium,Low,Active,2026-09-26,50,4.5,64,Medium,No,,0.0,Active
+KEY0087,Keyboard,Dell,Keyboard Model 19,2024-05-09,101257,3,Admin,Ashok,Mumbai,6,6,2025-09-25,3,6,3,Paper Jam,Low,8,Medium,Medium,Active,2026-06-07,280,1.9,45,High,No,,0.0,Active
+KEY0088,Keyboard,Dell,Keyboard Model 20,2020-05-20,101214,1,Finance,Rahul,Hyderabad,4,9,2025-07-04,5,0,3,Paper Jam,Low,49,Medium,Low,Active,2026-07-03,197,5.9,49,High,No,,0.0,Active
+KEY0089,Keyboard,HP,Keyboard Model 18,2020-10-30,109888,1,IT,Sneha,Bengaluru,2,6,2026-01-02,5,3,2,,,51,Low,High,Active,2026-10-06,43,5.5,38,High,Yes,,0.0,Active
+KEY0090,Keyboard,Zebronics,Keyboard Model 15,2025-07-12,78989,3,Finance,Ashok,Mumbai,10,8,2025-11-29,8,4,1,Battery Weak,High,1,Low,Medium,Active,2026-06-10,125,0.8,83,Low,No,,0.0,Active
+KEY0091,Keyboard,Zebronics,Keyboard Model 14,2024-05-17,48429,1,Admin,Sneha,Hyderabad,9,5,2026-02-22,7,0,4,USB Fault,Low,17,Medium,High,Active,2026-08-22,252,1.9,63,Medium,No,,0.0,Active
+KEY0092,Keyboard,Dell,Keyboard Model 17,2024-01-22,115835,4,Finance,Priya,Hyderabad,4,10,2026-02-16,7,1,4,,High,25,High,Low,Active,2026-08-28,111,2.2,65,Medium,No,,0.0,Active
+KEY0093,Keyboard,HP,Keyboard Model 8,2024-06-23,17249,1,Admin,Rahul,Hyderabad,2,5,2025-08-15,7,0,0,,Medium,21,Medium,Medium,Active,2026-05-24,285,1.8,95,Low,No,,0.0,Active
+KEY0094,Keyboard,HP,Keyboard Model 18,2020-10-26,109038,2,Finance,Ashok,Bengaluru,8,4,2026-02-21,1,6,3,,High,10,High,High,Active,2026-10-10,25,5.5,19,High,Yes,,0.0,Active
+KEY0095,Keyboard,Zebronics,Keyboard Model 19,2023-01-02,8026,2,Finance,Sneha,Mumbai,2,8,2025-09-07,3,4,0,USB Fault,High,31,High,Medium,Active,2026-08-05,134,3.3,70,Medium,No,,0.0,Active
+KEY0096,Keyboard,Logitech,Keyboard Model 11,2021-11-08,95567,1,Admin,Sneha,Mumbai,3,7,2026-02-14,5,2,4,Battery Weak,Medium,5,High,Low,Active,2026-05-01,147,4.4,45,High,No,,0.0,Active
+KEY0097,Keyboard,Dell,Keyboard Model 8,2020-10-20,59761,3,Admin,Sneha,Mumbai,2,4,2025-12-18,2,5,2,Paper Jam,Low,58,Medium,High,Expired,2026-05-25,31,5.5,22,High,Yes,,0.0,Active
+KEY0098,Keyboard,Zebronics,Keyboard Model 19,2021-04-04,63060,5,IT,Ashok,Pune,1,9,2025-09-13,6,5,1,Heating,Low,4,High,Low,Expired,2026-07-14,112,5.0,54,High,No,,0.0,Active
+KEY0099,Keyboard,Dell,Keyboard Model 17,2022-05-18,44338,1,Finance,Kiran,Hyderabad,2,10,2025-12-09,6,0,3,USB Fault,Medium,39,High,High,Expired,2026-04-26,230,3.9,65,Medium,No,,0.0,Active
+KEY0100,Keyboard,HP,Keyboard Model 18,2024-08-17,82052,2,Sales,Priya,Chennai,10,5,2025-11-26,7,2,4,,Medium,13,Medium,Medium,Expired,2026-06-11,85,1.7,55,Medium,No,,0.0,Active
+MOU0001,Mouse,HP,Mouse Model 6,2023-11-12,52786,3,Admin,Sneha,Mumbai,3,5,2025-10-12,0,3,1,No Display,High,56,Low,High,Expired,2026-10-09,106,2.4,61,Medium,No,,0.0,Active
+MOU0002,Mouse,Lenovo,Mouse Model 17,2021-09-29,70030,5,IT,Rahul,Bengaluru,11,6,2025-10-26,8,2,1,Paper Jam,Low,8,High,High,Expired,2026-06-04,36,4.5,65,Medium,No,,0.0,Active
+MOU0003,Mouse,HP,Mouse Model 18,2023-02-08,66453,3,Sales,Rahul,Chennai,14,10,2025-11-24,5,0,1,,Low,6,High,High,Active,2026-09-11,23,3.2,92,Low,No,,0.0,Active
+MOU0004,Mouse,Logitech,Mouse Model 19,2025-10-06,114432,4,IT,Rahul,Mumbai,9,10,2025-10-24,7,1,4,Battery Weak,High,16,Medium,Low,Expired,2026-10-02,183,0.5,77,Medium,No,,0.0,Active
+MOU0005,Mouse,HP,Mouse Model 10,2022-09-09,36929,3,Sales,Ashok,Bengaluru,13,5,2026-03-25,1,5,0,USB Fault,,47,Medium,High,Active,2026-10-02,224,3.6,54,High,No,,0.0,Active
+MOU0006,Mouse,HP,Mouse Model 6,2022-03-18,76671,1,Sales,Rahul,Hyderabad,4,5,2025-10-10,8,2,1,USB Fault,,40,Low,High,Expired,2026-09-13,240,4.1,59,Medium,No,,0.0,Active
+MOU0007,Mouse,Logitech,Mouse Model 11,2024-03-01,110665,2,HR,Kiran,Hyderabad,13,4,2026-01-12,2,0,2,Paper Jam,High,53,High,Low,Active,2026-07-31,80,2.1,69,Medium,No,,0.0,Active
+MOU0008,Mouse,Dell,Mouse Model 15,2022-09-16,53755,2,IT,Priya,Mumbai,3,7,2025-07-08,5,2,1,USB Fault,Medium,8,Medium,Medium,Active,2026-08-31,169,3.6,73,Medium,No,,0.0,Active
+MOU0009,Mouse,Logitech,Mouse Model 19,2020-11-23,34473,5,HR,Rahul,Chennai,6,10,2025-09-20,0,6,0,USB Fault,Low,48,Low,Low,Expired,2026-06-23,163,5.4,48,High,No,,0.0,Active
+MOU0010,Mouse,HP,Mouse Model 12,2025-05-26,45997,2,Admin,Sneha,Hyderabad,6,4,2025-11-12,5,1,2,,Low,44,High,Medium,Active,2026-07-17,272,0.9,73,Medium,No,,0.0,Active
+MOU0011,Mouse,HP,Mouse Model 15,2021-06-29,36881,2,HR,Priya,Hyderabad,12,8,2026-01-07,6,5,2,Battery Weak,Low,48,High,Medium,Active,2026-08-01,286,4.8,37,High,Yes,,0.0,Active
+MOU0012,Mouse,Dell,Mouse Model 15,2025-01-04,84992,5,HR,Rahul,Hyderabad,4,9,2026-04-11,3,1,1,Heating,,6,High,Low,Active,2026-08-31,295,1.3,96,Low,No,,0.0,Active
+MOU0013,Mouse,Dell,Mouse Model 11,2021-07-22,40871,5,Admin,Ashok,Chennai,7,10,2026-02-11,7,3,2,Heating,High,0,High,Low,Expired,2026-09-06,282,4.7,61,Medium,No,,0.0,Active
+MOU0014,Mouse,Lenovo,Mouse Model 12,2024-05-08,75301,1,Admin,Ashok,Hyderabad,8,9,2026-03-08,1,0,2,USB Fault,,30,Medium,Low,Expired,2026-10-02,230,1.9,85,Low,No,,0.0,Active
+MOU0015,Mouse,Lenovo,Mouse Model 19,2025-02-21,41423,5,Sales,Kiran,Chennai,8,10,2025-12-26,6,3,4,Battery Weak,,53,Low,High,Expired,2026-05-20,278,1.1,56,Medium,No,,0.0,Active
+MOU0016,Mouse,Dell,Mouse Model 8,2021-04-13,45733,1,Admin,Priya,Chennai,1,5,2026-04-09,8,5,1,No Display,High,15,High,High,Expired,2026-09-17,154,5.0,44,High,Yes,,0.0,Active
+MOU0017,Mouse,HP,Mouse Model 13,2024-02-12,6254,1,Admin,Kiran,Chennai,3,10,2025-07-31,0,3,3,,,29,Low,Low,Expired,2026-07-21,57,2.2,62,Medium,No,,0.0,Active
+MOU0018,Mouse,Lenovo,Mouse Model 20,2022-05-02,99508,1,Finance,Priya,Chennai,14,6,2025-11-11,2,0,4,Heating,Low,22,High,Low,Expired,2026-09-03,161,4.0,52,High,No,,0.0,Active
+MOU0019,Mouse,Dell,Mouse Model 14,2023-07-22,71106,3,Finance,Priya,Pune,1,6,2026-03-09,8,4,0,Paper Jam,High,0,Low,High,Expired,2026-09-12,132,2.7,76,Medium,No,,0.0,Active
+MOU0020,Mouse,HP,Mouse Model 1,2025-10-24,49131,1,Sales,Ashok,Bengaluru,9,6,2025-07-20,7,2,3,Battery Weak,High,1,Low,High,Expired,2026-07-16,51,0.5,75,Medium,No,,0.0,Active
+MOU0021,Mouse,Dell,Mouse Model 6,2024-05-29,94773,5,Finance,Kiran,Chennai,14,10,2025-08-17,4,0,3,No Display,Medium,28,Low,Low,Active,2026-05-25,225,1.9,79,Medium,No,,0.0,Active
+MOU0022,Mouse,HP,Mouse Model 14,2022-03-02,26236,1,HR,,Pune,3,10,2026-02-10,4,1,3,No Display,Medium,26,High,Low,Active,2026-09-18,187,4.1,61,Medium,No,,0.0,Active
+MOU0023,Mouse,Dell,Mouse Model 8,2022-06-07,78065,1,Admin,Rahul,Hyderabad,11,6,2025-12-20,1,0,0,Heating,Medium,27,Low,Medium,Active,2026-07-10,223,3.9,83,Low,No,,0.0,Active
+MOU0024,Mouse,Lenovo,Mouse Model 6,2022-06-24,43470,4,Admin,Rahul,Pune,2,7,2026-02-26,7,3,1,USB Fault,,50,Low,Low,Active,2026-10-06,190,3.8,58,Medium,No,,0.0,Active
+MOU0025,Mouse,Lenovo,Mouse Model 16,2024-07-31,62932,4,IT,Kiran,Mumbai,8,10,2026-01-11,7,0,4,Paper Jam,Low,43,High,High,Active,2026-07-11,191,1.7,69,Medium,No,,0.0,Active
+MOU0026,Mouse,Lenovo,Mouse Model 17,2023-07-10,65825,4,Sales,,Bengaluru,4,7,2025-12-21,5,4,1,Paper Jam,Low,15,Low,Medium,Active,2026-08-17,93,2.8,66,Medium,No,,0.0,Active
+MOU0027,Mouse,Logitech,Mouse Model 19,2020-11-01,5796,5,Admin,Rahul,Hyderabad,9,7,2026-02-11,3,5,3,Paper Jam,,0,Medium,Low,Expired,2026-10-01,99,5.5,32,High,Yes,,0.0,Active
+MOU0028,Mouse,HP,Mouse Model 17,2023-01-26,8591,1,Finance,Ashok,Pune,12,5,2026-02-20,0,1,0,No Display,,60,High,Medium,Expired,2026-04-22,232,3.2,74,Medium,No,,0.0,Active
+MOU0029,Mouse,Lenovo,Mouse Model 11,2024-06-07,75859,3,Sales,Sneha,Hyderabad,5,10,2025-10-24,5,4,0,Battery Weak,Low,10,Low,Medium,Active,2026-08-30,214,1.9,87,Low,No,,0.0,Active
+MOU0030,Mouse,Logitech,Mouse Model 4,2024-10-07,36243,1,Admin,Ashok,Pune,14,10,2025-07-26,3,6,3,No Display,Medium,51,Low,High,Expired,2026-09-20,1,1.5,47,High,No,,0.0,Active
+MOU0031,Mouse,Logitech,Mouse Model 3,2021-05-14,24095,2,IT,Rahul,Chennai,6,5,2025-09-28,0,5,4,Paper Jam,,37,High,Low,Expired,2026-06-07,156,4.9,16,High,Yes,,0.0,Active
+MOU0032,Mouse,Dell,Mouse Model 15,2025-12-09,93097,2,Finance,Ashok,Chennai,12,7,2025-09-30,3,6,1,No Display,,21,Low,Low,Active,2026-05-15,160,0.4,69,Medium,No,,0.0,Active
+MOU0033,Mouse,Logitech,Mouse Model 20,2024-08-20,5202,2,HR,,Bengaluru,14,9,2025-07-20,3,3,0,USB Fault,,55,Medium,Low,Expired,2026-07-15,77,1.7,82,Low,No,,0.0,Active
+MOU0034,Mouse,Lenovo,Mouse Model 9,2022-03-19,67759,4,HR,Priya,Bengaluru,9,5,2025-12-21,7,5,3,Paper Jam,High,59,High,Low,Active,2026-05-06,58,4.1,25,High,Yes,,0.0,Active
+MOU0035,Mouse,Dell,Mouse Model 16,2023-07-12,22012,1,Sales,Priya,Chennai,7,4,2026-01-01,7,5,1,Battery Weak,High,54,High,Low,Expired,2026-05-22,213,2.8,47,High,No,,0.0,Active
+MOU0036,Mouse,Logitech,Mouse Model 17,2023-01-25,110743,3,Sales,Sneha,Hyderabad,11,5,2025-12-18,1,2,2,No Display,,20,High,Low,Expired,2026-05-22,63,3.2,61,Medium,No,,0.0,Active
+MOU0037,Mouse,HP,Mouse Model 6,2020-05-26,82034,5,IT,,Pune,10,4,2025-10-05,8,3,4,Battery Weak,Low,7,Low,High,Expired,2026-05-07,60,5.9,24,High,Yes,,0.0,Active
+MOU0038,Mouse,Lenovo,Mouse Model 9,2024-02-04,26857,3,Admin,Kiran,Hyderabad,11,5,2025-09-15,3,3,2,Paper Jam,,7,Medium,Low,Expired,2026-08-31,95,2.2,64,Medium,No,,0.0,Active
+MOU0039,Mouse,Dell,Mouse Model 17,2024-03-12,103233,2,Admin,Kiran,Bengaluru,4,9,2025-12-14,2,1,2,Heating,,9,Low,Medium,Expired,2026-10-12,164,2.1,83,Low,No,,0.0,Active
+MOU0040,Mouse,Logitech,Mouse Model 1,2025-01-13,89347,1,Sales,Kiran,Pune,13,8,2026-03-06,1,1,0,Paper Jam,Medium,37,High,Medium,Expired,2026-07-22,203,1.3,96,Low,No,,0.0,Active
+MOU0041,Mouse,Dell,Mouse Model 18,2021-04-10,94959,1,Finance,Rahul,Bengaluru,3,9,2025-06-29,6,4,4,No Display,Medium,53,Medium,Medium,Active,2026-05-06,251,5.0,25,High,Yes,,0.0,Active
+MOU0042,Mouse,Lenovo,Mouse Model 9,2021-03-26,94081,4,HR,Sneha,Mumbai,6,6,2025-08-03,0,3,2,,,46,Low,High,Expired,2026-07-03,54,5.1,41,High,Yes,,0.0,Active
+MOU0043,Mouse,Lenovo,Mouse Model 15,2020-07-13,46631,4,Sales,Priya,Pune,6,5,2025-09-30,2,3,0,No Display,Low,4,High,High,Active,2026-07-20,145,5.8,59,Medium,No,,0.0,Active
+MOU0044,Mouse,Lenovo,Mouse Model 16,2024-05-02,80287,1,IT,Rahul,Bengaluru,6,9,2025-12-22,6,2,2,Paper Jam,,20,Low,High,Expired,2026-09-14,295,2.0,76,Medium,No,,0.0,Active
+MOU0045,Mouse,Dell,Mouse Model 11,2025-07-24,91449,1,IT,Kiran,Pune,10,10,2026-03-13,4,5,4,Paper Jam,,38,High,Medium,Expired,2026-07-23,259,0.7,51,High,No,,0.0,Active
+MOU0046,Mouse,Dell,Mouse Model 16,2021-11-19,36511,2,Admin,,Pune,2,5,2025-12-30,7,1,2,Battery Weak,,33,High,High,Expired,2026-05-06,61,4.4,56,Medium,No,,0.0,Active
+MOU0047,Mouse,Lenovo,Mouse Model 3,2024-11-22,117831,4,Finance,Priya,Bengaluru,8,5,2026-02-11,0,2,3,Heating,Medium,52,High,Medium,Active,2026-06-14,246,1.4,57,Medium,No,,0.0,Active
+MOU0048,Mouse,HP,Mouse Model 8,2023-01-13,67711,5,Finance,Ashok,Chennai,10,7,2026-03-22,4,3,0,,Medium,6,Low,High,Active,2026-09-22,263,3.3,78,Medium,No,,0.0,Active
+MOU0049,Mouse,Dell,Mouse Model 18,2020-11-09,46182,3,Finance,Ashok,Chennai,8,5,2026-03-12,3,1,3,No Display,High,0,Medium,Low,Expired,2026-05-17,71,5.4,49,High,No,,0.0,Active
+MOU0050,Mouse,Lenovo,Mouse Model 6,2023-04-03,14722,3,Admin,Priya,Pune,7,10,2026-01-14,2,4,1,Heating,High,56,Medium,Low,Expired,2026-05-12,34,3.0,63,Medium,No,,0.0,Active
+MOU0051,Mouse,Logitech,Mouse Model 8,2025-02-01,31841,1,Finance,Ashok,Hyderabad,13,9,2025-09-30,8,3,1,Paper Jam,Low,14,High,High,Active,2026-08-28,65,1.2,85,Low,No,,0.0,Active
+MOU0052,Mouse,Lenovo,Mouse Model 11,2020-04-26,13287,3,HR,Ashok,Mumbai,2,9,2025-10-26,0,0,3,Heating,High,37,High,High,Active,2026-07-12,181,6.0,51,High,No,,0.0,Active
+MOU0053,Mouse,Lenovo,Mouse Model 4,2024-08-16,29096,2,IT,Ashok,Pune,3,8,2026-04-11,0,5,3,Battery Weak,Medium,15,Medium,High,Expired,2026-06-10,58,1.7,54,High,No,,0.0,Active
+MOU0054,Mouse,Logitech,Mouse Model 6,2024-12-19,80511,2,Sales,Sneha,Pune,9,5,2026-03-29,1,6,2,Battery Weak,Medium,57,Low,High,Active,2026-05-08,55,1.3,45,High,No,,0.0,Active
+MOU0055,Mouse,HP,Mouse Model 16,2022-10-13,5256,5,IT,Ashok,Pune,8,7,2026-03-18,5,2,3,,,34,Medium,High,Expired,2026-09-19,217,3.5,52,High,No,,0.0,Active
+MOU0056,Mouse,Lenovo,Mouse Model 1,2023-12-27,94449,2,HR,Kiran,Chennai,6,6,2025-07-17,7,0,4,No Display,Low,53,Medium,Low,Expired,2026-05-21,262,2.3,56,Medium,No,,0.0,Active
+MOU0057,Mouse,Lenovo,Mouse Model 8,2025-09-10,47600,3,Finance,Rahul,Chennai,11,10,2025-10-08,3,4,1,Paper Jam,Low,24,High,High,Active,2026-04-24,154,0.6,84,Low,No,,0.0,Active
+MOU0058,Mouse,HP,Mouse Model 6,2022-03-29,50550,3,IT,Ashok,Mumbai,10,9,2026-02-23,1,4,3,Heating,High,16,Low,Medium,Expired,2026-08-20,284,4.1,46,High,No,,0.0,Active
+MOU0059,Mouse,HP,Mouse Model 2,2021-04-19,61854,1,Admin,Sneha,Hyderabad,6,6,2025-10-17,3,3,0,Battery Weak,Low,33,High,High,Expired,2026-07-18,128,5.0,60,Medium,No,,0.0,Active
+MOU0060,Mouse,Lenovo,Mouse Model 20,2024-03-22,14353,5,Sales,Ashok,Hyderabad,7,6,2025-08-28,8,0,3,Battery Weak,Medium,1,Low,Medium,Active,2026-10-08,46,2.1,75,Medium,No,,0.0,Active
+MOU0061,Mouse,Lenovo,Mouse Model 11,2024-03-05,89392,2,IT,Kiran,Chennai,1,7,2026-02-15,1,1,0,USB Fault,,17,Low,High,Expired,2026-06-03,170,2.1,93,Low,No,,0.0,Active
+MOU0062,Mouse,Dell,Mouse Model 5,2024-05-06,101674,1,HR,Kiran,Pune,7,9,2025-10-14,7,3,0,Battery Weak,High,57,High,Low,Active,2026-08-22,277,1.9,80,Low,No,,0.0,Active
+MOU0063,Mouse,Lenovo,Mouse Model 19,2022-05-11,37118,4,Finance,,Pune,4,5,2026-01-24,2,2,2,Paper Jam,,45,Medium,High,Expired,2026-05-05,139,3.9,52,High,No,,0.0,Active
+MOU0064,Mouse,HP,Mouse Model 4,2020-08-27,12247,1,Admin,Rahul,Chennai,1,10,2025-09-09,7,0,2,,Medium,56,High,High,Active,2026-05-06,242,5.6,59,Medium,No,,0.0,Active
+MOU0065,Mouse,Logitech,Mouse Model 19,2024-07-29,108211,5,Admin,Sneha,Bengaluru,7,10,2025-07-08,0,5,2,,High,18,Medium,Low,Expired,2026-08-26,37,1.7,65,Medium,No,,0.0,Active
+MOU0066,Mouse,HP,Mouse Model 15,2021-11-16,106476,1,IT,Kiran,Chennai,5,5,2025-07-13,3,1,3,Paper Jam,Low,54,Medium,Medium,Expired,2026-09-07,40,4.4,44,High,Yes,,0.0,Active
+MOU0067,Mouse,Lenovo,Mouse Model 3,2023-01-12,7939,3,HR,,Bengaluru,9,8,2026-03-16,7,3,3,,High,34,Low,High,Active,2026-07-14,12,3.3,50,High,No,,0.0,Active
+MOU0068,Mouse,Logitech,Mouse Model 4,2022-03-18,48089,3,HR,Kiran,Pune,2,5,2025-08-22,3,2,4,Paper Jam,High,32,Low,High,Active,2026-05-05,110,4.1,37,High,Yes,,0.0,Active
+MOU0069,Mouse,HP,Mouse Model 18,2021-08-28,43805,2,HR,Kiran,Pune,2,6,2025-08-07,1,3,2,Heating,High,38,High,Medium,Active,2026-06-06,296,4.6,46,High,No,,0.0,Active
+MOU0070,Mouse,Dell,Mouse Model 5,2023-09-10,100584,3,IT,Priya,Bengaluru,9,8,2025-08-20,8,0,2,Heating,High,35,Low,Medium,Expired,2026-06-08,149,2.6,77,Medium,No,,0.0,Active
+MOU0071,Mouse,Lenovo,Mouse Model 11,2020-08-15,96503,1,Sales,Rahul,Chennai,7,4,2025-10-11,1,4,0,USB Fault,Medium,3,High,Medium,Expired,2026-09-06,142,5.7,53,High,No,,0.0,Active
+MOU0072,Mouse,Logitech,Mouse Model 13,2020-08-26,57634,1,HR,Sneha,Bengaluru,14,8,2026-03-24,8,1,1,Heating,High,9,High,Medium,Active,2026-08-14,223,5.6,68,Medium,No,,0.0,Active
+MOU0073,Mouse,HP,Mouse Model 2,2021-04-30,68314,2,IT,Kiran,Chennai,4,8,2025-10-21,0,2,3,Paper Jam,High,51,Low,Medium,Expired,2026-06-11,163,5.0,42,High,Yes,,0.0,Active
+MOU0074,Mouse,HP,Mouse Model 10,2024-09-01,30320,4,Sales,Kiran,Chennai,12,9,2025-09-09,6,2,3,Battery Weak,High,26,Low,Medium,Active,2026-07-16,95,1.6,69,Medium,No,,0.0,Active
+MOU0075,Mouse,Dell,Mouse Model 8,2023-12-18,110369,2,Admin,Rahul,Pune,13,10,2025-12-09,1,5,2,Battery Weak,,14,Medium,High,Expired,2026-05-11,187,2.3,62,Medium,No,,0.0,Active
+MOU0076,Mouse,Logitech,Mouse Model 13,2020-09-07,102449,1,Finance,Priya,Chennai,9,4,2025-12-08,0,2,0,Heating,Medium,40,Low,High,Active,2026-07-22,234,5.6,56,Medium,No,,0.0,Active
+MOU0077,Mouse,Dell,Mouse Model 7,2024-02-26,50120,3,Sales,Priya,Pune,6,10,2025-09-05,2,6,3,No Display,Medium,1,High,High,Expired,2026-06-27,104,2.1,53,High,No,,0.0,Active
+MOU0078,Mouse,HP,Mouse Model 19,2024-08-26,86426,3,HR,Ashok,Bengaluru,14,8,2026-01-27,8,2,3,Paper Jam,Low,36,Low,Low,Expired,2026-08-29,105,1.6,65,Medium,No,,0.0,Active
+MOU0079,Mouse,Logitech,Mouse Model 8,2021-10-18,29434,2,HR,Kiran,Hyderabad,12,5,2025-07-13,7,1,4,Paper Jam,Low,19,High,Medium,Expired,2026-07-27,286,4.5,42,High,Yes,,0.0,Active
+MOU0080,Mouse,Lenovo,Mouse Model 19,2025-08-08,115849,3,HR,Priya,Bengaluru,13,4,2025-10-05,0,3,4,USB Fault,Medium,35,High,Low,Active,2026-05-29,290,0.7,50,High,No,,0.0,Active
+MOU0081,Mouse,Dell,Mouse Model 8,2020-05-09,86667,5,HR,Kiran,Mumbai,9,10,2026-01-16,0,0,3,No Display,,1,Low,Low,Expired,2026-05-09,111,5.9,60,Medium,No,,0.0,Active
+MOU0082,Mouse,Lenovo,Mouse Model 8,2024-08-26,6581,4,IT,Sneha,Mumbai,10,8,2026-03-05,6,3,0,USB Fault,High,37,Medium,High,Active,2026-07-28,189,1.6,84,Low,No,,0.0,Active
+MOU0083,Mouse,Dell,Mouse Model 9,2020-05-29,65682,1,HR,Rahul,Chennai,9,8,2026-04-09,7,6,4,USB Fault,,48,Medium,Medium,Expired,2026-10-02,277,5.9,10,High,Yes,,0.0,Active
+MOU0084,Mouse,Logitech,Mouse Model 17,2023-08-05,111389,2,HR,Ashok,Pune,4,7,2026-02-28,2,0,0,Paper Jam,,15,High,Low,Expired,2026-08-25,57,2.7,95,Low,No,,0.0,Active
+MOU0085,Mouse,Logitech,Mouse Model 15,2021-05-06,83207,1,Sales,Sneha,Chennai,6,5,2026-02-26,1,3,1,USB Fault,Medium,26,Medium,High,Expired,2026-06-08,246,4.9,52,High,No,,0.0,Active
+MOU0086,Mouse,HP,Mouse Model 20,2024-05-25,68397,2,Admin,Sneha,Chennai,14,5,2025-08-05,6,6,3,Battery Weak,,11,Medium,Low,Expired,2026-08-07,241,1.9,42,High,Yes,,0.0,Active
+MOU0087,Mouse,Dell,Mouse Model 12,2021-12-18,38757,5,Finance,Rahul,Bengaluru,2,4,2026-02-28,3,6,3,Paper Jam,Medium,49,Low,High,Active,2026-04-28,140,4.3,18,High,Yes,,0.0,Active
+MOU0088,Mouse,Dell,Mouse Model 15,2020-04-15,74231,2,Sales,Ashok,Hyderabad,11,6,2025-07-24,0,2,1,,Low,42,High,Medium,Expired,2026-09-05,93,6.0,50,High,No,,0.0,Active
+MOU0089,Mouse,Dell,Mouse Model 3,2023-12-20,70432,4,HR,Priya,Mumbai,13,9,2025-07-29,8,3,1,,Low,5,High,Medium,Active,2026-09-23,193,2.3,80,Low,No,,0.0,Active
+MOU0090,Mouse,Dell,Mouse Model 6,2023-01-22,63601,2,HR,Priya,Chennai,9,9,2026-03-28,2,3,0,Heating,Low,33,Low,High,Active,2026-05-29,100,3.2,77,Medium,No,,0.0,Active
+MOU0091,Mouse,HP,Mouse Model 3,2023-01-23,67236,4,IT,Priya,Mumbai,12,6,2026-02-18,7,0,0,USB Fault,Low,13,Low,Medium,Active,2026-06-17,290,3.2,90,Low,No,,0.0,Active
+MOU0092,Mouse,Dell,Mouse Model 7,2024-04-04,44779,5,HR,Priya,Hyderabad,13,4,2025-10-10,5,1,1,Battery Weak,High,20,Medium,High,Expired,2026-09-26,123,2.0,79,Medium,No,,0.0,Active
+MOU0093,Mouse,Dell,Mouse Model 10,2021-06-19,107878,1,IT,,Pune,5,5,2026-03-05,5,4,4,Battery Weak,,16,High,Medium,Active,2026-08-26,80,4.8,26,High,Yes,,0.0,Active
+MOU0094,Mouse,Dell,Mouse Model 8,2023-02-09,62108,5,Finance,,Hyderabad,12,5,2025-11-30,4,4,2,USB Fault,Low,31,High,High,Active,2026-08-28,254,3.2,49,High,No,,0.0,Active
+MOU0095,Mouse,Lenovo,Mouse Model 3,2020-09-30,23303,4,IT,Priya,Chennai,12,8,2026-02-19,6,5,2,Battery Weak,Low,32,Medium,Low,Active,2026-09-03,100,5.5,36,High,Yes,,0.0,Active
+MOU0096,Mouse,Lenovo,Mouse Model 20,2020-10-18,66378,5,Sales,Kiran,Bengaluru,5,5,2025-08-06,2,3,2,Paper Jam,High,36,High,Low,Active,2026-10-05,266,5.5,39,High,Yes,,0.0,Active
+MOU0097,Mouse,HP,Mouse Model 15,2025-12-08,9024,1,Finance,Priya,Mumbai,14,5,2026-01-30,0,3,2,Paper Jam,,27,Low,Medium,Expired,2026-07-22,272,0.4,71,Medium,No,,0.0,Active
+MOU0098,Mouse,Logitech,Mouse Model 4,2020-12-20,12456,1,Finance,Sneha,Hyderabad,2,9,2025-12-10,8,5,4,,Medium,22,High,High,Expired,2026-08-30,39,5.3,25,High,Yes,,0.0,Active
+MOU0099,Mouse,HP,Mouse Model 8,2025-07-21,17737,3,Admin,Kiran,Bengaluru,3,5,2026-02-28,3,6,0,No Display,Low,37,Low,High,Active,2026-05-17,231,0.7,68,Medium,No,,0.0,Active
+MOU0100,Mouse,HP,Mouse Model 18,2024-07-08,76459,1,Sales,Kiran,Mumbai,9,9,2025-12-05,4,2,1,Paper Jam,,22,Medium,High,Active,2026-06-03,260,1.8,85,Low,No,,0.0,Active
+PRI0001,Printer,Epson,Printer Model 3,2024-10-25,14892,4,Finance,Kiran,Pune,7,10,2025-11-01,7,2,4,Heating,,23,Medium,Medium,Expired,2026-06-04,58,1.5,64,Medium,No,,0.0,Active
+PRI0002,Printer,HP,Printer Model 18,2025-09-15,42931,3,Finance,Sneha,Hyderabad,14,6,2025-12-10,3,1,1,USB Fault,Low,45,High,Medium,Expired,2026-09-09,80,0.6,86,Low,No,,0.0,Active
+PRI0003,Printer,Canon,Printer Model 4,2024-08-21,92612,1,Sales,Ashok,Pune,13,4,2025-08-07,3,4,2,,High,59,Low,Medium,Active,2026-08-16,24,1.7,50,High,No,,0.0,Active
+PRI0004,Printer,HP,Printer Model 19,2024-08-30,13376,4,IT,,Chennai,11,10,2025-08-11,3,2,1,No Display,,8,Low,Medium,Active,2026-05-03,173,1.6,91,Low,No,,0.0,Active
+PRI0005,Printer,Epson,Printer Model 9,2023-09-09,29428,5,IT,Sneha,Hyderabad,7,9,2025-07-24,2,4,4,Heating,Low,31,Medium,High,Expired,2026-04-19,265,2.6,44,High,Yes,,0.0,Active
+PRI0006,Printer,HP,Printer Model 9,2025-12-04,54781,3,Finance,Priya,Bengaluru,8,7,2025-11-17,7,6,0,Heating,High,43,Medium,High,Expired,2026-05-28,150,0.4,73,Medium,No,,0.0,Active
+PRI0007,Printer,Epson,Printer Model 5,2021-10-23,63093,5,Admin,Sneha,Chennai,6,10,2025-08-22,6,4,0,No Display,High,51,Low,Medium,Active,2026-04-19,29,4.5,63,Medium,No,,0.0,Active
+PRI0008,Printer,Brother,Printer Model 16,2023-10-09,18277,4,IT,Rahul,Chennai,11,5,2026-04-13,5,2,2,Paper Jam,Low,58,Low,High,Expired,2026-06-24,128,2.5,57,Medium,No,,0.0,Active
+PRI0009,Printer,HP,Printer Model 18,2021-06-23,31101,1,HR,Priya,Mumbai,11,9,2026-02-01,1,1,0,Heating,Medium,56,Low,Low,Active,2026-05-06,21,4.8,73,Medium,No,,0.0,Active
+PRI0010,Printer,HP,Printer Model 3,2025-02-09,38452,2,HR,Rahul,Bengaluru,2,5,2025-10-03,4,1,1,Battery Weak,Low,54,High,Medium,Expired,2026-04-28,20,1.2,79,Medium,No,,0.0,Active
+PRI0011,Printer,Canon,Printer Model 13,2024-11-28,37606,2,HR,Rahul,Bengaluru,12,9,2026-03-28,7,4,1,,High,32,Low,High,Active,2026-06-07,130,1.4,75,Medium,No,,0.0,Active
+PRI0012,Printer,HP,Printer Model 6,2025-07-16,110895,5,Finance,Kiran,Bengaluru,11,7,2025-09-15,8,3,2,No Display,,44,Low,Low,Expired,2026-08-01,107,0.8,69,Medium,No,,0.0,Active
+PRI0013,Printer,Epson,Printer Model 7,2022-04-06,117062,4,IT,Kiran,Bengaluru,2,5,2025-07-26,3,6,3,,Low,1,Medium,Medium,Active,2026-09-20,255,4.0,32,High,Yes,,0.0,Active
+PRI0014,Printer,Canon,Printer Model 13,2024-12-24,111872,3,IT,Kiran,Pune,10,8,2026-02-07,2,2,0,USB Fault,Medium,1,Low,Low,Expired,2026-10-05,131,1.3,98,Low,No,,0.0,Active
+PRI0015,Printer,HP,Printer Model 10,2020-07-23,102573,1,HR,,Chennai,9,7,2026-03-10,4,6,2,No Display,Low,40,Low,High,Active,2026-09-27,280,5.7,26,High,Yes,,0.0,Active
+PRI0016,Printer,Canon,Printer Model 8,2022-03-07,115466,4,IT,,Chennai,9,5,2026-01-14,6,4,1,No Display,Low,51,Low,Medium,Active,2026-04-23,60,4.1,47,High,No,,0.0,Active
+PRI0017,Printer,Epson,Printer Model 17,2024-07-15,32417,1,Sales,Ashok,Bengaluru,11,6,2026-01-07,6,6,1,Battery Weak,Low,7,High,Medium,Expired,2026-04-30,93,1.8,62,Medium,No,,0.0,Active
+PRI0018,Printer,HP,Printer Model 13,2025-02-20,15686,2,Sales,Kiran,Chennai,5,8,2026-04-04,7,0,4,Paper Jam,,35,Medium,High,Expired,2026-05-02,289,1.2,70,Medium,No,,0.0,Active
+PRI0019,Printer,Brother,Printer Model 17,2021-08-08,76435,3,Admin,,Hyderabad,7,4,2026-03-18,3,0,3,Heating,Medium,8,Low,High,Active,2026-06-01,159,4.7,54,High,No,,0.0,Active
+PRI0020,Printer,HP,Printer Model 12,2022-01-26,81545,1,Sales,Sneha,Hyderabad,1,4,2026-01-10,5,5,0,Paper Jam,Medium,1,Low,Low,Active,2026-08-29,203,4.2,58,Medium,No,,0.0,Active
+PRI0021,Printer,Epson,Printer Model 6,2021-05-01,108444,3,Admin,Sneha,Mumbai,10,5,2026-02-12,3,1,4,Battery Weak,High,22,Low,Medium,Expired,2026-09-05,248,5.0,39,High,Yes,,0.0,Active
+PRI0022,Printer,Epson,Printer Model 7,2020-12-28,109585,1,Admin,,Chennai,5,8,2025-09-13,8,3,1,Heating,High,0,Medium,High,Active,2026-08-30,289,5.3,61,Medium,No,,0.0,Active
+PRI0023,Printer,Brother,Printer Model 20,2021-12-30,45517,1,Sales,Rahul,Bengaluru,10,10,2025-08-24,0,1,3,Battery Weak,Medium,21,Medium,High,Active,2026-08-07,186,4.3,61,Medium,No,,0.0,Active
+PRI0024,Printer,Canon,Printer Model 8,2025-05-07,84482,3,HR,Kiran,Pune,2,5,2025-08-10,6,6,4,Paper Jam,Low,16,High,Medium,Expired,2026-08-29,251,0.9,39,High,Yes,,0.0,Active
+PRI0025,Printer,Canon,Printer Model 8,2022-04-04,105139,3,Admin,Priya,Mumbai,14,10,2026-02-15,6,1,2,Heating,Low,44,High,Medium,Active,2026-08-12,208,4.0,66,Medium,No,,0.0,Active
+PRI0026,Printer,Epson,Printer Model 17,2020-06-16,80780,2,Sales,Ashok,Mumbai,4,10,2025-11-28,7,0,0,Paper Jam,Medium,44,Low,Medium,Expired,2026-07-13,169,5.8,76,Medium,No,,0.0,Active
+PRI0027,Printer,Epson,Printer Model 4,2025-10-22,26619,5,IT,Ashok,Mumbai,7,9,2025-12-26,2,1,0,Battery Weak,,19,Low,Medium,Active,2026-05-12,147,0.5,98,Low,No,,0.0,Active
+PRI0028,Printer,Brother,Printer Model 7,2024-07-07,92204,3,IT,Priya,Mumbai,10,5,2025-07-25,3,0,3,USB Fault,Low,1,Medium,High,Active,2026-04-30,249,1.8,75,Medium,No,,0.0,Active
+PRI0029,Printer,Brother,Printer Model 1,2024-10-30,110950,1,Finance,Rahul,Pune,10,5,2025-08-07,5,1,4,Paper Jam,Low,47,Medium,Medium,Active,2026-09-02,31,1.5,55,Medium,No,,0.0,Active
+PRI0030,Printer,Epson,Printer Model 8,2020-04-11,20885,1,Sales,,Chennai,8,4,2025-08-19,1,4,1,Battery Weak,Low,47,Medium,Medium,Expired,2026-07-14,184,6.0,35,High,Yes,,0.0,Active
+PRI0031,Printer,Canon,Printer Model 12,2021-02-14,45047,1,Admin,Priya,Bengaluru,4,7,2026-04-12,2,2,3,,High,45,Low,Medium,Expired,2026-05-04,165,5.2,40,High,Yes,,0.0,Active
+PRI0032,Printer,Brother,Printer Model 17,2024-06-12,20808,5,Sales,Priya,Hyderabad,1,6,2025-07-05,1,3,1,No Display,,27,Low,Low,Active,2026-04-22,128,1.8,73,Medium,No,,0.0,Active
+PRI0033,Printer,Brother,Printer Model 1,2022-12-24,64867,1,Admin,Kiran,Hyderabad,7,8,2025-07-07,8,4,1,Paper Jam,Medium,14,High,Low,Expired,2026-05-17,79,3.3,65,Medium,No,,0.0,Active
+PRI0034,Printer,Brother,Printer Model 2,2024-09-09,69651,2,HR,Priya,Pune,12,7,2025-06-30,0,2,2,,High,58,High,High,Expired,2026-07-24,154,1.6,67,Medium,No,,0.0,Active
+PRI0035,Printer,Brother,Printer Model 13,2025-11-07,110917,3,Finance,Sneha,Mumbai,10,9,2025-08-18,2,2,1,Paper Jam,Medium,33,High,Low,Active,2026-08-01,14,0.4,91,Low,No,,0.0,Active
+PRI0036,Printer,Epson,Printer Model 7,2023-01-10,77948,4,Finance,Ashok,Hyderabad,4,4,2025-10-26,2,3,4,Heating,Medium,52,Medium,Low,Expired,2026-09-09,166,3.3,31,High,Yes,,0.0,Active
+PRI0037,Printer,HP,Printer Model 14,2022-06-10,87071,4,Sales,Priya,Mumbai,6,6,2026-04-06,3,4,1,No Display,Low,48,Medium,Low,Expired,2026-09-15,233,3.9,51,High,No,,0.0,Active
+PRI0038,Printer,Canon,Printer Model 11,2020-06-09,8137,3,Finance,Sneha,Pune,5,7,2025-08-16,4,2,0,Battery Weak,Low,14,Medium,High,Active,2026-07-28,67,5.9,66,Medium,No,,0.0,Active
+PRI0039,Printer,Brother,Printer Model 10,2021-12-02,77618,5,HR,,Hyderabad,1,8,2026-02-18,6,1,3,Paper Jam,,10,Low,Low,Expired,2026-06-16,187,4.4,59,Medium,No,,0.0,Active
+PRI0040,Printer,Canon,Printer Model 16,2020-10-29,81018,2,HR,Priya,Bengaluru,3,9,2026-01-29,0,5,0,Battery Weak,High,26,Low,Low,Expired,2026-07-09,163,5.5,55,Medium,No,,0.0,Active
+PRI0041,Printer,Epson,Printer Model 12,2025-12-27,77984,3,IT,Sneha,Chennai,13,8,2025-12-24,3,2,0,,,44,High,Medium,Expired,2026-07-06,78,0.3,95,Low,No,,0.0,Active
+PRI0042,Printer,Brother,Printer Model 12,2020-10-04,99976,3,IT,,Pune,7,6,2026-01-14,0,1,0,Paper Jam,High,25,Medium,Low,Active,2026-04-27,158,5.5,69,Medium,No,,0.0,Active
+PRI0043,Printer,HP,Printer Model 11,2020-11-22,64986,1,IT,Kiran,Mumbai,13,6,2025-07-03,2,2,0,No Display,,45,Medium,Medium,Expired,2026-10-08,246,5.4,61,Medium,No,,0.0,Active
+PRI0044,Printer,Brother,Printer Model 1,2022-04-07,118860,1,Admin,Priya,Mumbai,10,9,2025-06-28,0,4,1,USB Fault,High,24,High,Low,Active,2026-07-19,208,4.0,61,Medium,No,,0.0,Active
+PRI0045,Printer,HP,Printer Model 7,2025-07-11,113030,5,IT,,Bengaluru,10,8,2025-08-04,7,6,3,USB Fault,High,26,Medium,Medium,Expired,2026-08-20,122,0.8,52,High,No,,0.0,Active
+PRI0046,Printer,Epson,Printer Model 10,2024-01-12,79483,2,Finance,Sneha,Pune,11,8,2026-02-22,4,1,0,Heating,Low,24,Medium,Low,Active,2026-09-30,115,2.3,92,Low,No,,0.0,Active
+PRI0047,Printer,Canon,Printer Model 12,2021-09-10,106732,4,Finance,Priya,Chennai,3,7,2025-09-18,3,3,3,,Low,24,Low,Low,Expired,2026-05-22,196,4.6,43,High,Yes,,0.0,Active
+PRI0048,Printer,HP,Printer Model 17,2020-06-03,85173,5,Admin,,Bengaluru,1,6,2025-10-16,4,6,1,Heating,Low,48,High,Low,Expired,2026-06-24,185,5.9,29,High,Yes,,0.0,Active
+PRI0049,Printer,HP,Printer Model 18,2023-11-21,92377,5,Admin,,Pune,11,4,2025-09-12,0,5,3,USB Fault,,12,High,High,Expired,2026-07-17,122,2.4,42,High,Yes,,0.0,Active
+PRI0050,Printer,Canon,Printer Model 14,2021-06-10,76216,2,Admin,Rahul,Chennai,4,10,2025-12-09,1,4,1,Battery Weak,Low,0,Medium,Medium,Expired,2026-08-31,89,4.9,63,Medium,No,,0.0,Active
+PRI0051,Printer,Epson,Printer Model 12,2020-12-12,104177,5,IT,Priya,Hyderabad,7,4,2025-06-24,7,2,0,,Low,23,Low,Low,Expired,2026-10-06,172,5.3,62,Medium,No,,0.0,Active
+PRI0052,Printer,Canon,Printer Model 13,2025-04-14,54676,1,HR,Priya,Hyderabad,13,4,2025-08-27,5,2,1,USB Fault,,44,Medium,Medium,Expired,2026-09-09,274,1.0,75,Medium,No,,0.0,Active
+PRI0053,Printer,Brother,Printer Model 7,2022-02-25,11878,3,IT,,Mumbai,4,10,2025-11-22,1,2,2,USB Fault,Medium,27,Low,High,Expired,2026-09-29,97,4.1,64,Medium,No,,0.0,Active
+PRI0054,Printer,Epson,Printer Model 11,2023-05-03,118004,3,Admin,Sneha,Bengaluru,12,5,2025-08-24,7,5,1,Battery Weak,,30,High,Low,Expired,2026-08-30,250,3.0,53,High,No,,0.0,Active
+PRI0055,Printer,Brother,Printer Model 9,2025-06-08,66021,3,Finance,Kiran,Hyderabad,12,10,2025-12-10,7,1,4,Paper Jam,Low,25,High,Low,Active,2026-09-17,51,0.9,73,Medium,No,,0.0,Active
+PRI0056,Printer,Epson,Printer Model 7,2020-10-01,71323,5,HR,Sneha,Hyderabad,14,4,2025-12-08,7,6,3,USB Fault,Low,26,High,High,Active,2026-06-15,97,5.5,16,High,Yes,,0.0,Active
+PRI0057,Printer,HP,Printer Model 18,2020-12-29,79824,1,IT,Kiran,Pune,1,10,2026-03-09,5,6,1,Heating,,5,Low,Low,Active,2026-05-22,90,5.3,49,High,No,,0.0,Active
+PRI0058,Printer,HP,Printer Model 17,2022-06-25,99979,3,Finance,Ashok,Hyderabad,1,8,2026-01-29,6,3,2,Heating,,29,Low,Low,Expired,2026-09-24,37,3.8,56,Medium,No,,0.0,Active
+PRI0059,Printer,HP,Printer Model 11,2025-01-28,112290,4,HR,Kiran,Mumbai,14,5,2026-02-08,6,1,3,Battery Weak,High,57,Low,Low,Expired,2026-06-09,264,1.2,62,Medium,No,,0.0,Active
+PRI0060,Printer,Canon,Printer Model 3,2024-06-11,57874,5,HR,,Chennai,5,6,2025-11-19,2,1,2,No Display,High,13,High,Low,Expired,2026-05-07,69,1.8,78,Medium,No,,0.0,Active
+PRI0061,Printer,Brother,Printer Model 4,2025-06-01,43198,5,Finance,Ashok,Mumbai,9,10,2026-02-16,7,2,2,,Low,53,High,Medium,Active,2026-06-06,49,0.9,78,Medium,No,,0.0,Active
+PRI0062,Printer,HP,Printer Model 11,2021-07-21,112129,4,Admin,Rahul,Mumbai,1,10,2026-01-13,6,0,2,USB Fault,High,34,High,Medium,Active,2026-04-23,154,4.7,69,Medium,No,,0.0,Active
+PRI0063,Printer,Epson,Printer Model 5,2025-08-01,70287,1,Finance,Rahul,Hyderabad,5,10,2025-11-25,6,5,1,No Display,,40,Low,Medium,Expired,2026-09-10,153,0.7,75,Medium,No,,0.0,Active
+PRI0064,Printer,HP,Printer Model 8,2023-10-01,5207,4,HR,Rahul,Chennai,3,10,2025-09-30,0,5,4,No Display,Low,34,Medium,High,Active,2026-10-09,41,2.5,41,High,Yes,,0.0,Active
+PRI0065,Printer,Epson,Printer Model 7,2025-07-05,99875,4,HR,Rahul,Bengaluru,11,9,2025-11-20,7,5,0,,,45,High,High,Active,2026-08-25,191,0.8,79,Medium,No,,0.0,Active
+PRI0066,Printer,Canon,Printer Model 15,2021-06-07,19481,5,Admin,Kiran,Hyderabad,6,4,2026-03-27,3,5,1,No Display,Low,23,Low,High,Active,2026-06-07,266,4.9,41,High,Yes,,0.0,Active
+PRI0067,Printer,Brother,Printer Model 20,2021-08-21,90112,2,Finance,Sneha,Hyderabad,10,7,2025-08-15,8,4,1,USB Fault,,39,Low,Low,Expired,2026-07-01,207,4.7,50,High,No,,0.0,Active
+PRI0068,Printer,Brother,Printer Model 11,2020-12-15,26824,3,IT,Ashok,Chennai,6,4,2025-10-21,8,3,0,USB Fault,Medium,27,Medium,High,Active,2026-09-16,69,5.3,56,Medium,No,,0.0,Active
+PRI0069,Printer,HP,Printer Model 20,2020-07-19,8260,3,Admin,Rahul,Pune,9,10,2025-11-12,1,1,3,Battery Weak,High,57,Low,Medium,Expired,2026-07-13,171,5.7,45,High,No,,0.0,Active
+PRI0070,Printer,Canon,Printer Model 5,2024-12-18,46731,5,HR,Priya,Pune,8,6,2026-02-13,8,1,3,Battery Weak,,50,Medium,Medium,Expired,2026-08-02,78,1.3,65,Medium,No,,0.0,Active
+PRI0071,Printer,Canon,Printer Model 5,2024-03-27,106743,3,Finance,,Pune,2,4,2025-10-09,4,5,4,No Display,High,60,High,Medium,Expired,2026-05-21,94,2.1,26,High,Yes,,0.0,Active
+PRI0072,Printer,Canon,Printer Model 6,2023-08-04,39118,1,HR,Kiran,Pune,8,5,2025-09-26,8,3,4,,Low,54,Medium,Medium,Active,2026-05-28,284,2.7,36,High,Yes,,0.0,Active
+PRI0073,Printer,Brother,Printer Model 12,2021-12-31,89153,4,HR,Kiran,Bengaluru,7,5,2025-10-18,7,1,0,No Display,High,38,Medium,High,Expired,2026-05-13,130,4.3,72,Medium,No,,0.0,Active
+PRI0074,Printer,Brother,Printer Model 20,2024-10-20,54195,4,Admin,Ashok,Pune,2,9,2026-04-07,5,4,0,Paper Jam,Medium,26,Low,Low,Expired,2026-05-08,116,1.5,84,Low,No,,0.0,Active
+PRI0075,Printer,HP,Printer Model 5,2025-11-18,2500,5,Finance,Rahul,Chennai,8,8,2025-09-22,2,1,3,No Display,Medium,13,Medium,High,Expired,2026-08-08,258,0.4,82,Low,No,,0.0,Active
+PRI0076,Printer,Canon,Printer Model 2,2023-05-12,24268,3,Sales,Ashok,Bengaluru,14,9,2025-09-30,7,6,3,USB Fault,Low,16,Medium,Low,Active,2026-05-27,34,2.9,43,High,Yes,,0.0,Active
+PRI0077,Printer,Canon,Printer Model 14,2023-01-15,107482,2,Finance,Ashok,Chennai,4,8,2026-03-10,5,1,0,No Display,,51,Medium,High,Active,2026-07-04,83,3.3,81,Low,No,,0.0,Active
+PRI0078,Printer,Brother,Printer Model 4,2021-07-17,109224,3,Admin,,Hyderabad,5,10,2025-08-07,2,2,3,No Display,High,32,High,High,Expired,2026-08-18,219,4.8,51,High,No,,0.0,Active
+PRI0079,Printer,Canon,Printer Model 9,2021-05-19,88815,4,Admin,Sneha,Mumbai,14,10,2026-04-01,3,5,0,Battery Weak,,21,Medium,Medium,Active,2026-07-05,206,4.9,61,Medium,No,,0.0,Active
+PRI0080,Printer,Canon,Printer Model 4,2021-02-04,77063,3,Sales,Sneha,Mumbai,14,5,2025-11-19,7,0,0,Heating,,55,High,High,Active,2026-04-21,217,5.2,68,Medium,No,,0.0,Active
+PRI0081,Printer,Epson,Printer Model 16,2024-10-29,119032,3,HR,Ashok,Pune,2,4,2025-12-06,8,1,0,Paper Jam,Low,18,Medium,Medium,Active,2026-08-18,137,1.5,90,Low,No,,0.0,Active
+PRI0082,Printer,Epson,Printer Model 14,2025-03-31,99714,4,HR,Ashok,Bengaluru,11,10,2026-02-18,3,1,2,No Display,High,14,Medium,Low,Expired,2026-07-15,283,1.0,90,Low,No,,0.0,Active
+PRI0083,Printer,Brother,Printer Model 11,2021-06-04,23136,4,Sales,Priya,Pune,14,5,2025-10-10,2,3,2,No Display,,22,Medium,Medium,Active,2026-09-10,194,4.9,45,High,No,,0.0,Active
+PRI0084,Printer,Canon,Printer Model 8,2022-03-12,75247,4,Sales,Rahul,Bengaluru,2,10,2026-03-24,4,1,4,No Display,Medium,5,High,High,Expired,2026-07-21,259,4.1,57,Medium,No,,0.0,Active
+PRI0085,Printer,HP,Printer Model 14,2024-08-26,88990,4,Sales,Kiran,Chennai,1,6,2025-10-10,3,6,0,Paper Jam,,24,Medium,Low,Active,2026-08-17,205,1.6,68,Medium,No,,0.0,Active
+PRI0086,Printer,Epson,Printer Model 20,2023-03-18,89418,4,Admin,Ashok,Hyderabad,3,6,2026-04-10,7,3,4,No Display,,39,High,Medium,Expired,2026-04-25,53,3.1,39,High,Yes,,0.0,Active
+PRI0087,Printer,Brother,Printer Model 2,2026-01-05,76145,5,IT,,Chennai,11,6,2025-12-16,6,3,0,Battery Weak,High,31,High,Low,Expired,2026-07-01,120,0.3,89,Low,No,,0.0,Active
+PRI0088,Printer,Epson,Printer Model 9,2023-08-18,98625,4,IT,Ashok,Pune,1,10,2025-08-22,8,6,0,No Display,Low,43,Low,High,Active,2026-07-17,168,2.7,65,Medium,No,,0.0,Active
+PRI0089,Printer,HP,Printer Model 15,2020-06-16,86682,1,HR,Rahul,Mumbai,7,5,2025-08-23,2,6,3,USB Fault,,38,High,High,Expired,2026-07-11,77,5.8,14,High,Yes,,0.0,Active
+PRI0090,Printer,HP,Printer Model 17,2025-10-30,38964,1,Sales,Ashok,Chennai,14,8,2026-01-12,8,6,1,No Display,Medium,10,High,Low,Active,2026-07-31,225,0.5,73,Medium,No,,0.0,Active
+PRI0091,Printer,Canon,Printer Model 12,2024-09-18,44540,2,IT,Priya,Hyderabad,13,10,2025-09-04,3,3,0,Heating,,45,Low,Low,Active,2026-05-22,114,1.6,86,Low,No,,0.0,Active
+PRI0092,Printer,Canon,Printer Model 9,2025-06-28,72714,4,HR,Sneha,Pune,4,4,2025-11-19,0,0,4,No Display,Low,40,Medium,Medium,Expired,2026-04-29,72,0.8,63,Medium,No,,0.0,Active
+PRI0093,Printer,Brother,Printer Model 6,2022-08-21,65242,4,Finance,Priya,Mumbai,4,5,2025-12-31,4,4,3,No Display,Medium,33,Medium,High,Expired,2026-08-26,210,3.7,37,High,Yes,,0.0,Active
+PRI0094,Printer,Epson,Printer Model 10,2022-01-01,21848,4,HR,,Mumbai,9,10,2025-07-10,8,3,1,Heating,High,20,High,Medium,Active,2026-05-04,202,4.3,67,Medium,No,,0.0,Active
+PRI0095,Printer,Brother,Printer Model 4,2021-05-25,80267,4,Finance,Rahul,Bengaluru,13,5,2025-08-01,6,6,2,USB Fault,,20,Low,Medium,Expired,2026-05-15,157,4.9,31,High,Yes,,0.0,Active
+PRI0096,Printer,Epson,Printer Model 14,2025-08-19,44770,5,Admin,,Pune,10,9,2025-09-29,3,5,2,Heating,High,8,Medium,Medium,Expired,2026-04-21,235,0.7,71,Medium,No,,0.0,Active
+PRI0097,Printer,HP,Printer Model 3,2020-10-27,73659,2,Sales,,Pune,1,9,2025-08-30,8,4,3,No Display,High,12,Low,Medium,Expired,2026-07-14,272,5.5,39,High,Yes,,0.0,Active
+PRI0098,Printer,HP,Printer Model 12,2021-02-25,68313,3,Sales,Sneha,Pune,4,9,2025-09-13,7,2,1,USB Fault,Low,29,High,High,Active,2026-06-16,131,5.1,64,Medium,No,,0.0,Active
+PRI0099,Printer,HP,Printer Model 1,2022-11-09,111126,2,Sales,Kiran,Bengaluru,5,10,2025-11-10,8,2,4,Heating,Medium,33,Medium,Low,Active,2026-06-16,179,3.4,51,High,No,,0.0,Active
+PRI0100,Printer,Epson,Printer Model 19,2021-07-02,25142,2,Admin,Kiran,Bengaluru,11,10,2025-11-14,3,0,2,,Medium,46,Low,Low,Active,2026-08-24,247,4.8,66,Medium,No,,0.0,Active
+UPS0001,UPS,Numeric,UPS Model 4,2023-08-13,91815,5,IT,,Chennai,7,10,2026-02-21,3,1,1,USB Fault,High,39,Medium,Low,Active,2026-06-03,251,2.7,83,Low,No,,0.0,Active
+UPS0002,UPS,APC,UPS Model 14,2021-01-23,81211,2,Admin,,Mumbai,5,4,2025-09-24,7,1,2,No Display,Medium,15,Low,Low,Active,2026-07-09,188,5.2,53,High,No,,0.0,Active
+UPS0003,UPS,Microtek,UPS Model 5,2022-09-16,10262,4,Finance,Sneha,Bengaluru,4,8,2026-03-21,3,3,2,Heating,,25,High,High,Expired,2026-06-15,14,3.6,58,Medium,No,,0.0,Active
+UPS0004,UPS,APC,UPS Model 5,2023-07-22,84604,2,IT,,Bengaluru,13,7,2025-07-12,6,4,4,No Display,Low,28,Low,High,Active,2026-07-08,235,2.7,40,High,Yes,,0.0,Active
+UPS0005,UPS,Luminous,UPS Model 14,2021-11-11,22367,1,Admin,Sneha,Bengaluru,1,6,2026-01-28,5,0,4,Heating,Medium,2,Low,High,Expired,2026-05-20,16,4.4,53,High,No,,0.0,Active
+UPS0006,UPS,Numeric,UPS Model 14,2023-12-08,44591,1,IT,Priya,Bengaluru,5,7,2025-11-25,0,5,4,,Medium,53,Medium,Low,Expired,2026-06-25,126,2.4,32,High,Yes,,0.0,Active
+UPS0007,UPS,APC,UPS Model 7,2020-05-30,55607,3,Finance,Rahul,Hyderabad,13,9,2025-08-19,5,0,4,No Display,Medium,34,Medium,High,Expired,2026-10-12,54,5.9,44,High,Yes,,0.0,Active
+UPS0008,UPS,Numeric,UPS Model 8,2025-01-31,85956,4,HR,Priya,Pune,10,6,2025-12-24,7,5,4,USB Fault,Low,25,Medium,High,Active,2026-09-03,23,1.2,43,High,Yes,,0.0,Active
+UPS0009,UPS,Numeric,UPS Model 19,2024-09-08,82940,3,Finance,Kiran,Mumbai,2,5,2026-02-15,6,3,3,Paper Jam,High,54,Medium,Low,Expired,2026-05-16,215,1.6,51,High,No,,0.0,Active
+UPS0010,UPS,Numeric,UPS Model 8,2022-02-07,67095,1,Admin,,Pune,4,7,2026-01-13,5,2,0,Heating,High,36,High,High,Active,2026-08-01,29,4.2,72,Medium,No,,0.0,Active
+UPS0011,UPS,Numeric,UPS Model 20,2021-04-29,24526,2,HR,Priya,Pune,13,10,2025-10-19,6,1,1,USB Fault,,38,Medium,Medium,Expired,2026-06-29,252,5.0,69,Medium,No,,0.0,Active
+UPS0012,UPS,Numeric,UPS Model 1,2023-02-26,48854,1,HR,Kiran,Pune,6,5,2025-07-09,0,3,2,,Low,1,Low,Low,Expired,2026-06-27,259,3.1,60,Medium,No,,0.0,Active
+UPS0013,UPS,Numeric,UPS Model 3,2025-01-14,41497,4,HR,Ashok,Hyderabad,10,7,2025-08-30,8,5,1,Paper Jam,High,40,Low,High,Active,2026-06-27,69,1.3,65,Medium,No,,0.0,Active
+UPS0014,UPS,Luminous,UPS Model 14,2023-08-16,45657,4,Finance,Rahul,Chennai,5,10,2025-11-26,4,3,3,Heating,Low,49,High,Medium,Expired,2026-07-08,1,2.7,55,Medium,No,,0.0,Active
+UPS0015,UPS,Luminous,UPS Model 19,2024-09-12,116188,4,Sales,Priya,Chennai,14,4,2025-11-15,4,4,3,,Low,18,Medium,Low,Active,2026-06-24,99,1.6,51,High,No,,0.0,Active
+UPS0016,UPS,Luminous,UPS Model 18,2021-07-07,1410,1,Sales,Kiran,Hyderabad,3,10,2025-07-05,6,2,1,Battery Weak,Medium,58,Medium,Medium,Active,2026-09-03,242,4.8,62,Medium,No,,0.0,Active
+UPS0017,UPS,APC,UPS Model 16,2023-08-06,49206,1,Sales,Rahul,Mumbai,13,10,2026-03-04,2,3,3,,Medium,10,Medium,Medium,Active,2026-07-12,171,2.7,63,Medium,No,,0.0,Active
+UPS0018,UPS,Microtek,UPS Model 20,2025-12-22,110981,3,Finance,Kiran,Pune,7,8,2026-02-01,6,3,0,Paper Jam,High,49,High,Medium,Expired,2026-10-07,98,0.3,89,Low,No,,0.0,Active
+UPS0019,UPS,Microtek,UPS Model 17,2021-09-15,14089,1,Sales,Ashok,Bengaluru,6,6,2025-11-23,4,0,3,Paper Jam,Low,22,Medium,High,Expired,2026-08-23,270,4.6,56,Medium,No,,0.0,Active
+UPS0020,UPS,Luminous,UPS Model 4,2021-07-12,25279,2,IT,Ashok,Hyderabad,5,10,2026-03-31,0,0,4,USB Fault,,30,Low,High,Active,2026-06-18,258,4.8,53,High,No,,0.0,Active
+UPS0021,UPS,Luminous,UPS Model 20,2020-12-14,16841,5,Finance,Rahul,Mumbai,6,7,2025-12-23,5,2,4,Battery Weak,,1,Low,Medium,Expired,2026-05-01,211,5.3,40,High,Yes,,0.0,Active
+UPS0022,UPS,Microtek,UPS Model 16,2022-08-09,42771,1,IT,Rahul,Chennai,1,9,2025-07-20,4,3,2,USB Fault,Medium,43,Low,Low,Active,2026-06-25,177,3.7,56,Medium,No,,0.0,Active
+UPS0023,UPS,APC,UPS Model 7,2021-05-20,107514,5,Sales,Ashok,Pune,10,5,2026-04-15,4,3,4,Paper Jam,Low,4,Medium,High,Expired,2026-10-08,249,4.9,33,High,Yes,,0.0,Active
+UPS0024,UPS,Luminous,UPS Model 15,2021-02-24,84453,5,Sales,Ashok,Pune,8,9,2025-10-12,7,1,2,No Display,Medium,5,Medium,Medium,Expired,2026-10-01,119,5.1,65,Medium,No,,0.0,Active
+UPS0025,UPS,Numeric,UPS Model 6,2022-08-10,57671,2,Finance,Sneha,Pune,10,7,2026-03-02,1,2,1,,Medium,41,Low,Low,Active,2026-05-31,242,3.7,66,Medium,No,,0.0,Active
+UPS0026,UPS,APC,UPS Model 20,2025-08-06,6809,2,HR,Kiran,Pune,6,4,2025-06-28,7,5,4,,High,26,Medium,Low,Expired,2026-07-12,44,0.7,42,High,Yes,,0.0,Active
+UPS0027,UPS,APC,UPS Model 13,2022-04-19,32375,3,Admin,Rahul,Hyderabad,2,7,2026-01-02,6,2,1,USB Fault,Medium,45,Low,Medium,Expired,2026-07-28,247,4.0,63,Medium,No,,0.0,Active
+UPS0028,UPS,Numeric,UPS Model 9,2022-03-03,25115,1,IT,Kiran,Pune,14,5,2025-07-29,0,0,0,Heating,High,58,Low,High,Expired,2026-09-23,112,4.1,74,Medium,No,,0.0,Active
+UPS0029,UPS,Luminous,UPS Model 9,2022-01-18,62610,2,HR,,Hyderabad,4,6,2026-02-18,4,0,1,No Display,Medium,55,Medium,Medium,Expired,2026-08-07,262,4.2,68,Medium,No,,0.0,Active
+UPS0030,UPS,Numeric,UPS Model 4,2020-07-13,37362,3,Sales,Priya,Bengaluru,4,10,2025-12-06,3,4,4,Battery Weak,Low,58,High,Medium,Expired,2026-08-25,88,5.8,22,High,Yes,,0.0,Active
+UPS0031,UPS,Luminous,UPS Model 8,2021-01-26,46064,2,Finance,,Chennai,4,5,2026-01-23,3,3,4,No Display,Low,32,Low,High,Active,2026-06-12,250,5.2,25,High,Yes,,0.0,Active
+UPS0032,UPS,APC,UPS Model 17,2024-10-09,32927,4,Sales,Sneha,Chennai,10,7,2026-01-12,8,6,0,Paper Jam,Medium,14,Low,Low,Expired,2026-07-04,223,1.5,72,Medium,No,,0.0,Active
+UPS0033,UPS,Microtek,UPS Model 2,2024-08-09,27475,4,Sales,,Hyderabad,14,6,2026-03-02,5,6,3,Paper Jam,Medium,44,Medium,Medium,Expired,2026-10-09,184,1.7,39,High,Yes,,0.0,Active
+UPS0034,UPS,APC,UPS Model 10,2022-09-03,81768,3,Admin,,Pune,8,10,2025-09-02,4,3,1,Heating,High,50,High,High,Active,2026-06-30,272,3.6,65,Medium,No,,0.0,Active
+UPS0035,UPS,Microtek,UPS Model 1,2020-05-11,98991,3,Admin,,Chennai,1,9,2025-10-29,6,3,3,Battery Weak,,50,Low,Low,Expired,2026-04-22,142,5.9,34,High,Yes,,0.0,Active
+UPS0036,UPS,Numeric,UPS Model 20,2024-12-16,22171,2,IT,,Pune,9,10,2025-07-27,7,5,2,Paper Jam,Medium,48,Low,High,Active,2026-07-14,63,1.3,62,Medium,No,,0.0,Active
+UPS0037,UPS,Numeric,UPS Model 7,2021-05-13,84077,4,IT,Sneha,Pune,14,10,2025-09-27,6,1,0,USB Fault,Medium,12,Medium,Low,Expired,2026-10-11,92,4.9,83,Low,No,,0.0,Active
+UPS0038,UPS,Numeric,UPS Model 9,2022-07-09,53249,4,Sales,Sneha,Mumbai,12,7,2025-10-25,7,1,0,No Display,Medium,38,Low,High,Active,2026-08-14,242,3.8,79,Medium,No,,0.0,Active
+UPS0039,UPS,APC,UPS Model 6,2023-07-23,73213,5,Sales,Priya,Chennai,11,7,2026-03-03,6,5,4,Paper Jam,,6,High,Low,Expired,2026-06-11,176,2.7,40,High,Yes,,0.0,Active
+UPS0040,UPS,Luminous,UPS Model 14,2024-06-19,71663,5,Finance,,Chennai,12,7,2025-08-23,7,4,3,USB Fault,,58,Medium,High,Expired,2026-05-17,7,1.8,48,High,No,,0.0,Active
+UPS0041,UPS,APC,UPS Model 17,2020-09-28,88644,5,Sales,Sneha,Mumbai,11,5,2025-09-13,3,3,2,Heating,Low,36,High,High,Expired,2026-07-19,205,5.5,39,High,Yes,,0.0,Active
+UPS0042,UPS,Luminous,UPS Model 2,2020-10-19,37583,4,Sales,Sneha,Mumbai,1,4,2026-02-08,8,2,1,,High,15,Medium,Medium,Expired,2026-07-15,57,5.5,54,High,No,,0.0,Active
+UPS0043,UPS,Microtek,UPS Model 13,2022-05-14,93424,3,HR,Kiran,Hyderabad,2,10,2025-11-12,8,6,0,Heating,,6,High,High,Active,2026-05-23,62,3.9,65,Medium,No,,0.0,Active
+UPS0044,UPS,Microtek,UPS Model 12,2021-09-12,40678,3,Finance,Rahul,Chennai,14,6,2025-11-17,6,0,3,,Low,33,High,High,Active,2026-08-29,228,4.6,54,High,No,,0.0,Active
+UPS0045,UPS,APC,UPS Model 1,2022-04-29,50482,2,Sales,,Hyderabad,14,9,2026-03-15,5,4,1,Paper Jam,High,41,High,Low,Active,2026-05-10,64,4.0,58,Medium,No,,0.0,Active
+UPS0046,UPS,Numeric,UPS Model 8,2020-06-01,7606,2,Sales,Kiran,Mumbai,1,7,2025-11-10,3,3,0,Paper Jam,Medium,40,Medium,Medium,Expired,2026-09-20,231,5.9,56,Medium,No,,0.0,Active
+UPS0047,UPS,APC,UPS Model 12,2021-09-13,96467,4,IT,Ashok,Pune,14,9,2026-01-11,4,2,4,Battery Weak,Medium,1,Low,Low,Active,2026-06-30,292,4.6,48,High,No,,0.0,Active
+UPS0048,UPS,Luminous,UPS Model 11,2022-12-22,28174,5,Admin,Ashok,Pune,1,10,2025-12-30,6,5,2,USB Fault,High,18,Low,High,Expired,2026-04-19,136,3.3,56,Medium,No,,0.0,Active
+UPS0049,UPS,APC,UPS Model 15,2023-06-09,109011,5,Admin,Priya,Pune,5,8,2025-07-30,6,6,0,Battery Weak,,54,Medium,Low,Expired,2026-06-24,41,2.9,58,Medium,No,,0.0,Active
+UPS0050,UPS,APC,UPS Model 4,2020-06-15,12289,2,HR,Sneha,Hyderabad,1,9,2026-01-01,5,2,1,No Display,,28,High,Low,Active,2026-08-25,163,5.8,60,Medium,No,,0.0,Active
+UPS0051,UPS,APC,UPS Model 2,2024-08-01,101385,1,HR,Kiran,Hyderabad,5,8,2025-10-20,2,1,3,,Low,14,High,High,Expired,2026-08-15,33,1.7,74,Medium,No,,0.0,Active
+UPS0052,UPS,Numeric,UPS Model 8,2021-10-10,87939,3,IT,Kiran,Mumbai,13,8,2025-10-07,0,0,1,,Medium,25,Medium,High,Active,2026-06-15,131,4.5,76,Medium,No,,0.0,Active
+UPS0053,UPS,Luminous,UPS Model 1,2022-03-02,20302,2,Finance,,Chennai,5,5,2026-02-09,6,0,0,USB Fault,Medium,58,Low,Low,Expired,2026-06-17,73,4.1,74,Medium,No,,0.0,Active
+UPS0054,UPS,Microtek,UPS Model 7,2021-03-25,56971,2,Finance,Priya,Bengaluru,5,8,2025-07-20,8,6,4,,Medium,45,Low,High,Expired,2026-07-02,248,5.1,14,High,Yes,,0.0,Active
+UPS0055,UPS,APC,UPS Model 5,2023-12-10,114787,2,Sales,Rahul,Pune,8,9,2025-06-26,2,5,0,Battery Weak,High,7,Medium,High,Active,2026-05-08,141,2.4,77,Medium,No,,0.0,Active
+UPS0056,UPS,Numeric,UPS Model 18,2024-07-15,100549,5,Admin,Kiran,Chennai,8,6,2026-02-07,3,4,4,,,11,High,Low,Expired,2026-08-14,236,1.8,47,High,No,,0.0,Active
+UPS0057,UPS,Microtek,UPS Model 16,2023-02-25,85247,1,HR,Sneha,Mumbai,4,10,2025-09-26,6,6,2,Heating,Medium,34,Low,Low,Expired,2026-10-07,83,3.1,49,High,No,,0.0,Active
+UPS0058,UPS,Microtek,UPS Model 12,2021-04-12,23379,4,Finance,,Pune,8,8,2026-03-13,5,2,0,Heating,,21,Medium,Low,Active,2026-09-27,269,5.0,72,Medium,No,,0.0,Active
+UPS0059,UPS,APC,UPS Model 11,2024-02-21,47553,5,Sales,Rahul,Hyderabad,1,6,2025-08-03,6,2,3,No Display,Medium,32,High,High,Expired,2026-05-09,43,2.2,58,Medium,No,,0.0,Active
+UPS0060,UPS,Microtek,UPS Model 12,2024-06-05,37532,1,IT,Rahul,Bengaluru,11,7,2026-01-23,7,0,2,Heating,Low,33,Medium,Low,Expired,2026-10-10,40,1.9,80,Low,No,,0.0,Active
+UPS0061,UPS,Luminous,UPS Model 6,2025-01-13,99071,4,Sales,,Chennai,2,7,2026-03-20,0,5,1,No Display,High,56,High,High,Expired,2026-05-27,97,1.3,62,Medium,No,,0.0,Active
+UPS0062,UPS,Microtek,UPS Model 7,2024-10-08,35688,5,Sales,,Chennai,3,9,2026-04-16,8,5,3,Battery Weak,,51,High,Medium,Expired,2026-10-02,65,1.5,50,High,No,,0.0,Active
+UPS0063,UPS,APC,UPS Model 10,2024-03-06,81285,1,HR,Ashok,Hyderabad,2,4,2025-07-08,6,0,4,Battery Weak,Medium,57,Medium,Low,Expired,2026-06-24,67,2.1,52,High,No,,0.0,Active
+UPS0064,UPS,Numeric,UPS Model 9,2025-02-04,113416,1,Admin,Priya,Bengaluru,10,9,2025-09-16,6,1,1,Heating,,28,High,Low,Expired,2026-05-17,194,1.2,92,Low,No,,0.0,Active
+UPS0065,UPS,Luminous,UPS Model 14,2020-12-20,2608,2,Sales,,Bengaluru,10,9,2025-07-29,0,0,1,USB Fault,Medium,36,High,Low,Expired,2026-06-06,147,5.3,71,Medium,No,,0.0,Active
+UPS0066,UPS,Microtek,UPS Model 6,2020-08-08,112072,4,Sales,Rahul,Chennai,3,6,2025-10-31,1,3,4,,Low,36,High,High,Active,2026-08-28,169,5.7,24,High,Yes,,0.0,Active
+UPS0067,UPS,APC,UPS Model 8,2023-02-10,94464,2,Admin,Sneha,Bengaluru,12,6,2025-10-24,5,2,0,Heating,High,23,Low,Medium,Active,2026-06-16,132,3.2,78,Medium,No,,0.0,Active
+UPS0068,UPS,Luminous,UPS Model 2,2022-05-01,68521,4,Admin,,Bengaluru,1,8,2026-04-14,5,4,0,Heating,Low,15,High,Medium,Active,2026-06-18,146,4.0,69,Medium,No,,0.0,Active
+UPS0069,UPS,Luminous,UPS Model 6,2025-06-23,34026,3,Finance,,Bengaluru,11,8,2025-08-06,5,1,1,Heating,Medium,47,Medium,Low,Active,2026-06-22,21,0.8,89,Low,No,,0.0,Active
+UPS0070,UPS,APC,UPS Model 11,2022-06-18,41307,4,HR,Sneha,Mumbai,13,8,2025-09-08,3,4,2,No Display,Low,58,High,Low,Active,2026-10-13,282,3.8,46,High,No,,0.0,Active
+UPS0071,UPS,APC,UPS Model 1,2023-12-16,94659,2,Admin,Sneha,Hyderabad,4,9,2026-03-12,2,2,4,USB Fault,Medium,58,High,Medium,Active,2026-09-06,82,2.3,51,High,No,,0.0,Active
+UPS0072,UPS,Luminous,UPS Model 3,2023-11-14,45065,2,Finance,Ashok,Bengaluru,5,5,2025-09-12,1,2,3,Heating,Medium,50,Low,High,Active,2026-06-16,255,2.4,52,High,No,,0.0,Active
+UPS0073,UPS,Luminous,UPS Model 11,2025-12-18,28832,4,Admin,Priya,Hyderabad,4,8,2025-06-23,6,5,2,Battery Weak,Low,36,Low,High,Active,2026-05-18,37,0.3,66,Medium,No,,0.0,Active
+UPS0074,UPS,Microtek,UPS Model 11,2022-11-11,31958,5,HR,Kiran,Hyderabad,9,10,2025-09-28,4,6,4,USB Fault,,38,Medium,Medium,Expired,2026-06-06,6,3.4,30,High,Yes,,0.0,Active
+UPS0075,UPS,Microtek,UPS Model 1,2023-10-22,66140,1,Sales,Priya,Hyderabad,1,5,2026-04-04,0,3,0,Heating,High,17,Medium,Low,Active,2026-08-31,47,2.5,77,Medium,No,,0.0,Active
+UPS0076,UPS,Microtek,UPS Model 2,2022-04-30,24394,2,Sales,Kiran,Chennai,5,4,2026-03-23,7,0,1,Paper Jam,,19,Medium,High,Active,2026-10-12,215,4.0,72,Medium,No,,0.0,Active
+UPS0077,UPS,Luminous,UPS Model 2,2023-12-28,38191,5,Finance,Priya,Mumbai,9,8,2025-08-29,8,6,1,Paper Jam,Medium,35,High,Medium,Expired,2026-05-21,226,2.3,57,Medium,No,,0.0,Active
+UPS0078,UPS,Luminous,UPS Model 13,2024-01-17,60535,5,IT,Rahul,Hyderabad,7,7,2025-07-23,6,1,0,Heating,Low,44,Medium,Medium,Expired,2026-06-08,155,2.2,87,Low,No,,0.0,Active
+UPS0079,UPS,Microtek,UPS Model 20,2020-08-29,46761,2,Finance,Ashok,Hyderabad,13,6,2026-01-20,1,0,2,,Low,59,High,Low,Active,2026-08-24,8,5.6,51,High,No,,0.0,Active
+UPS0080,UPS,Microtek,UPS Model 15,2022-05-03,8238,2,HR,Priya,Chennai,3,9,2025-09-24,4,6,4,Heating,Low,45,Medium,Medium,Active,2026-09-23,63,4.0,23,High,Yes,,0.0,Active
+UPS0081,UPS,Microtek,UPS Model 16,2021-06-21,24929,1,Finance,Priya,Bengaluru,4,4,2026-01-02,4,2,0,Paper Jam,Medium,6,Medium,High,Expired,2026-06-29,293,4.8,68,Medium,No,,0.0,Active
+UPS0082,UPS,Microtek,UPS Model 17,2023-02-12,53391,4,Finance,Rahul,Pune,2,5,2026-04-01,8,5,1,USB Fault,Low,29,Low,Low,Expired,2026-08-06,134,3.2,52,High,No,,0.0,Active
+UPS0083,UPS,APC,UPS Model 4,2024-02-26,94401,5,HR,Priya,Hyderabad,4,7,2025-08-21,4,3,4,Battery Weak,,25,High,Medium,Expired,2026-05-11,80,2.1,49,High,No,,0.0,Active
+UPS0084,UPS,Numeric,UPS Model 9,2025-12-29,18655,5,Sales,Ashok,Mumbai,4,10,2026-03-29,5,6,3,Paper Jam,,57,Medium,Low,Expired,2026-06-20,212,0.3,53,High,No,,0.0,Active
+UPS0085,UPS,Luminous,UPS Model 10,2023-10-01,55204,4,Sales,Sneha,Mumbai,1,5,2025-10-23,5,1,1,USB Fault,Low,15,Low,Medium,Expired,2026-10-08,225,2.5,79,Medium,No,,0.0,Active
+UPS0086,UPS,Luminous,UPS Model 11,2020-08-21,37974,2,Admin,,Pune,5,4,2025-08-20,2,3,4,USB Fault,Medium,1,High,High,Active,2026-08-27,39,5.7,27,High,Yes,,0.0,Active
+UPS0087,UPS,Luminous,UPS Model 9,2020-07-18,58813,4,HR,Sneha,Hyderabad,3,7,2026-02-03,0,6,2,USB Fault,Low,54,High,Medium,Active,2026-08-11,1,5.7,23,High,Yes,,0.0,Active
+UPS0088,UPS,APC,UPS Model 11,2024-06-26,91620,4,HR,Ashok,Bengaluru,13,8,2025-07-19,4,4,2,Heating,Medium,41,Medium,High,Expired,2026-06-20,128,1.8,61,Medium,No,,0.0,Active
+UPS0089,UPS,Microtek,UPS Model 8,2023-08-24,72380,2,IT,Rahul,Bengaluru,7,9,2026-03-29,3,1,1,No Display,Medium,44,Low,Medium,Expired,2026-08-06,215,2.6,81,Low,No,,0.0,Active
+UPS0090,UPS,APC,UPS Model 16,2023-07-28,1635,2,Finance,Ashok,Chennai,8,6,2026-01-04,4,1,2,No Display,,3,High,Medium,Active,2026-07-15,81,2.7,74,Medium,No,,0.0,Active
+UPS0091,UPS,Luminous,UPS Model 13,2023-12-26,14461,5,IT,Rahul,Hyderabad,9,7,2025-08-13,7,1,4,,High,13,Medium,Medium,Active,2026-06-26,22,2.3,61,Medium,No,,0.0,Active
+UPS0092,UPS,Luminous,UPS Model 9,2024-03-23,11962,2,IT,Kiran,Chennai,8,9,2025-12-18,0,5,2,No Display,Medium,23,Low,Low,Active,2026-06-17,18,2.1,60,Medium,No,,0.0,Active
+UPS0093,UPS,Luminous,UPS Model 8,2020-10-18,91480,1,Admin,Ashok,Bengaluru,9,7,2025-07-13,2,2,3,Heating,,5,Medium,Low,Expired,2026-06-19,181,5.5,46,High,No,,0.0,Active
+UPS0094,UPS,Luminous,UPS Model 8,2020-08-12,98471,5,Sales,Rahul,Pune,8,7,2026-01-06,8,3,1,Heating,Medium,51,High,Medium,Expired,2026-07-04,227,5.7,47,High,No,,0.0,Active
+UPS0095,UPS,Numeric,UPS Model 9,2021-09-26,49157,5,IT,Sneha,Mumbai,7,8,2025-12-06,3,5,3,Paper Jam,Low,28,Medium,Low,Active,2026-09-16,133,4.6,34,High,Yes,,0.0,Active
+UPS0096,UPS,Numeric,UPS Model 20,2022-03-01,10537,4,Admin,Priya,Chennai,5,8,2025-12-19,6,1,0,No Display,Medium,24,Medium,Medium,Active,2026-08-11,289,4.1,82,Low,No,,0.0,Active
+UPS0097,UPS,Microtek,UPS Model 7,2024-04-17,2935,4,Admin,Kiran,Pune,3,4,2025-10-06,2,6,2,Paper Jam,Low,18,High,High,Active,2026-10-05,142,2.0,46,High,No,,0.0,Active
+UPS0098,UPS,Luminous,UPS Model 1,2021-10-10,34684,3,IT,Ashok,Hyderabad,12,10,2026-04-04,2,2,2,No Display,High,6,Medium,High,Expired,2026-10-06,240,4.5,66,Medium,No,,0.0,Active
+UPS0099,UPS,Microtek,UPS Model 20,2021-07-29,106686,3,IT,,Hyderabad,4,8,2026-02-15,8,4,4,Paper Jam,Medium,55,Medium,Medium,Active,2026-07-06,91,4.7,25,High,Yes,,0.0,Active
+UPS0100,UPS,APC,UPS Model 17,2024-11-28,2324,3,HR,Priya,Chennai,4,5,2025-08-31,7,6,4,USB Fault,High,22,Low,Medium,Expired,2026-04-30,47,1.4,35,High,Yes,,0.0,Active
+MON0001,Monitor,Dell,Monitor Model 15,2020-12-02,26517,2,IT,Ashok,Bengaluru,2,8,2025-07-06,3,0,4,,Low,59,Medium,High,Active,2026-06-02,102,5.4,40,High,Yes,,0.0,Active
+MON0002,Monitor,Dell,Monitor Model 18,2025-02-18,25525,5,Admin,Rahul,Mumbai,9,7,2026-01-30,5,6,1,Battery Weak,Medium,50,Medium,Medium,Expired,2026-09-13,2,1.2,59,Medium,No,,0.0,Active
+MON0003,Monitor,LG,Monitor Model 6,2022-09-05,90465,3,Admin,,Pune,9,8,2026-01-03,5,2,0,Battery Weak,Low,29,Medium,High,Active,2026-04-27,180,3.6,79,Medium,No,,0.0,Active
+MON0004,Monitor,LG,Monitor Model 11,2024-02-23,67426,1,HR,Kiran,Mumbai,4,8,2026-01-03,4,4,1,Heating,Low,6,High,Medium,Expired,2026-09-07,101,2.1,74,Medium,No,,0.0,Active
+MON0005,Monitor,LG,Monitor Model 17,2022-04-14,104436,1,HR,Rahul,Hyderabad,2,10,2025-12-14,5,1,1,Paper Jam,,32,Medium,High,Active,2026-08-05,75,4.0,77,Medium,No,,0.0,Active
+MON0006,Monitor,LG,Monitor Model 1,2023-03-11,51696,3,Finance,,Hyderabad,8,6,2026-04-16,6,3,3,,Medium,51,High,Low,Expired,2026-07-24,274,3.1,44,High,Yes,,0.0,Active
+MON0007,Monitor,Dell,Monitor Model 14,2023-12-08,76659,4,Finance,Sneha,Chennai,4,7,2026-02-06,7,3,3,No Display,Low,18,High,Medium,Expired,2026-04-21,109,2.4,57,Medium,No,,0.0,Active
+MON0008,Monitor,Samsung,Monitor Model 2,2024-04-26,8089,3,HR,Priya,Hyderabad,3,7,2026-02-10,3,1,3,Heating,High,48,High,Low,Active,2026-08-23,189,2.0,63,Medium,No,,0.0,Active
+MON0009,Monitor,Acer,Monitor Model 9,2021-07-10,64809,1,IT,Priya,Pune,14,5,2025-07-04,2,5,1,No Display,Low,42,Low,High,Active,2026-05-11,300,4.8,40,High,Yes,,0.0,Active
+MON0010,Monitor,Samsung,Monitor Model 9,2023-07-23,66475,4,HR,Rahul,Pune,12,4,2025-09-29,4,3,3,USB Fault,Low,38,High,Low,Active,2026-10-05,238,2.7,45,High,No,,0.0,Active
+MON0011,Monitor,Acer,Monitor Model 19,2025-07-01,33164,3,Sales,Kiran,Mumbai,6,8,2025-09-19,5,6,1,Paper Jam,,20,Low,High,Expired,2026-10-05,199,0.8,69,Medium,No,,0.0,Active
+MON0012,Monitor,Dell,Monitor Model 12,2020-04-26,61279,3,HR,Ashok,Hyderabad,7,9,2026-02-11,8,4,0,Heating,High,15,High,Medium,Active,2026-06-24,257,6.0,59,Medium,No,,0.0,Active
+MON0013,Monitor,Dell,Monitor Model 7,2024-04-18,30365,4,Admin,Priya,Bengaluru,2,4,2026-01-01,8,3,2,,High,20,Medium,Low,Expired,2026-05-20,172,2.0,61,Medium,No,,0.0,Active
+MON0014,Monitor,LG,Monitor Model 11,2021-12-10,88636,3,IT,Sneha,Hyderabad,13,7,2025-09-26,5,3,3,Paper Jam,Low,51,Medium,High,Active,2026-09-13,239,4.4,38,High,Yes,,0.0,Active
+MON0015,Monitor,LG,Monitor Model 20,2021-07-16,88609,2,Finance,Kiran,Mumbai,13,10,2025-11-17,1,1,1,Paper Jam,Low,59,Low,Medium,Active,2026-09-12,137,4.8,66,Medium,No,,0.0,Active
+MON0016,Monitor,Samsung,Monitor Model 6,2024-03-22,20969,4,HR,Sneha,Mumbai,10,7,2026-01-11,0,1,4,No Display,Low,35,High,Low,Active,2026-07-09,270,2.1,57,Medium,No,,0.0,Active
+MON0017,Monitor,Dell,Monitor Model 17,2023-10-10,91810,3,HR,Ashok,Bengaluru,8,6,2025-10-19,1,1,3,,Low,35,High,Medium,Expired,2026-09-07,220,2.5,61,Medium,No,,0.0,Active
+MON0018,Monitor,Acer,Monitor Model 13,2023-06-13,70331,4,IT,Kiran,Mumbai,8,9,2025-12-06,0,4,2,Battery Weak,Medium,11,High,High,Expired,2026-08-15,267,2.8,63,Medium,No,,0.0,Active
+MON0019,Monitor,Samsung,Monitor Model 13,2023-01-15,16325,5,Sales,Rahul,Chennai,13,7,2025-09-27,2,0,0,Battery Weak,Medium,26,High,High,Expired,2026-05-21,221,3.3,89,Low,No,,0.0,Active
+MON0020,Monitor,Acer,Monitor Model 1,2025-05-30,46209,4,IT,Kiran,Bengaluru,12,8,2025-07-11,3,5,2,USB Fault,High,18,High,Low,Expired,2026-06-13,277,0.9,66,Medium,No,,0.0,Active
+MON0021,Monitor,Samsung,Monitor Model 11,2023-07-16,39495,5,Sales,Ashok,Hyderabad,5,5,2026-02-21,1,3,2,USB Fault,,19,Low,High,Expired,2026-07-07,64,2.8,58,Medium,No,,0.0,Active
+MON0022,Monitor,Dell,Monitor Model 18,2021-01-11,31834,1,HR,Sneha,Hyderabad,9,10,2025-12-11,1,0,2,Heating,,16,Low,Medium,Expired,2026-07-21,255,5.3,69,Medium,No,,0.0,Active
+MON0023,Monitor,Acer,Monitor Model 18,2022-11-14,69791,2,IT,Sneha,Pune,3,4,2026-03-07,4,3,1,Paper Jam,Low,38,Low,High,Active,2026-05-08,17,3.4,57,Medium,No,,0.0,Active
+MON0024,Monitor,Samsung,Monitor Model 3,2023-08-26,84785,1,HR,Ashok,Bengaluru,7,10,2026-02-21,5,1,1,No Display,,18,Medium,Low,Active,2026-04-20,279,2.6,88,Low,No,,0.0,Active
+MON0025,Monitor,Acer,Monitor Model 5,2021-08-27,37125,4,IT,Kiran,Pune,8,10,2025-10-15,0,4,0,,Medium,2,Medium,Low,Active,2026-05-01,8,4.6,72,Medium,No,,0.0,Active
+MON0026,Monitor,LG,Monitor Model 5,2025-03-12,112353,4,Sales,Kiran,Bengaluru,13,8,2025-11-14,8,5,0,Heating,High,53,Low,High,Expired,2026-10-02,180,1.1,74,Medium,No,,0.0,Active
+MON0027,Monitor,Acer,Monitor Model 18,2024-12-25,75329,1,Admin,Sneha,Hyderabad,4,8,2025-11-02,3,3,4,No Display,Low,58,High,Medium,Expired,2026-05-17,153,1.3,50,High,No,,0.0,Active
+MON0028,Monitor,Dell,Monitor Model 8,2023-01-08,78048,4,HR,Priya,Chennai,13,8,2025-07-17,2,4,2,No Display,High,58,Low,High,Expired,2026-09-21,98,3.3,49,High,No,,0.0,Active
+MON0029,Monitor,Acer,Monitor Model 15,2020-12-20,16853,3,IT,Kiran,Pune,10,4,2025-10-02,5,4,3,Heating,Low,57,Medium,High,Expired,2026-07-23,144,5.3,21,High,Yes,,0.0,Active
+MON0030,Monitor,Dell,Monitor Model 12,2022-10-05,70652,3,Sales,Sneha,Hyderabad,11,5,2025-10-12,8,5,1,Battery Weak,Medium,56,High,Low,Expired,2026-04-27,265,3.5,45,High,No,,0.0,Active
+MON0031,Monitor,Acer,Monitor Model 16,2024-07-26,91715,3,Sales,Kiran,Hyderabad,13,4,2026-03-15,6,4,2,USB Fault,High,31,Low,Low,Active,2026-08-20,271,1.7,56,Medium,No,,0.0,Active
+MON0032,Monitor,LG,Monitor Model 12,2024-04-12,34044,2,Admin,Rahul,Chennai,4,10,2026-02-20,8,2,3,Battery Weak,High,23,Low,Medium,Active,2026-06-25,226,2.0,69,Medium,No,,0.0,Active
+MON0033,Monitor,LG,Monitor Model 18,2021-02-19,116486,2,IT,Priya,Bengaluru,13,8,2025-06-26,2,3,0,Paper Jam,High,49,Medium,High,Active,2026-10-09,53,5.2,60,Medium,No,,0.0,Active
+MON0034,Monitor,Dell,Monitor Model 8,2025-09-29,66804,5,IT,Priya,Bengaluru,8,10,2026-03-19,2,2,0,Heating,High,20,High,Low,Active,2026-05-26,105,0.5,98,Low,No,,0.0,Active
+MON0035,Monitor,Acer,Monitor Model 17,2024-07-16,99692,1,HR,Sneha,Hyderabad,2,6,2025-10-31,7,5,2,Heating,Medium,35,High,Medium,Expired,2026-08-20,217,1.8,53,High,No,,0.0,Active
+MON0036,Monitor,Samsung,Monitor Model 11,2020-11-03,114483,3,HR,Ashok,Bengaluru,7,6,2025-12-01,1,5,1,Battery Weak,Medium,37,Low,Medium,Active,2026-05-28,8,5.5,39,High,Yes,,0.0,Active
+MON0037,Monitor,LG,Monitor Model 20,2020-11-28,87569,1,IT,,Chennai,11,4,2026-02-01,5,6,0,USB Fault,Low,12,High,High,Expired,2026-05-19,194,5.4,43,High,Yes,,0.0,Active
+MON0038,Monitor,Samsung,Monitor Model 5,2024-12-28,48366,3,Sales,Kiran,Chennai,9,8,2025-08-19,1,1,0,USB Fault,,14,Medium,Medium,Expired,2026-08-02,39,1.3,98,Low,No,,0.0,Active
+MON0039,Monitor,Dell,Monitor Model 18,2021-11-29,104185,4,Finance,Kiran,Hyderabad,8,10,2025-08-13,1,1,3,Paper Jam,,40,High,High,Expired,2026-08-09,160,4.4,57,Medium,No,,0.0,Active
+MON0040,Monitor,Samsung,Monitor Model 7,2025-08-25,17634,5,IT,Ashok,Bengaluru,4,10,2026-01-07,8,0,1,Paper Jam,,54,Low,Medium,Active,2026-05-18,137,0.6,98,Low,No,,0.0,Active
+MON0041,Monitor,Acer,Monitor Model 2,2025-05-14,101077,4,Admin,Kiran,Chennai,7,9,2026-03-15,0,6,2,,Low,31,High,High,Active,2026-10-12,80,0.9,60,Medium,No,,0.0,Active
+MON0042,Monitor,LG,Monitor Model 19,2023-09-18,52935,3,HR,Kiran,Chennai,6,7,2025-07-13,6,1,3,USB Fault,Medium,3,Low,High,Active,2026-07-23,102,2.6,69,Medium,No,,0.0,Active
+MON0043,Monitor,Acer,Monitor Model 3,2024-08-23,105215,4,IT,,Pune,9,6,2025-09-06,2,6,2,,Low,0,Medium,Low,Expired,2026-08-14,260,1.6,56,Medium,No,,0.0,Active
+MON0044,Monitor,LG,Monitor Model 16,2025-10-20,56273,2,HR,,Pune,5,4,2026-01-30,0,1,0,No Display,Medium,34,Low,Low,Expired,2026-08-14,76,0.5,93,Low,No,,0.0,Active
+MON0045,Monitor,LG,Monitor Model 16,2025-11-14,107680,5,Finance,Sneha,Chennai,1,9,2025-09-22,7,3,0,,Medium,23,Medium,Medium,Expired,2026-07-07,90,0.4,96,Low,No,,0.0,Active
+MON0046,Monitor,LG,Monitor Model 4,2024-09-14,71851,1,HR,Ashok,Chennai,4,10,2025-10-24,5,5,1,,,6,Medium,Low,Active,2026-08-19,117,1.6,76,Medium,No,,0.0,Active
+MON0047,Monitor,LG,Monitor Model 17,2024-01-11,98460,5,Finance,,Pune,6,9,2025-11-06,6,3,2,USB Fault,Medium,38,Low,Medium,Active,2026-06-16,202,2.3,66,Medium,No,,0.0,Active
+MON0048,Monitor,LG,Monitor Model 10,2025-11-05,65246,4,IT,Priya,Bengaluru,12,7,2025-10-07,5,3,1,Battery Weak,High,23,Medium,High,Expired,2026-09-28,59,0.4,84,Low,No,,0.0,Active
+MON0049,Monitor,Acer,Monitor Model 10,2025-08-02,65043,3,Admin,Ashok,Pune,4,5,2025-10-30,8,4,3,Paper Jam,,34,High,Low,Active,2026-05-16,39,0.7,55,Medium,No,,0.0,Active
+MON0050,Monitor,LG,Monitor Model 17,2022-03-17,20696,5,Finance,Sneha,Chennai,7,8,2025-12-01,3,0,1,Battery Weak,,56,High,Low,Active,2026-09-23,42,4.1,72,Medium,No,,0.0,Active
+MON0051,Monitor,Samsung,Monitor Model 9,2023-12-05,62300,2,IT,Sneha,Pune,14,8,2025-06-21,7,4,2,Paper Jam,Low,8,Medium,High,Expired,2026-07-29,17,2.4,64,Medium,No,,0.0,Active
+MON0052,Monitor,LG,Monitor Model 2,2021-07-25,86242,3,Sales,Priya,Mumbai,1,6,2025-08-02,4,4,3,Heating,High,39,Low,High,Expired,2026-07-05,184,4.7,32,High,Yes,,0.0,Active
+MON0053,Monitor,LG,Monitor Model 18,2020-09-23,83038,2,Admin,,Hyderabad,14,6,2026-02-20,7,6,3,Heating,Low,37,Medium,Medium,Expired,2026-08-19,282,5.6,17,High,Yes,,0.0,Active
+MON0054,Monitor,LG,Monitor Model 20,2025-08-13,103927,1,Finance,Rahul,Mumbai,11,5,2026-01-22,3,0,0,,,4,Low,High,Active,2026-08-29,22,0.7,98,Low,No,,0.0,Active
+MON0055,Monitor,Samsung,Monitor Model 19,2022-09-28,8470,1,IT,Kiran,Pune,2,8,2025-08-02,6,3,4,Heating,,20,Medium,High,Expired,2026-05-29,148,3.6,43,High,Yes,,0.0,Active
+MON0056,Monitor,LG,Monitor Model 8,2025-08-24,10722,2,HR,Ashok,Bengaluru,9,9,2026-03-12,1,6,1,Heating,Low,11,High,Low,Active,2026-09-14,2,0.6,74,Medium,No,,0.0,Active
+MON0057,Monitor,Acer,Monitor Model 2,2025-11-15,43220,2,IT,Kiran,Hyderabad,1,4,2025-10-13,2,3,1,,Low,5,Low,Low,Expired,2026-08-11,74,0.4,82,Low,No,,0.0,Active
+MON0058,Monitor,Acer,Monitor Model 19,2025-10-18,51455,4,HR,Priya,Pune,14,4,2025-07-12,5,6,4,,Medium,43,Low,Medium,Expired,2026-07-24,86,0.5,34,High,Yes,,0.0,Active
+MON0059,Monitor,LG,Monitor Model 5,2025-04-25,93628,1,HR,Rahul,Bengaluru,10,7,2026-03-12,4,5,3,USB Fault,High,29,Low,High,Active,2026-06-09,263,1.0,53,High,No,,0.0,Active
+MON0060,Monitor,LG,Monitor Model 19,2023-06-16,78475,3,IT,Rahul,Pune,2,8,2025-09-11,0,1,3,Battery Weak,,32,High,Medium,Active,2026-06-10,13,2.8,64,Medium,No,,0.0,Active
+MON0061,Monitor,Acer,Monitor Model 12,2021-06-30,98512,1,IT,Sneha,Hyderabad,4,8,2026-01-05,7,6,3,Heating,,36,Medium,Low,Active,2026-07-03,156,4.8,26,High,Yes,,0.0,Active
+MON0062,Monitor,Acer,Monitor Model 20,2025-03-22,27971,4,HR,Sneha,Bengaluru,10,4,2025-12-23,6,2,2,,Low,34,Medium,Low,Active,2026-09-25,239,1.1,69,Medium,No,,0.0,Active
+MON0063,Monitor,LG,Monitor Model 2,2022-04-04,97179,4,Finance,Sneha,Pune,7,8,2025-10-24,7,5,3,USB Fault,Medium,3,Medium,Medium,Expired,2026-06-24,90,4.0,42,High,Yes,,0.0,Active
+MON0064,Monitor,Samsung,Monitor Model 12,2023-06-26,69763,4,Admin,Priya,Bengaluru,3,9,2025-09-21,3,6,1,Battery Weak,,19,Medium,Medium,Expired,2026-08-14,198,2.8,59,Medium,No,,0.0,Active
+MON0065,Monitor,Acer,Monitor Model 17,2023-10-01,48839,1,HR,,Hyderabad,7,10,2026-03-22,7,2,0,No Display,,8,Medium,High,Active,2026-09-17,116,2.5,93,Low,No,,0.0,Active
+MON0066,Monitor,Dell,Monitor Model 9,2021-03-17,22150,4,Finance,,Mumbai,3,9,2025-12-28,5,0,1,Paper Jam,Medium,32,Low,Medium,Expired,2026-06-05,287,5.1,73,Medium,No,,0.0,Active
+MON0067,Monitor,Samsung,Monitor Model 13,2022-10-06,41203,2,HR,,Pune,11,8,2025-12-08,4,4,4,USB Fault,Low,10,High,High,Active,2026-07-27,13,3.5,41,High,Yes,,0.0,Active
+MON0068,Monitor,Dell,Monitor Model 15,2023-03-02,48777,2,Admin,Rahul,Pune,8,10,2025-11-14,0,3,4,Heating,,34,Low,Low,Expired,2026-07-03,86,3.1,48,High,No,,0.0,Active
+MON0069,Monitor,Samsung,Monitor Model 15,2020-04-26,79565,2,HR,Sneha,Bengaluru,1,5,2025-07-14,0,1,1,Paper Jam,Medium,59,High,Low,Active,2026-08-22,263,6.0,49,High,No,,0.0,Active
+MON0070,Monitor,Samsung,Monitor Model 1,2023-12-19,88911,2,Finance,Rahul,Mumbai,12,4,2026-01-09,5,0,1,Battery Weak,Low,6,High,Low,Expired,2026-07-29,114,2.3,85,Low,No,,0.0,Active
+MON0071,Monitor,LG,Monitor Model 3,2022-08-26,97751,4,Admin,,Pune,1,9,2025-11-29,2,5,0,No Display,,16,High,Low,Active,2026-06-14,132,3.6,68,Medium,No,,0.0,Active
+MON0072,Monitor,Dell,Monitor Model 5,2020-08-08,2764,3,HR,Kiran,Bengaluru,13,9,2025-07-07,6,5,3,Paper Jam,High,58,Medium,High,Expired,2026-09-25,87,5.7,23,High,Yes,,0.0,Active
+MON0073,Monitor,LG,Monitor Model 1,2021-06-25,58950,3,Sales,Rahul,Chennai,1,4,2026-04-03,6,3,4,,High,34,Medium,Medium,Expired,2026-10-04,225,4.8,25,High,Yes,,0.0,Active
+MON0074,Monitor,Acer,Monitor Model 2,2020-08-06,75898,2,IT,Sneha,Hyderabad,9,9,2025-09-26,5,2,1,Paper Jam,Low,34,High,High,Active,2026-09-17,112,5.7,59,Medium,No,,0.0,Active
+MON0075,Monitor,LG,Monitor Model 8,2024-02-26,21925,4,Finance,Rahul,Pune,13,6,2025-09-27,0,1,1,Paper Jam,High,53,High,Medium,Active,2026-09-25,69,2.1,76,Medium,No,,0.0,Active
+MON0076,Monitor,LG,Monitor Model 14,2023-03-04,112339,1,Admin,Ashok,Mumbai,4,10,2026-02-04,0,3,2,Battery Weak,,23,Low,Low,Expired,2026-04-30,152,3.1,66,Medium,No,,0.0,Active
+MON0077,Monitor,Dell,Monitor Model 20,2021-09-25,96308,5,Finance,Ashok,Mumbai,3,10,2026-02-16,1,1,4,Heating,,1,High,Low,Expired,2026-04-25,163,4.6,55,Medium,No,,0.0,Active
+MON0078,Monitor,Samsung,Monitor Model 2,2023-12-27,46169,2,Admin,Kiran,Hyderabad,10,8,2025-07-18,1,6,0,Heating,,29,High,High,Active,2026-05-02,165,2.3,66,Medium,No,,0.0,Active
+MON0079,Monitor,Dell,Monitor Model 1,2022-08-24,8142,4,Finance,Rahul,Pune,1,7,2026-04-04,6,0,2,Paper Jam,,60,High,Low,Active,2026-09-27,42,3.6,64,Medium,No,,0.0,Active
+MON0080,Monitor,LG,Monitor Model 7,2025-08-27,3108,1,Sales,Sneha,Mumbai,11,8,2026-01-17,4,3,2,No Display,High,35,Medium,Medium,Active,2026-09-17,143,0.6,74,Medium,No,,0.0,Active
+MON0081,Monitor,Acer,Monitor Model 17,2022-02-25,92797,2,Finance,Sneha,Pune,12,10,2025-08-03,2,1,0,,Medium,30,High,High,Expired,2026-04-29,65,4.1,84,Low,No,,0.0,Active
+MON0082,Monitor,Samsung,Monitor Model 12,2025-10-20,95334,5,HR,Sneha,Hyderabad,2,10,2025-08-26,3,3,3,Heating,Medium,38,High,Medium,Expired,2026-10-13,53,0.5,70,Medium,No,,0.0,Active
+MON0083,Monitor,Acer,Monitor Model 9,2025-02-13,50434,3,Finance,,Bengaluru,10,4,2025-08-07,2,2,2,Paper Jam,High,29,Medium,Low,Expired,2026-06-05,271,1.2,69,Medium,No,,0.0,Active
+MON0084,Monitor,Dell,Monitor Model 7,2022-06-08,55111,3,IT,Ashok,Chennai,14,8,2025-09-03,7,2,0,,Medium,6,Medium,Low,Expired,2026-07-08,32,3.9,81,Low,No,,0.0,Active
+MON0085,Monitor,LG,Monitor Model 16,2024-11-05,112511,4,Finance,Kiran,Mumbai,12,6,2026-04-03,1,3,2,Heating,Medium,13,High,Low,Expired,2026-05-19,155,1.4,70,Medium,No,,0.0,Active
+MON0086,Monitor,Samsung,Monitor Model 19,2023-07-02,105092,3,Sales,Sneha,Mumbai,7,7,2026-03-16,7,4,1,Heating,High,58,Medium,Low,Active,2026-06-14,82,2.8,58,Medium,No,,0.0,Active
+MON0087,Monitor,Samsung,Monitor Model 14,2025-10-25,10338,2,IT,Priya,Mumbai,3,8,2025-06-24,4,5,1,Heating,High,4,High,Medium,Expired,2026-10-13,228,0.5,79,Medium,No,,0.0,Active
+MON0088,Monitor,Dell,Monitor Model 12,2024-05-20,16727,2,IT,Kiran,Chennai,14,6,2025-07-10,1,3,1,,Medium,58,Medium,Low,Active,2026-06-04,296,1.9,66,Medium,No,,0.0,Active
+MON0089,Monitor,Acer,Monitor Model 1,2020-07-01,38423,2,Admin,Priya,Bengaluru,9,5,2025-09-09,4,1,2,No Display,High,23,Low,Low,Expired,2026-07-19,3,5.8,50,High,No,,0.0,Active
+MON0090,Monitor,Dell,Monitor Model 1,2025-08-24,21476,4,HR,Priya,Pune,12,10,2025-07-06,6,2,2,USB Fault,High,30,Medium,Medium,Active,2026-10-05,132,0.6,84,Low,No,,0.0,Active
+MON0091,Monitor,Acer,Monitor Model 19,2023-09-23,58087,1,Admin,Sneha,Pune,3,7,2025-11-15,5,4,3,USB Fault,Medium,42,Medium,High,Active,2026-04-26,294,2.6,46,High,No,,0.0,Active
+MON0092,Monitor,Dell,Monitor Model 12,2020-07-29,100880,2,IT,Priya,Chennai,12,10,2025-07-01,0,1,1,Heating,Low,23,Low,High,Expired,2026-04-21,266,5.7,68,Medium,No,,0.0,Active
+MON0093,Monitor,Acer,Monitor Model 18,2022-04-11,20763,2,Admin,Kiran,Mumbai,3,7,2026-01-29,8,6,1,Heating,Low,21,Low,Low,Active,2026-08-01,189,4.0,48,High,No,,0.0,Active
+MON0094,Monitor,Dell,Monitor Model 3,2025-09-03,61235,3,Finance,Priya,Bengaluru,10,9,2026-02-09,7,2,1,Paper Jam,High,41,Medium,Low,Expired,2026-08-02,23,0.6,88,Low,No,,0.0,Active
+MON0095,Monitor,Acer,Monitor Model 4,2024-07-05,8981,5,IT,Ashok,Bengaluru,3,8,2025-10-19,8,2,2,Paper Jam,Medium,54,High,Medium,Active,2026-04-29,39,1.8,68,Medium,No,,0.0,Active
+MON0096,Monitor,Dell,Monitor Model 12,2024-05-21,30016,3,Admin,Ashok,Bengaluru,7,9,2026-01-05,5,2,1,Paper Jam,High,11,Low,High,Expired,2026-09-02,44,1.9,86,Low,No,,0.0,Active
+MON0097,Monitor,Samsung,Monitor Model 19,2025-02-02,39080,4,Sales,Sneha,Pune,3,5,2025-07-09,5,0,3,Paper Jam,,27,Low,Medium,Active,2026-07-02,80,1.2,73,Medium,No,,0.0,Active
+MON0098,Monitor,Dell,Monitor Model 9,2024-05-18,61907,3,Finance,,Hyderabad,1,9,2026-02-10,7,0,2,Paper Jam,High,5,Low,Medium,Active,2026-09-03,157,1.9,90,Low,No,,0.0,Active
+MON0099,Monitor,Acer,Monitor Model 5,2023-05-19,9879,5,Admin,Kiran,Mumbai,14,7,2025-10-03,1,6,1,,Low,49,Medium,Low,Active,2026-06-01,254,2.9,49,High,No,,0.0,Active
+MON0100,Monitor,Samsung,Monitor Model 1,2020-06-15,116332,4,Admin,Priya,Mumbai,9,5,2026-02-20,2,3,4,Heating,Medium,39,Low,Low,Active,2026-10-12,153,5.8,20,High,Yes,,0.0,Active
+ROU0001,Router,TP-Link,Router Model 13,2021-11-21,73877,5,HR,Priya,Bengaluru,7,6,2025-07-07,8,6,1,,Medium,4,Medium,Medium,Active,2026-05-12,37,4.4,47,High,No,,0.0,Active
+ROU0002,Router,TP-Link,Router Model 11,2022-07-21,54353,2,HR,Kiran,Chennai,5,7,2025-06-30,8,1,3,,High,37,Medium,Low,Expired,2026-06-23,216,3.7,55,Medium,No,,0.0,Active
+ROU0003,Router,Netgear,Router Model 12,2025-04-30,73528,4,Finance,Ashok,Chennai,2,9,2026-03-29,8,3,2,Battery Weak,Low,25,High,Low,Expired,2026-08-01,41,1.0,76,Medium,No,,0.0,Active
+ROU0004,Router,Netgear,Router Model 1,2021-06-09,81092,5,Finance,Kiran,Mumbai,4,9,2025-12-26,6,2,0,,High,12,Medium,Medium,Expired,2026-06-10,261,4.9,76,Medium,No,,0.0,Active
+ROU0005,Router,D-Link,Router Model 6,2022-07-14,111980,1,Finance,Priya,Mumbai,7,7,2026-02-16,5,0,1,USB Fault,High,18,Medium,Low,Active,2026-04-26,241,3.8,80,Low,No,,0.0,Active
+ROU0006,Router,D-Link,Router Model 5,2020-09-24,62154,5,IT,Ashok,Pune,13,6,2025-12-25,8,6,3,No Display,High,42,Low,Medium,Expired,2026-04-22,6,5.6,16,High,Yes,,0.0,Active
+ROU0007,Router,Netgear,Router Model 6,2020-11-01,51224,5,HR,Ashok,Hyderabad,2,8,2025-11-02,0,1,2,Paper Jam,Medium,25,Medium,Medium,Active,2026-06-17,3,5.5,57,Medium,No,,0.0,Active
+ROU0008,Router,TP-Link,Router Model 10,2024-06-15,114418,4,Sales,Priya,Hyderabad,6,4,2025-07-02,5,5,2,Paper Jam,High,44,Medium,Low,Active,2026-04-20,263,1.8,47,High,No,,0.0,Active
+ROU0009,Router,TP-Link,Router Model 2,2024-08-28,30622,3,IT,Kiran,Mumbai,5,6,2026-04-12,4,0,1,USB Fault,Medium,34,High,Medium,Expired,2026-05-01,168,1.6,88,Low,No,,0.0,Active
+ROU0010,Router,TP-Link,Router Model 5,2024-08-10,69538,5,HR,Rahul,Hyderabad,3,4,2025-11-17,8,1,3,No Display,,52,Medium,High,Active,2026-07-27,7,1.7,58,Medium,No,,0.0,Active
+ROU0011,Router,D-Link,Router Model 13,2025-04-17,41360,2,Admin,Sneha,Hyderabad,1,9,2025-12-22,8,6,1,,,9,High,High,Active,2026-10-05,80,1.0,72,Medium,No,,0.0,Active
+ROU0012,Router,TP-Link,Router Model 20,2023-06-23,113629,5,Finance,Ashok,Mumbai,2,7,2026-02-07,7,0,0,USB Fault,High,25,Medium,Medium,Expired,2026-09-27,282,2.8,92,Low,No,,0.0,Active
+ROU0013,Router,Netgear,Router Model 2,2023-09-11,59844,2,Admin,Rahul,Hyderabad,10,10,2025-08-12,1,3,4,USB Fault,Medium,10,High,Medium,Active,2026-05-25,139,2.6,55,Medium,No,,0.0,Active
+ROU0014,Router,Cisco,Router Model 20,2022-07-24,113300,5,Sales,Ashok,Bengaluru,7,5,2026-03-07,1,3,4,USB Fault,Low,7,Low,Medium,Expired,2026-04-28,215,3.7,39,High,Yes,,0.0,Active
+ROU0015,Router,D-Link,Router Model 10,2025-08-26,86296,1,Admin,,Pune,13,7,2025-10-17,0,2,2,Battery Weak,High,28,Medium,High,Expired,2026-08-01,299,0.6,79,Medium,No,,0.0,Active
+ROU0016,Router,Cisco,Router Model 8,2021-10-01,5089,1,IT,Priya,Bengaluru,2,4,2026-03-22,8,0,4,USB Fault,,52,Low,Low,Expired,2026-08-16,232,4.5,39,High,Yes,,0.0,Active
+ROU0017,Router,D-Link,Router Model 19,2023-10-19,30680,3,Finance,Sneha,Mumbai,2,7,2026-03-14,2,3,0,Battery Weak,High,48,Low,Medium,Active,2026-08-13,200,2.5,74,Medium,No,,0.0,Active
+ROU0018,Router,Netgear,Router Model 19,2022-10-22,117233,3,IT,Sneha,Hyderabad,10,4,2025-10-12,2,3,4,Battery Weak,High,24,Medium,Medium,Active,2026-06-04,230,3.5,35,High,Yes,,0.0,Active
+ROU0019,Router,D-Link,Router Model 8,2025-01-11,51303,5,Admin,Ashok,Chennai,3,7,2025-08-05,3,6,2,Heating,High,29,Medium,High,Active,2026-05-04,216,1.3,54,High,No,,0.0,Active
+ROU0020,Router,D-Link,Router Model 11,2023-07-10,47859,2,HR,,Pune,11,4,2025-07-23,6,1,1,Heating,Medium,3,High,High,Active,2026-06-16,177,2.8,78,Medium,No,,0.0,Active
+ROU0021,Router,TP-Link,Router Model 4,2022-08-14,22592,3,Admin,,Mumbai,1,10,2025-12-18,0,3,1,Battery Weak,High,44,High,Low,Expired,2026-06-14,1,3.7,66,Medium,No,,0.0,Active
+ROU0022,Router,Cisco,Router Model 9,2024-09-02,23500,1,IT,Kiran,Mumbai,9,8,2025-09-25,8,6,4,Paper Jam,Low,56,High,Medium,Expired,2026-05-13,257,1.6,33,High,Yes,,0.0,Active
+ROU0023,Router,TP-Link,Router Model 3,2023-12-01,41857,4,Finance,Sneha,Chennai,13,7,2025-07-31,3,0,2,Paper Jam,Medium,26,Medium,High,Active,2026-08-11,45,2.4,78,Medium,No,,0.0,Active
+ROU0024,Router,TP-Link,Router Model 19,2021-03-16,12932,4,IT,Ashok,Hyderabad,11,4,2025-09-04,5,6,4,Battery Weak,Medium,25,Low,Medium,Active,2026-07-09,113,5.1,10,High,Yes,,0.0,Active
+ROU0025,Router,D-Link,Router Model 2,2023-06-01,49800,1,HR,Ashok,Hyderabad,9,5,2025-11-02,7,3,0,No Display,,46,Low,Low,Expired,2026-05-25,159,2.9,68,Medium,No,,0.0,Active
+ROU0026,Router,Netgear,Router Model 11,2023-05-23,38031,4,IT,Ashok,Mumbai,11,7,2026-01-12,6,3,2,Battery Weak,Medium,49,High,Low,Active,2026-05-12,171,2.9,56,Medium,No,,0.0,Active
+ROU0027,Router,Netgear,Router Model 18,2023-12-21,26606,1,Admin,Kiran,Pune,8,5,2025-11-12,2,6,4,Heating,,11,High,Low,Active,2026-06-27,237,2.3,32,High,Yes,,0.0,Active
+ROU0028,Router,TP-Link,Router Model 17,2024-04-28,14184,5,Finance,Kiran,Hyderabad,5,8,2025-09-23,3,3,3,USB Fault,Medium,24,Medium,Low,Expired,2026-04-22,152,2.0,60,Medium,No,,0.0,Active
+ROU0029,Router,Netgear,Router Model 10,2022-12-07,103681,3,HR,Rahul,Mumbai,8,7,2025-08-30,4,4,2,Battery Weak,Medium,2,Low,Medium,Active,2026-05-07,195,3.4,57,Medium,No,,0.0,Active
+ROU0030,Router,Cisco,Router Model 16,2024-02-16,67873,5,IT,,Mumbai,7,5,2026-04-13,5,3,2,USB Fault,Low,11,Low,Medium,Expired,2026-08-14,103,2.2,64,Medium,No,,0.0,Active
+ROU0031,Router,TP-Link,Router Model 2,2024-08-03,97025,1,Admin,Ashok,Bengaluru,6,6,2025-11-20,5,2,2,Battery Weak,,13,Medium,High,Expired,2026-07-19,163,1.7,73,Medium,No,,0.0,Active
+ROU0032,Router,Cisco,Router Model 11,2023-01-15,65527,5,Sales,,Mumbai,7,7,2025-08-05,1,5,4,Heating,Low,33,High,High,Expired,2026-07-03,4,3.3,31,High,Yes,,0.0,Active
+ROU0033,Router,Cisco,Router Model 15,2020-06-10,71928,1,Finance,Kiran,Chennai,2,5,2025-08-25,5,1,1,Battery Weak,High,41,High,Low,Expired,2026-07-20,75,5.9,53,High,No,,0.0,Active
+ROU0034,Router,D-Link,Router Model 16,2022-03-21,6895,3,HR,Kiran,Pune,4,9,2025-12-02,1,5,2,Heating,Medium,15,Low,Low,Expired,2026-07-22,231,4.1,49,High,No,,0.0,Active
+ROU0035,Router,Netgear,Router Model 9,2025-03-21,19539,5,Finance,Ashok,Mumbai,7,5,2025-09-13,6,4,1,Paper Jam,High,43,High,Low,Expired,2026-10-10,143,1.1,67,Medium,No,,0.0,Active
+ROU0036,Router,Cisco,Router Model 9,2021-05-11,51424,4,Admin,Sneha,Chennai,14,6,2025-08-05,4,6,3,,Low,5,High,High,Active,2026-09-30,27,4.9,28,High,Yes,,0.0,Active
+ROU0037,Router,D-Link,Router Model 9,2022-11-05,15055,4,IT,Priya,Mumbai,2,7,2026-04-10,7,1,2,No Display,,23,Medium,Medium,Expired,2026-07-07,58,3.4,68,Medium,No,,0.0,Active
+ROU0038,Router,Netgear,Router Model 13,2021-03-13,4181,4,Finance,Ashok,Pune,14,7,2026-04-16,2,1,3,USB Fault,High,36,Low,Low,Active,2026-08-19,187,5.1,47,High,No,,0.0,Active
+ROU0039,Router,Cisco,Router Model 20,2021-02-05,58101,4,HR,Sneha,Pune,6,9,2026-03-31,8,6,4,Battery Weak,Medium,32,High,High,Expired,2026-08-12,220,5.2,18,High,Yes,,0.0,Active
+ROU0040,Router,D-Link,Router Model 2,2020-10-04,21871,5,Sales,Kiran,Chennai,7,8,2026-02-13,4,3,2,USB Fault,High,52,Low,High,Active,2026-08-26,294,5.5,42,High,Yes,,0.0,Active
+ROU0041,Router,D-Link,Router Model 13,2025-06-26,23722,4,HR,Priya,Chennai,7,8,2026-01-24,8,1,4,,Low,43,Low,High,Active,2026-09-29,125,0.8,66,Medium,No,,0.0,Active
+ROU0042,Router,Netgear,Router Model 18,2022-08-17,19336,3,Finance,Ashok,Hyderabad,13,4,2026-04-01,3,1,3,USB Fault,,6,Medium,Medium,Expired,2026-07-05,295,3.7,56,Medium,No,,0.0,Active
+ROU0043,Router,Netgear,Router Model 19,2022-11-29,105466,4,Sales,Rahul,Chennai,9,6,2026-03-20,0,4,3,Heating,,35,High,Medium,Active,2026-09-15,81,3.4,41,High,Yes,,0.0,Active
+ROU0044,Router,TP-Link,Router Model 9,2021-10-04,52978,4,Sales,Rahul,Chennai,4,10,2026-03-18,2,3,1,,High,5,High,Medium,Expired,2026-06-18,133,4.5,69,Medium,No,,0.0,Active
+ROU0045,Router,D-Link,Router Model 2,2023-10-21,36792,4,Finance,Ashok,Bengaluru,11,6,2025-10-31,6,1,2,Heating,,46,Low,Medium,Active,2026-08-29,171,2.5,67,Medium,No,,0.0,Active
+ROU0046,Router,Cisco,Router Model 1,2023-11-08,32913,4,Finance,Kiran,Pune,8,7,2026-04-13,8,6,1,No Display,Low,45,High,Medium,Active,2026-10-13,237,2.4,53,High,No,,0.0,Active
+ROU0047,Router,TP-Link,Router Model 7,2025-11-12,59262,2,IT,Priya,Hyderabad,4,4,2025-09-01,1,1,2,USB Fault,Medium,29,Medium,High,Expired,2026-06-18,43,0.4,79,Medium,No,,0.0,Active
+ROU0048,Router,D-Link,Router Model 13,2021-03-13,107940,1,Admin,Sneha,Pune,7,6,2026-01-11,1,5,4,USB Fault,,2,Low,Low,Active,2026-05-21,215,5.1,24,High,Yes,,0.0,Active
+ROU0049,Router,TP-Link,Router Model 19,2022-09-19,97863,2,Admin,Kiran,Bengaluru,12,10,2026-04-16,0,0,3,Battery Weak,Low,3,Low,High,Expired,2026-05-06,173,3.6,74,Medium,No,,0.0,Active
+ROU0050,Router,Netgear,Router Model 8,2022-08-27,30184,4,Sales,Kiran,Mumbai,13,8,2026-04-12,5,3,2,USB Fault,Medium,8,Medium,Medium,Expired,2026-05-16,134,3.6,62,Medium,No,,0.0,Active
+ROU0051,Router,TP-Link,Router Model 6,2022-11-26,31733,3,HR,Kiran,Pune,13,9,2026-01-31,3,4,4,Paper Jam,High,9,Low,Low,Active,2026-08-14,121,3.4,44,High,Yes,,0.0,Active
+ROU0052,Router,Cisco,Router Model 18,2023-07-09,13524,2,Finance,,Pune,13,5,2025-07-29,0,6,1,USB Fault,High,4,Low,Low,Active,2026-07-09,127,2.8,54,High,No,,0.0,Active
+ROU0053,Router,Netgear,Router Model 19,2022-09-14,74730,5,Finance,Priya,Chennai,1,6,2025-06-28,5,2,1,USB Fault,Medium,49,Medium,Medium,Active,2026-08-27,279,3.6,63,Medium,No,,0.0,Active
+ROU0054,Router,Cisco,Router Model 1,2022-03-26,12060,1,Admin,Sneha,Pune,7,7,2026-03-05,0,5,2,,Low,55,Low,Medium,Active,2026-05-21,254,4.1,37,High,Yes,,0.0,Active
+ROU0055,Router,Netgear,Router Model 3,2022-08-22,43270,2,Sales,Ashok,Chennai,2,8,2025-06-24,4,5,0,,High,51,High,Low,Active,2026-08-18,134,3.7,59,Medium,No,,0.0,Active
+ROU0056,Router,TP-Link,Router Model 15,2022-05-30,14668,1,IT,Sneha,Chennai,3,10,2025-08-03,5,1,2,USB Fault,Medium,5,High,Low,Active,2026-09-04,260,3.9,75,Medium,No,,0.0,Active
+ROU0057,Router,D-Link,Router Model 7,2023-05-18,102331,2,IT,Sneha,Hyderabad,5,6,2026-04-04,8,4,4,No Display,Low,27,High,Low,Expired,2026-04-23,116,2.9,37,High,Yes,,0.0,Active
+ROU0058,Router,D-Link,Router Model 1,2020-12-07,38155,3,Finance,Kiran,Hyderabad,11,7,2025-11-24,6,1,1,Paper Jam,Medium,9,Low,Low,Active,2026-06-02,27,5.4,67,Medium,No,,0.0,Active
+ROU0059,Router,TP-Link,Router Model 11,2020-12-26,54987,2,IT,Sneha,Mumbai,14,6,2025-12-08,1,5,2,USB Fault,,54,High,Low,Expired,2026-06-25,44,5.3,28,High,Yes,,0.0,Active
+ROU0060,Router,D-Link,Router Model 4,2021-06-02,16921,5,IT,Sneha,Bengaluru,12,6,2025-10-14,3,2,1,,Medium,48,Medium,Medium,Expired,2026-06-07,284,4.9,55,Medium,No,,0.0,Active
+ROU0061,Router,D-Link,Router Model 15,2022-01-16,62436,1,HR,Ashok,Hyderabad,12,4,2025-08-19,0,5,3,Paper Jam,Medium,41,Low,High,Active,2026-05-13,94,4.2,26,High,Yes,,0.0,Active
+ROU0062,Router,TP-Link,Router Model 11,2025-03-10,91117,5,Finance,Kiran,Mumbai,13,7,2025-07-16,5,5,2,Heating,Medium,48,Low,Low,Expired,2026-09-22,6,1.1,57,Medium,No,,0.0,Active
+ROU0063,Router,TP-Link,Router Model 5,2023-07-23,16175,3,Admin,Priya,Mumbai,10,7,2025-08-13,7,4,0,No Display,Medium,59,Low,Low,Expired,2026-09-03,161,2.7,66,Medium,No,,0.0,Active
+ROU0064,Router,Cisco,Router Model 1,2022-12-30,57700,4,IT,Priya,Bengaluru,7,5,2025-11-10,5,2,1,USB Fault,High,57,Medium,Medium,Active,2026-10-10,190,3.3,61,Medium,No,,0.0,Active
+ROU0065,Router,Netgear,Router Model 9,2024-01-02,83244,1,Finance,Kiran,Bengaluru,3,6,2025-09-08,0,3,0,Paper Jam,High,3,High,Low,Expired,2026-05-17,13,2.3,83,Low,No,,0.0,Active
+ROU0066,Router,Cisco,Router Model 15,2023-07-24,4105,5,Sales,Rahul,Bengaluru,9,6,2026-04-05,6,0,2,Battery Weak,,43,Low,Low,Active,2026-06-15,214,2.7,71,Medium,No,,0.0,Active
+ROU0067,Router,TP-Link,Router Model 18,2020-04-29,86980,2,IT,,Bengaluru,12,4,2025-07-19,8,1,4,Paper Jam,High,3,Medium,High,Active,2026-10-05,224,6.0,34,High,Yes,,0.0,Active
+ROU0068,Router,Netgear,Router Model 8,2022-04-25,20161,4,IT,Priya,Mumbai,9,7,2026-03-17,4,5,3,Heating,Medium,47,High,Low,Expired,2026-05-04,262,4.0,32,High,Yes,,0.0,Active
+ROU0069,Router,Netgear,Router Model 14,2022-01-07,84803,5,Sales,Kiran,Chennai,5,4,2026-01-08,0,4,1,,Low,53,High,Low,Active,2026-08-04,96,4.3,44,High,Yes,,0.0,Active
+ROU0070,Router,Cisco,Router Model 12,2025-07-30,20444,1,Admin,,Pune,11,9,2026-04-15,4,4,1,Paper Jam,Medium,24,High,Low,Expired,2026-05-17,65,0.7,81,Low,No,,0.0,Active
+ROU0071,Router,Cisco,Router Model 20,2021-01-26,110486,2,HR,Kiran,Bengaluru,7,6,2025-08-17,7,1,3,Paper Jam,Medium,14,Low,High,Active,2026-04-29,22,5.2,49,High,No,,0.0,Active
+ROU0072,Router,TP-Link,Router Model 12,2021-03-21,68156,1,Finance,Sneha,Hyderabad,14,4,2026-03-20,2,1,0,,,8,Medium,Medium,Expired,2026-05-05,182,5.1,71,Medium,No,,0.0,Active
+ROU0073,Router,D-Link,Router Model 19,2021-05-08,34702,3,Finance,Kiran,Hyderabad,4,8,2025-12-03,6,5,4,No Display,Medium,4,Medium,High,Active,2026-10-11,94,4.9,29,High,Yes,,0.0,Active
+ROU0074,Router,D-Link,Router Model 17,2020-05-29,62561,2,IT,Ashok,Bengaluru,14,7,2025-08-10,2,4,3,Battery Weak,Medium,26,Medium,Low,Active,2026-07-25,188,5.9,29,High,Yes,,0.0,Active
+ROU0075,Router,D-Link,Router Model 1,2022-01-02,47897,4,Finance,,Chennai,13,6,2025-11-08,0,2,4,Battery Weak,,40,Low,Medium,Active,2026-08-07,279,4.3,36,High,Yes,,0.0,Active
+ROU0076,Router,TP-Link,Router Model 4,2023-07-12,60512,4,Admin,Rahul,Hyderabad,13,8,2026-04-05,2,6,4,,,34,Medium,High,Expired,2026-08-31,11,2.8,30,High,Yes,,0.0,Active
+ROU0077,Router,Cisco,Router Model 4,2021-05-01,61164,3,Sales,Priya,Pune,5,5,2025-09-24,1,6,0,Heating,High,57,Low,High,Active,2026-05-12,202,5.0,39,High,Yes,,0.0,Active
+ROU0078,Router,TP-Link,Router Model 10,2024-04-22,105541,1,IT,,Hyderabad,5,7,2025-10-15,2,6,3,Heating,,28,Medium,Medium,Active,2026-07-09,96,2.0,42,High,Yes,,0.0,Active
+ROU0079,Router,TP-Link,Router Model 20,2023-11-10,88968,1,Finance,Rahul,Pune,8,10,2025-12-21,5,3,1,Heating,High,22,High,Low,Expired,2026-08-09,94,2.4,78,Medium,No,,0.0,Active
+ROU0080,Router,TP-Link,Router Model 20,2022-03-29,1122,3,Sales,,Chennai,14,6,2025-07-30,4,2,2,Paper Jam,Low,44,High,Low,Active,2026-09-26,281,4.1,53,High,No,,0.0,Active
+ROU0081,Router,Netgear,Router Model 14,2020-08-27,40487,1,IT,Priya,Chennai,5,5,2026-01-04,6,2,4,No Display,,4,High,Medium,Expired,2026-06-04,74,5.6,34,High,Yes,,0.0,Active
+ROU0082,Router,D-Link,Router Model 9,2024-06-27,105034,1,Admin,Sneha,Chennai,6,7,2025-07-23,2,2,0,,Medium,25,Medium,High,Expired,2026-09-01,237,1.8,88,Low,No,,0.0,Active
+ROU0083,Router,TP-Link,Router Model 8,2023-03-23,75541,1,Admin,Kiran,Pune,12,6,2025-07-20,8,2,1,No Display,High,56,Medium,High,Expired,2026-08-26,228,3.1,64,Medium,No,,0.0,Active
+ROU0084,Router,Netgear,Router Model 15,2022-06-20,109045,2,Sales,Kiran,Hyderabad,14,4,2025-08-14,7,4,4,Paper Jam,,37,Medium,Low,Expired,2026-08-18,297,3.8,26,High,Yes,,0.0,Active
+ROU0085,Router,D-Link,Router Model 4,2021-05-10,103460,1,HR,Ashok,Pune,10,8,2025-11-25,3,2,4,,Low,37,Medium,High,Active,2026-10-07,82,4.9,37,High,Yes,,0.0,Active
+ROU0086,Router,Netgear,Router Model 3,2023-02-01,73966,3,HR,,Pune,6,6,2026-01-28,2,2,2,USB Fault,,41,Medium,Low,Expired,2026-10-08,63,3.2,59,Medium,No,,0.0,Active
+ROU0087,Router,D-Link,Router Model 12,2021-11-23,48543,3,Finance,Kiran,Mumbai,14,9,2025-07-06,8,1,4,Paper Jam,High,20,Low,High,Expired,2026-06-26,31,4.4,51,High,No,,0.0,Active
+ROU0088,Router,D-Link,Router Model 5,2024-01-28,22695,2,IT,,Chennai,9,10,2025-06-25,4,1,1,No Display,Medium,43,Medium,Medium,Expired,2026-10-13,222,2.2,85,Low,No,,0.0,Active
+ROU0089,Router,Netgear,Router Model 2,2021-09-25,39811,2,Admin,Sneha,Mumbai,10,6,2025-06-21,0,4,1,No Display,High,18,Low,Medium,Expired,2026-10-11,62,4.6,53,High,No,,0.0,Active
+ROU0090,Router,TP-Link,Router Model 4,2022-07-31,109056,1,IT,Rahul,Chennai,9,9,2025-12-01,2,4,0,No Display,High,16,Low,Medium,Active,2026-07-16,50,3.7,73,Medium,No,,0.0,Active
+ROU0091,Router,D-Link,Router Model 3,2020-12-29,55607,1,Sales,Priya,Mumbai,7,6,2026-03-10,3,5,3,USB Fault,High,26,High,High,Active,2026-05-10,49,5.3,26,High,Yes,,0.0,Active
+ROU0092,Router,Cisco,Router Model 8,2025-05-28,109356,1,IT,Sneha,Mumbai,12,8,2025-12-24,3,4,4,Paper Jam,High,46,Medium,Low,Expired,2026-04-26,157,0.9,49,High,No,,0.0,Active
+ROU0093,Router,Netgear,Router Model 16,2024-06-04,108378,1,IT,,Pune,5,8,2025-09-15,5,4,1,No Display,,46,High,Medium,Active,2026-04-18,62,1.9,67,Medium,No,,0.0,Active
+ROU0094,Router,D-Link,Router Model 3,2022-12-15,66399,1,Finance,Kiran,Bengaluru,12,7,2026-04-16,0,0,0,USB Fault,Low,32,High,High,Active,2026-08-25,228,3.3,88,Low,No,,0.0,Active
+ROU0095,Router,D-Link,Router Model 2,2025-10-28,21504,3,IT,Kiran,Mumbai,5,9,2025-10-23,0,2,0,No Display,Medium,22,High,High,Active,2026-08-10,240,0.5,98,Low,No,,0.0,Active
+ROU0096,Router,Cisco,Router Model 8,2025-02-02,73256,4,Admin,Kiran,Hyderabad,4,6,2025-07-17,2,0,3,Battery Weak,Medium,12,Low,Medium,Active,2026-05-02,82,1.2,78,Medium,No,,0.0,Active
+ROU0097,Router,Netgear,Router Model 6,2020-07-21,36675,3,Finance,Priya,Bengaluru,5,10,2025-07-19,7,0,2,,High,1,Low,Medium,Expired,2026-10-01,2,5.7,70,Medium,No,,0.0,Active
+ROU0098,Router,D-Link,Router Model 9,2022-08-04,27595,2,Admin,Rahul,Chennai,10,8,2025-07-29,2,3,0,,High,54,High,High,Expired,2026-05-21,259,3.7,68,Medium,No,,0.0,Active
+ROU0099,Router,TP-Link,Router Model 18,2024-12-30,109361,1,Sales,Kiran,Hyderabad,2,5,2025-12-16,6,5,3,No Display,,15,Low,High,Active,2026-08-20,179,1.3,50,High,No,,0.0,Active
+ROU0100,Router,TP-Link,Router Model 19,2021-02-01,93311,3,IT,Rahul,Hyderabad,14,7,2025-08-13,4,0,1,Paper Jam,High,43,Low,Medium,Active,2026-08-12,43,5.2,66,Medium,No,,0.0,Active
+CCT0001,CCTV,Dahua,CCTV Model 12,2024-09-13,35933,2,Sales,Rahul,Hyderabad,1,9,2025-07-21,6,4,1,Battery Weak,Medium,7,Medium,Medium,Expired,2026-08-09,158,1.6,79,Medium,No,,0.0,Active
+CCT0002,CCTV,Panasonic,CCTV Model 15,2022-08-05,55591,4,HR,Priya,Chennai,14,5,2025-09-19,0,6,1,Battery Weak,Low,16,Medium,Low,Active,2026-10-10,68,3.7,47,High,No,,0.0,Active
+CCT0003,CCTV,Dahua,CCTV Model 8,2022-04-16,55667,4,Admin,Kiran,Mumbai,6,5,2025-08-19,8,1,2,Heating,High,27,Low,Low,Expired,2026-06-11,220,4.0,60,Medium,No,,0.0,Active
+CCT0004,CCTV,CP Plus,CCTV Model 7,2022-07-08,86397,2,Sales,Rahul,Hyderabad,1,8,2025-07-21,0,1,2,USB Fault,High,50,High,High,Active,2026-10-06,78,3.8,62,Medium,No,,0.0,Active
+CCT0005,CCTV,CP Plus,CCTV Model 14,2020-08-24,21527,3,HR,Priya,Pune,2,8,2025-09-08,0,2,4,,High,45,Low,High,Expired,2026-08-26,261,5.6,31,High,Yes,,0.0,Active
+CCT0006,CCTV,Dahua,CCTV Model 11,2023-07-21,49084,4,IT,,Pune,4,8,2025-08-24,6,3,4,USB Fault,Medium,36,Low,Low,Active,2026-06-18,69,2.7,46,High,No,,0.0,Active
+CCT0007,CCTV,Panasonic,CCTV Model 19,2022-11-10,15646,4,IT,,Pune,11,5,2025-09-02,5,0,4,Battery Weak,,7,High,High,Expired,2026-04-27,67,3.4,56,Medium,No,,0.0,Active
+CCT0008,CCTV,Dahua,CCTV Model 4,2022-07-27,88499,4,HR,Kiran,Pune,4,4,2025-07-21,4,3,3,No Display,,58,Medium,High,Expired,2026-07-17,143,3.7,35,High,Yes,,0.0,Active
+CCT0009,CCTV,CP Plus,CCTV Model 17,2021-02-16,98531,5,IT,Kiran,Chennai,12,4,2025-09-30,8,3,4,USB Fault,,8,High,Medium,Expired,2026-04-21,83,5.2,28,High,Yes,,0.0,Active
+CCT0010,CCTV,Dahua,CCTV Model 7,2021-10-15,37072,4,Finance,,Bengaluru,8,9,2025-11-27,3,0,0,No Display,Medium,44,High,Medium,Active,2026-05-06,88,4.5,82,Low,No,,0.0,Active
+CCT0011,CCTV,Dahua,CCTV Model 18,2025-05-29,108626,4,Admin,Ashok,Hyderabad,14,5,2026-02-17,2,0,3,Battery Weak,,4,High,High,Active,2026-09-25,222,0.9,80,Low,No,,0.0,Active
+CCT0012,CCTV,Panasonic,CCTV Model 8,2023-02-04,93443,4,Admin,Priya,Chennai,12,4,2025-12-29,6,0,3,Battery Weak,High,27,Medium,High,Expired,2026-06-24,286,3.2,59,Medium,No,,0.0,Active
+CCT0013,CCTV,CP Plus,CCTV Model 17,2021-05-18,77655,4,IT,Priya,Bengaluru,2,7,2025-11-06,2,3,3,USB Fault,,0,Low,High,Active,2026-05-05,294,4.9,46,High,No,,0.0,Active
+CCT0014,CCTV,CP Plus,CCTV Model 7,2024-05-21,82636,2,Sales,Priya,Mumbai,9,10,2026-02-22,2,1,0,Paper Jam,High,48,Low,High,Expired,2026-04-23,204,1.9,94,Low,No,,0.0,Active
+CCT0015,CCTV,Dahua,CCTV Model 4,2023-11-25,95776,2,HR,Priya,Chennai,5,9,2026-03-21,8,0,3,Paper Jam,Medium,37,Low,High,Active,2026-07-31,166,2.4,72,Medium,No,,0.0,Active
+CCT0016,CCTV,Panasonic,CCTV Model 1,2024-09-08,110597,2,IT,Rahul,Mumbai,14,8,2026-03-13,3,1,0,No Display,High,7,High,High,Active,2026-09-06,185,1.6,98,Low,No,,0.0,Active
+CCT0017,CCTV,Hikvision,CCTV Model 10,2021-09-22,66228,3,Sales,Sneha,Hyderabad,11,5,2026-03-02,7,0,3,Heating,,47,Medium,Medium,Expired,2026-05-21,6,4.6,49,High,No,,0.0,Active
+CCT0018,CCTV,Panasonic,CCTV Model 12,2023-12-28,29102,1,IT,Rahul,Chennai,13,6,2025-11-15,6,6,1,USB Fault,Medium,14,Medium,Medium,Active,2026-08-22,286,2.3,57,Medium,No,,0.0,Active
+CCT0019,CCTV,Hikvision,CCTV Model 19,2025-09-28,58387,3,HR,,Hyderabad,11,10,2026-01-23,2,6,2,No Display,Low,6,Low,Low,Expired,2026-09-04,203,0.6,69,Medium,No,,0.0,Active
+CCT0020,CCTV,Dahua,CCTV Model 17,2020-04-18,11305,1,Admin,Ashok,Hyderabad,2,7,2025-09-25,5,1,2,,Low,33,Medium,High,Expired,2026-09-20,83,6.0,50,High,No,,0.0,Active
+CCT0021,CCTV,Panasonic,CCTV Model 6,2025-06-13,31957,2,Sales,Priya,Pune,8,7,2025-12-09,5,4,3,Heating,Low,17,Low,Low,Expired,2026-09-27,72,0.8,62,Medium,No,,0.0,Active
+CCT0022,CCTV,CP Plus,CCTV Model 2,2024-07-10,81405,3,IT,Priya,Mumbai,6,6,2025-07-05,1,5,1,Paper Jam,Low,10,High,High,Expired,2026-07-25,51,1.8,66,Medium,No,,0.0,Active
+CCT0023,CCTV,Panasonic,CCTV Model 16,2021-09-23,54946,5,Sales,Priya,Chennai,11,7,2025-07-05,1,4,4,No Display,Medium,44,High,High,Active,2026-04-19,143,4.6,26,High,Yes,,0.0,Active
+CCT0024,CCTV,Panasonic,CCTV Model 10,2025-06-19,82310,4,Finance,,Pune,6,9,2026-04-14,5,5,1,Heating,Low,37,High,High,Expired,2026-10-09,14,0.8,73,Medium,No,,0.0,Active
+CCT0025,CCTV,CP Plus,CCTV Model 17,2023-08-30,73354,2,Sales,Priya,Hyderabad,7,4,2025-08-30,4,4,2,USB Fault,Medium,40,High,Medium,Expired,2026-08-25,136,2.6,48,High,No,,0.0,Active
+CCT0026,CCTV,Panasonic,CCTV Model 14,2024-11-02,26472,4,Finance,,Pune,11,4,2025-11-11,8,2,3,Paper Jam,,52,High,Medium,Active,2026-07-07,35,1.5,55,Medium,No,,0.0,Active
+CCT0027,CCTV,Hikvision,CCTV Model 1,2022-09-24,78522,2,Sales,Rahul,Chennai,4,10,2026-01-27,3,4,2,,Low,31,Medium,High,Expired,2026-06-16,135,3.6,56,Medium,No,,0.0,Active
+CCT0028,CCTV,CP Plus,CCTV Model 5,2025-08-30,65982,1,Admin,Rahul,Bengaluru,2,8,2025-07-11,7,5,1,No Display,,46,High,Low,Active,2026-08-02,101,0.6,70,Medium,No,,0.0,Active
+CCT0029,CCTV,Panasonic,CCTV Model 16,2021-09-04,102263,3,HR,,Bengaluru,14,5,2025-11-12,2,5,0,Heating,Medium,6,Low,High,Active,2026-08-16,278,4.6,56,Medium,No,,0.0,Active
+CCT0030,CCTV,Panasonic,CCTV Model 8,2024-08-14,54864,4,Finance,Priya,Mumbai,12,7,2026-01-27,8,4,2,No Display,Low,22,Medium,High,Active,2026-07-12,156,1.7,63,Medium,No,,0.0,Active
+CCT0031,CCTV,Dahua,CCTV Model 7,2024-03-05,104570,2,Admin,Sneha,Bengaluru,7,5,2025-12-09,0,3,4,,Low,7,High,Medium,Expired,2026-07-01,18,2.1,49,High,No,,0.0,Active
+CCT0032,CCTV,Panasonic,CCTV Model 10,2025-11-16,80203,3,HR,Sneha,Chennai,7,4,2026-01-08,3,5,4,Heating,Low,57,Medium,Medium,Active,2026-05-01,18,0.4,37,High,Yes,,0.0,Active
+CCT0033,CCTV,Dahua,CCTV Model 6,2025-01-14,22927,2,Finance,Priya,Mumbai,3,9,2025-11-16,1,1,0,,Low,40,Low,Low,Expired,2026-05-26,296,1.3,97,Low,No,,0.0,Active
+CCT0034,CCTV,Hikvision,CCTV Model 15,2021-01-29,100220,5,HR,Sneha,Hyderabad,8,9,2025-11-16,6,4,4,Heating,Medium,14,High,Low,Active,2026-07-10,249,5.2,32,High,Yes,,0.0,Active
+CCT0035,CCTV,Dahua,CCTV Model 4,2022-08-28,21460,3,HR,Kiran,Chennai,13,6,2026-04-13,3,3,3,No Display,Medium,19,Medium,Medium,Active,2026-05-02,224,3.6,48,High,No,,0.0,Active
+CCT0036,CCTV,Hikvision,CCTV Model 15,2022-05-31,83588,3,Admin,Ashok,Pune,13,5,2025-08-26,1,5,1,No Display,Medium,2,High,Medium,Expired,2026-10-05,152,3.9,53,High,No,,0.0,Active
+CCT0037,CCTV,Panasonic,CCTV Model 8,2021-05-09,116480,3,HR,Priya,Chennai,8,7,2025-10-03,3,4,1,,,58,High,High,Active,2026-05-14,265,4.9,45,High,No,,0.0,Active
+CCT0038,CCTV,Hikvision,CCTV Model 18,2025-07-11,119957,4,Sales,Priya,Bengaluru,3,7,2025-12-21,4,2,2,No Display,High,15,High,Low,Expired,2026-09-19,291,0.8,80,Low,No,,0.0,Active
+CCT0039,CCTV,Hikvision,CCTV Model 7,2021-03-10,14936,4,Admin,Rahul,Chennai,4,4,2025-10-27,2,6,4,USB Fault,Medium,35,Low,Low,Active,2026-08-08,185,5.1,10,High,Yes,,0.0,Active
+CCT0040,CCTV,Hikvision,CCTV Model 7,2020-04-10,39360,3,HR,,Chennai,4,5,2025-07-09,6,0,2,,Low,33,Low,Low,Expired,2026-09-18,129,6.0,51,High,No,,0.0,Active
+CCT0041,CCTV,Hikvision,CCTV Model 9,2024-09-30,119655,5,HR,Ashok,Mumbai,9,10,2026-01-06,2,5,0,Paper Jam,Low,56,Medium,Low,Expired,2026-08-08,166,1.5,75,Medium,No,,0.0,Active
+CCT0042,CCTV,Panasonic,CCTV Model 4,2025-08-19,81187,1,Finance,Sneha,Hyderabad,13,5,2025-07-06,6,0,1,Battery Weak,Medium,41,Medium,Medium,Expired,2026-09-10,30,0.7,90,Low,No,,0.0,Active
+CCT0043,CCTV,Hikvision,CCTV Model 1,2020-06-16,28716,2,Sales,Rahul,Mumbai,3,8,2025-09-20,3,5,0,No Display,,40,Low,High,Active,2026-06-17,14,5.8,48,High,No,,0.0,Active
+CCT0044,CCTV,CP Plus,CCTV Model 13,2023-05-06,93351,4,Sales,Ashok,Hyderabad,10,6,2025-10-11,2,5,1,Heating,Medium,29,High,Low,Expired,2026-07-14,223,2.9,56,Medium,No,,0.0,Active
+CCT0045,CCTV,CP Plus,CCTV Model 12,2024-04-12,115079,3,HR,Rahul,Mumbai,6,5,2026-04-11,1,1,2,Paper Jam,High,20,High,Medium,Active,2026-04-19,121,2.0,73,Medium,No,,0.0,Active
+CCT0046,CCTV,Hikvision,CCTV Model 6,2023-10-07,36016,2,HR,,Pune,6,6,2025-07-01,7,3,1,USB Fault,High,44,High,Low,Active,2026-09-14,85,2.5,65,Medium,No,,0.0,Active
+CCT0047,CCTV,Dahua,CCTV Model 11,2024-06-16,99573,5,Finance,Ashok,Pune,11,9,2025-06-27,0,3,4,No Display,Medium,58,Low,Medium,Expired,2026-05-03,236,1.8,49,High,No,,0.0,Active
+CCT0048,CCTV,Panasonic,CCTV Model 11,2023-10-25,44028,4,HR,Priya,Mumbai,3,5,2026-03-28,8,1,1,Paper Jam,High,11,High,High,Expired,2026-04-26,87,2.5,80,Low,No,,0.0,Active
+CCT0049,CCTV,Dahua,CCTV Model 8,2021-11-05,62400,4,Admin,Sneha,Hyderabad,8,5,2025-08-22,7,4,2,Heating,High,50,High,Medium,Expired,2026-09-06,278,4.4,38,High,Yes,,0.0,Active
+CCT0050,CCTV,Hikvision,CCTV Model 1,2022-05-01,40526,3,Admin,Rahul,Chennai,8,7,2025-07-03,2,3,1,USB Fault,Medium,12,Low,High,Active,2026-06-28,171,4.0,65,Medium,No,,0.0,Active
+CCT0051,CCTV,Panasonic,CCTV Model 20,2025-10-20,45676,2,Sales,Kiran,Hyderabad,10,8,2025-11-13,3,4,2,No Display,Low,32,High,Medium,Active,2026-08-16,221,0.5,71,Medium,No,,0.0,Active
+CCT0052,CCTV,Panasonic,CCTV Model 14,2023-09-25,40818,2,Admin,Sneha,Bengaluru,1,10,2026-03-09,0,0,4,Battery Weak,Low,26,High,Medium,Expired,2026-09-11,5,2.6,67,Medium,No,,0.0,Active
+CCT0053,CCTV,Hikvision,CCTV Model 15,2022-08-13,117654,4,IT,,Bengaluru,14,10,2025-11-08,5,3,1,No Display,Medium,43,Low,Medium,Expired,2026-04-23,17,3.7,66,Medium,No,,0.0,Active
+CCT0054,CCTV,Dahua,CCTV Model 9,2020-10-11,80549,4,Finance,,Pune,12,4,2025-06-23,7,3,1,,Low,1,High,Low,Active,2026-05-20,261,5.5,52,High,No,,0.0,Active
+CCT0055,CCTV,CP Plus,CCTV Model 3,2020-06-26,91729,4,Sales,Kiran,Pune,11,4,2025-06-28,0,4,1,Paper Jam,,6,Low,Low,Expired,2026-09-14,135,5.8,44,High,Yes,,0.0,Active
+CCT0056,CCTV,CP Plus,CCTV Model 19,2022-08-02,37099,2,Admin,,Chennai,2,9,2025-10-02,1,6,3,Paper Jam,Medium,49,High,Medium,Expired,2026-09-01,241,3.7,32,High,Yes,,0.0,Active
+CCT0057,CCTV,Panasonic,CCTV Model 14,2022-01-09,36054,1,Sales,Kiran,Chennai,6,10,2025-10-01,1,3,3,Heating,Low,2,Medium,Low,Expired,2026-07-18,164,4.3,55,Medium,No,,0.0,Active
+CCT0058,CCTV,Dahua,CCTV Model 18,2022-06-20,84613,2,Sales,Priya,Bengaluru,1,5,2025-11-26,5,1,4,No Display,,51,Low,Low,Expired,2026-10-09,168,3.8,40,High,Yes,,0.0,Active
+CCT0059,CCTV,Dahua,CCTV Model 13,2025-10-07,52997,4,Finance,,Hyderabad,13,5,2025-09-03,5,5,3,Paper Jam,Low,35,Low,Medium,Expired,2026-10-08,223,0.5,51,High,No,,0.0,Active
+CCT0060,CCTV,Panasonic,CCTV Model 9,2023-08-10,13344,2,Sales,,Hyderabad,5,8,2026-02-14,2,5,2,Battery Weak,High,50,Medium,Medium,Active,2026-09-01,162,2.7,49,High,No,,0.0,Active
+CCT0061,CCTV,Hikvision,CCTV Model 17,2023-11-08,58229,3,IT,Kiran,Hyderabad,1,4,2025-12-21,4,3,3,Paper Jam,,14,Low,Medium,Expired,2026-06-24,299,2.4,52,High,No,,0.0,Active
+CCT0062,CCTV,Hikvision,CCTV Model 11,2025-01-25,71034,3,Finance,Kiran,Pune,3,5,2025-12-11,7,2,4,,High,12,High,Medium,Active,2026-07-20,50,1.2,58,Medium,No,,0.0,Active
+CCT0063,CCTV,CP Plus,CCTV Model 13,2025-07-07,50876,1,Finance,,Pune,11,6,2025-07-18,4,6,3,Battery Weak,High,19,Low,Medium,Expired,2026-10-02,158,0.8,49,High,No,,0.0,Active
+CCT0064,CCTV,CP Plus,CCTV Model 17,2021-09-28,46587,1,Sales,Priya,Chennai,10,8,2026-01-26,3,5,4,,Low,53,High,Medium,Active,2026-08-31,155,4.6,21,High,Yes,,0.0,Active
+CCT0065,CCTV,Panasonic,CCTV Model 7,2023-06-08,41236,3,IT,,Chennai,14,4,2025-10-18,4,2,1,USB Fault,High,57,Medium,High,Active,2026-05-03,186,2.9,61,Medium,No,,0.0,Active
+CCT0066,CCTV,Panasonic,CCTV Model 7,2022-01-21,21282,4,Admin,Rahul,Bengaluru,2,10,2025-10-27,5,3,4,,,27,Medium,Medium,Active,2026-07-29,111,4.2,42,High,Yes,,0.0,Active
+CCT0067,CCTV,Dahua,CCTV Model 17,2025-08-09,47785,5,Finance,Ashok,Pune,1,10,2026-01-03,7,4,0,USB Fault,Medium,2,Low,Low,Expired,2026-08-22,61,0.7,95,Low,No,,0.0,Active
+CCT0068,CCTV,Panasonic,CCTV Model 15,2023-12-13,76998,5,Finance,Rahul,Bengaluru,14,6,2025-12-01,6,6,4,,Low,16,Medium,Low,Expired,2026-05-04,298,2.3,33,High,Yes,,0.0,Active
+CCT0069,CCTV,Dahua,CCTV Model 19,2022-04-05,23514,4,Finance,Ashok,Mumbai,5,7,2026-02-11,1,5,4,Heating,High,31,High,Medium,Expired,2026-10-08,176,4.0,27,High,Yes,,0.0,Active
+CCT0070,CCTV,Dahua,CCTV Model 9,2024-12-06,31875,1,HR,,Bengaluru,12,6,2026-03-26,4,6,1,No Display,Low,14,High,Medium,Active,2026-09-28,83,1.4,63,Medium,No,,0.0,Active
+CCT0071,CCTV,Panasonic,CCTV Model 8,2025-07-16,18704,5,HR,Priya,Hyderabad,11,7,2025-10-23,6,1,2,Paper Jam,High,4,Low,High,Expired,2026-05-20,159,0.8,87,Low,No,,0.0,Active
+CCT0072,CCTV,Dahua,CCTV Model 15,2025-03-10,61056,3,HR,Sneha,Pune,6,4,2025-10-10,2,4,1,Battery Weak,Medium,51,High,Low,Active,2026-07-26,62,1.1,63,Medium,No,,0.0,Active
+CCT0073,CCTV,Panasonic,CCTV Model 2,2022-03-24,73666,3,Admin,Rahul,Mumbai,14,5,2026-02-15,3,3,3,Paper Jam,Medium,25,Low,Medium,Active,2026-05-30,255,4.1,41,High,Yes,,0.0,Active
+CCT0074,CCTV,Dahua,CCTV Model 6,2020-05-09,64391,4,IT,Priya,Pune,9,7,2026-03-07,1,0,0,,Low,33,Medium,Medium,Expired,2026-07-19,160,5.9,72,Medium,No,,0.0,Active
+CCT0075,CCTV,Panasonic,CCTV Model 9,2022-10-08,2240,1,Admin,Priya,Chennai,7,7,2025-09-01,8,2,1,USB Fault,Low,34,Low,High,Expired,2026-07-29,65,3.5,68,Medium,No,,0.0,Active
+CCT0076,CCTV,Panasonic,CCTV Model 14,2025-02-22,107246,1,IT,,Chennai,5,8,2025-07-06,1,4,3,,,35,Low,Low,Expired,2026-08-25,6,1.1,58,Medium,No,,0.0,Active
+CCT0077,CCTV,Hikvision,CCTV Model 9,2023-05-07,89449,5,Admin,Ashok,Bengaluru,1,5,2025-10-23,3,6,1,,High,0,Medium,Medium,Active,2026-06-23,238,2.9,55,Medium,No,,0.0,Active
+CCT0078,CCTV,Panasonic,CCTV Model 3,2023-06-23,96596,1,Finance,Priya,Hyderabad,13,7,2026-04-10,4,1,0,No Display,High,26,High,Medium,Active,2026-08-05,245,2.8,87,Low,No,,0.0,Active
+CCT0079,CCTV,Dahua,CCTV Model 1,2025-04-03,100352,4,IT,Ashok,Mumbai,10,9,2026-04-11,7,5,3,,Low,43,High,Medium,Active,2026-06-23,181,1.0,54,High,No,,0.0,Active
+CCT0080,CCTV,Hikvision,CCTV Model 2,2025-10-17,24902,2,Finance,Ashok,Pune,14,6,2025-12-31,2,6,1,Paper Jam,Low,35,Medium,Low,Expired,2026-05-09,297,0.5,64,Medium,No,,0.0,Active
+CCT0081,CCTV,Panasonic,CCTV Model 11,2022-03-21,99917,5,Admin,Kiran,Mumbai,7,4,2025-09-27,0,0,0,Battery Weak,High,7,Medium,Low,Active,2026-05-19,279,4.1,82,Low,No,,0.0,Active
+CCT0082,CCTV,CP Plus,CCTV Model 18,2020-11-27,74542,2,Admin,Rahul,Pune,12,5,2025-09-07,7,2,1,No Display,Low,6,Low,Medium,Active,2026-05-13,68,5.4,58,Medium,No,,0.0,Active
+CCT0083,CCTV,CP Plus,CCTV Model 7,2025-05-06,29634,4,IT,,Pune,6,5,2025-12-16,7,1,1,No Display,Medium,52,Low,High,Active,2026-06-03,283,0.9,81,Low,No,,0.0,Active
+CCT0084,CCTV,CP Plus,CCTV Model 3,2021-07-29,21508,1,Sales,Kiran,Chennai,10,6,2026-01-13,5,1,0,No Display,Medium,8,Low,Low,Expired,2026-06-08,18,4.7,77,Medium,No,,0.0,Active
+CCT0085,CCTV,CP Plus,CCTV Model 8,2022-01-20,69958,5,Admin,Sneha,Mumbai,9,5,2026-01-13,3,5,3,,Low,32,Low,Medium,Expired,2026-05-07,230,4.2,29,High,Yes,,0.0,Active
+CCT0086,CCTV,Dahua,CCTV Model 13,2022-08-18,116839,3,Finance,Kiran,Chennai,2,7,2025-12-02,0,4,0,Heating,Low,42,Medium,High,Active,2026-07-15,108,3.7,63,Medium,No,,0.0,Active
+CCT0087,CCTV,CP Plus,CCTV Model 8,2022-09-11,86236,3,IT,Sneha,Pune,10,8,2025-07-29,1,1,2,Battery Weak,,14,Low,Low,Active,2026-05-31,215,3.6,71,Medium,No,,0.0,Active
+CCT0088,CCTV,CP Plus,CCTV Model 19,2022-06-29,7830,5,Finance,Kiran,Chennai,9,4,2025-10-18,2,6,3,No Display,,42,Medium,Low,Expired,2026-09-23,153,3.8,23,High,Yes,,0.0,Active
+CCT0089,CCTV,Dahua,CCTV Model 7,2022-11-14,102373,2,HR,Rahul,Pune,5,6,2026-04-14,6,6,3,No Display,Low,43,Medium,Low,Expired,2026-04-22,209,3.4,29,High,Yes,,0.0,Active
+CCT0090,CCTV,Dahua,CCTV Model 8,2021-06-04,107655,1,Finance,,Pune,11,10,2025-12-22,6,0,2,Heating,Medium,52,Low,Medium,Active,2026-08-21,91,4.9,64,Medium,No,,0.0,Active
+CCT0091,CCTV,Panasonic,CCTV Model 2,2025-10-17,29669,1,Admin,Kiran,Mumbai,7,8,2025-07-16,5,4,4,Heating,High,56,Medium,Low,Active,2026-05-13,198,0.5,50,High,No,,0.0,Active
+CCT0092,CCTV,Panasonic,CCTV Model 16,2023-11-20,117247,1,IT,Ashok,Mumbai,10,9,2025-09-09,2,6,1,USB Fault,High,24,High,Medium,Active,2026-05-27,213,2.4,61,Medium,No,,0.0,Active
+CCT0093,CCTV,Hikvision,CCTV Model 2,2021-11-18,31562,4,HR,,Mumbai,11,9,2025-06-29,0,6,4,,High,33,Low,High,Active,2026-04-22,108,4.4,23,High,Yes,,0.0,Active
+CCT0094,CCTV,Dahua,CCTV Model 15,2023-11-03,107517,3,Admin,Priya,Bengaluru,7,10,2026-02-20,4,1,4,,Medium,24,Low,High,Expired,2026-06-25,86,2.5,63,Medium,No,,0.0,Active
+CCT0095,CCTV,CP Plus,CCTV Model 9,2023-12-10,16500,2,IT,Sneha,Mumbai,9,9,2025-11-21,8,2,4,Battery Weak,High,0,High,Low,Expired,2026-05-17,143,2.4,62,Medium,No,,0.0,Active
+CCT0096,CCTV,CP Plus,CCTV Model 16,2020-12-06,32962,5,Admin,Sneha,Hyderabad,13,10,2025-10-21,0,5,3,,Low,22,High,High,Expired,2026-08-10,216,5.4,34,High,Yes,,0.0,Active
+CCT0097,CCTV,CP Plus,CCTV Model 14,2025-07-03,24300,5,HR,Priya,Hyderabad,11,4,2026-03-08,3,3,2,USB Fault,,32,High,Medium,Active,2026-08-22,66,0.8,66,Medium,No,,0.0,Active
+CCT0098,CCTV,Dahua,CCTV Model 13,2025-08-18,91460,1,Admin,Priya,Pune,13,7,2025-07-02,3,5,4,USB Fault,Medium,49,Low,Medium,Expired,2026-09-08,176,0.7,43,High,Yes,,0.0,Active
+CCT0099,CCTV,Dahua,CCTV Model 13,2022-02-20,98263,4,IT,Sneha,Bengaluru,7,5,2026-03-09,4,3,0,USB Fault,,45,High,High,Active,2026-05-30,110,4.2,61,Medium,No,,0.0,Active
+CCT0100,CCTV,Panasonic,CCTV Model 8,2021-02-20,14116,5,Sales,,Chennai,1,10,2025-10-09,7,6,2,No Display,,37,Medium,Low,Active,2026-08-06,180,5.2,35,High,Yes,,0.0,Active
